@@ -1,0 +1,32 @@
+[
+  {
+    "MergeNumber": 128,
+    "ItemID": 26,
+    "Quantity": 1,
+    "Description": "小体力丹x1"
+  },
+  {
+    "MergeNumber": 256,
+    "ItemID": 26,
+    "Quantity": 2,
+    "Description": "小体力丹x2"
+  },
+  {
+    "MergeNumber": 512,
+    "ItemID": 27,
+    "Quantity": 1,
+    "Description": "中体力丹x1"
+  },
+  {
+    "MergeNumber": 1024,
+    "ItemID": 28,
+    "Quantity": 1,
+    "Description": "大体力丹x1"
+  },
+  {
+    "MergeNumber": 2048,
+    "ItemID": 30,
+    "Quantity": 1,
+    "Description": "极品碎片宝箱x1"
+  }
+]

@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc53126075400475798b18769ccb5f28, type: 3}
+  m_Name: PickaxeDatabase
+  m_EditorClassIdentifier: 
+  AllPickaxes:
+  - PickaxeID: 1
+    InstanceID: 0
+    Name: "\u666E\u901A\u9504\u5934"
+    Desc: Default Pickaxe
+    Rarity: 0
+    Price: 1
+    Power: 1
+    Value: 10
+    Icon: {fileID: 21300000, guid: 83dd50594f1661f4e9f065e482ff5895, type: 3}
+    OwnedCount: 1
+    TotalOwnedCount: 0
+    EquippedCount: 0
+  - PickaxeID: 11
+    InstanceID: 0
+    Name: "\u7CBE\u91D1\u9504\u5934"
+    Desc: Default Pickaxe
+    Rarity: 1
+    Price: 2
+    Power: 2
+    Value: 500
+    Icon: {fileID: 21300000, guid: 91c24a66773e7704ca257343eb33caf7, type: 3}
+    OwnedCount: 1
+    TotalOwnedCount: 0
+    EquippedCount: 0
+  - PickaxeID: 12
+    InstanceID: 0
+    Name: "\u70AB\u91D1\u9504\u5934"
+    Desc: Default Pickaxe
+    Rarity: 1
+    Price: 2
+    Power: 2
+    Value: 3000
+    Icon: {fileID: 21300000, guid: 529d8e9e38109cb47b2e16ff6a156070, type: 3}
+    OwnedCount: 1
+    TotalOwnedCount: 0
+    EquippedCount: 0
+  - PickaxeID: 21
+    InstanceID: 0
+    Name: "\u9ED1\u94B0\u9504\u5934"
+    Desc: Default Pickaxe
+    Rarity: 2
+    Price: 3
+    Power: 3
+    Value: 4500
+    Icon: {fileID: 21300000, guid: 8dd9d5aa8aa004f46a3654c949f26711, type: 3}
+    OwnedCount: 1
+    TotalOwnedCount: 0
+    EquippedCount: 0
+  - PickaxeID: 22
+    InstanceID: 0
+    Name: "\u7D2B\u6676\u9504\u5934"
+    Desc: Default Pickaxe
+    Rarity: 2
+    Price: 3
+    Power: 3
+    Value: 10000
+    Icon: {fileID: 21300000, guid: d3ba59ed58323264bbace921fb465a89, type: 3}
+    OwnedCount: 1
+    TotalOwnedCount: 0
+    EquippedCount: 0
+  - PickaxeID: 23
+    InstanceID: 0
+    Name: "\u51B0\u9B42\u9B54\u9504"
+    Desc: Default Pickaxe
+    Rarity: 2
+    Price: 3
+    Power: 3
+    Value: 20000
+    Icon: {fileID: 21300000, guid: c24f97ea83140c048b6b84a03d2bac07, type: 3}
+    OwnedCount: 1
+    TotalOwnedCount: 0
+    EquippedCount: 0
+  - PickaxeID: 31
+    InstanceID: 0
+    Name: "\u9F99\u7259\u7389\u9504"
+    Desc: Default Pickaxe
+    Rarity: 3
+    Price: 4
+    Power: 4
+    Value: 40000
+    Icon: {fileID: 21300000, guid: dbd41abfe9d01c84fae999078fc438c7, type: 3}
+    OwnedCount: 1
+    TotalOwnedCount: 0
+    EquippedCount: 0
+  - PickaxeID: 32
+    InstanceID: 0
+    Name: "\u7FE0\u7389\u91D1\u9504"
+    Desc: Default Pickaxe
+    Rarity: 3
+    Price: 4
+    Power: 4
+    Value: 40000
+    Icon: {fileID: 21300000, guid: 79b00759d0b448549a3b587513f93247, type: 3}
+    OwnedCount: 1
+    TotalOwnedCount: 0
+    EquippedCount: 0
+  editorHelp: "\u7F16\u8F91\u8BF4\u660E\uFF1A\n\u2022 \u57FA\u7840\u4FE1\u606F\uFF1A\u914D\u7F6E\u9504\u5934ID\u3001\u540D\u79F0\u3001\u63CF\u8FF0\n\u2022
+    \u5C5E\u6027\u8BBE\u7F6E\uFF1A\u914D\u7F6E\u7A00\u6709\u5EA6\u3001\u4EF7\u683C\u3001\u6316\u6398\u529B\u3001\u8EAB\u4EF7\n\u2022
+    \u89C6\u89C9\u8BBE\u7F6E\uFF1A\u914D\u7F6E\u9504\u5934\u56FE\u6807\n\u2022 \u8FD0\u884C\u65F6\u6570\u636E\u5DF2\u81EA\u52A8\u9690\u85CF\uFF0C\u65E0\u9700\u624B\u52A8\u7F16\u8F91"

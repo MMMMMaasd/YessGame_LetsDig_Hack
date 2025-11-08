@@ -1,0 +1,62 @@
+[
+  {
+    "ID": 1,
+    "ConfigName": "MineWidth",
+    "ConfigValue": 20,
+    "Description": "矿山地块宽度"
+  },
+  {
+    "ID": 2,
+    "ConfigName": "MineHeight",
+    "ConfigValue": 20,
+    "Description": "矿山地块高度"
+  },
+  {
+    "ID": 3,
+    "ConfigName": "MineLayers",
+    "ConfigValue": 5,
+    "Description": "矿山总层数"
+  },
+  {
+    "ID": 4,
+    "ConfigName": "MaxStamina",
+    "ConfigValue": 30,
+    "Description": "玩家每日挖矿体力上限"
+  },
+  {
+    "ID": 5,
+    "ConfigName": "StaminaPerHour",
+    "ConfigValue": 0,
+    "Description": "废弃-改为每日重置"
+  },
+  {
+    "ID": 6,
+    "ConfigName": "StaminaCostPerDig",
+    "ConfigValue": 1,
+    "Description": "每次挖掘消耗体力"
+  },
+  {
+    "ID": 7,
+    "ConfigName": "RefreshHour",
+    "ConfigValue": 0,
+    "Description": "每日刷新时间（小时，0-23）"
+  },
+  {
+    "ID": 8,
+    "ConfigName": "MineExpPerDig",
+    "ConfigValue": 10,
+    "Description": "每次挖掘获得的挖矿经验"
+  },
+  {
+    "ID": 9,
+    "ConfigName": "ContributionPerDig",
+    "ConfigValue": 5,
+    "Description": "每次挖掘获得的贡献点"
+  },
+  {
+    "ID": 10,
+    "ConfigName": "ContributionPerTreasure",
+    "ConfigValue": 50,
+    "Description": "每挖出一个宝物获得的贡献点"
+  }
+]

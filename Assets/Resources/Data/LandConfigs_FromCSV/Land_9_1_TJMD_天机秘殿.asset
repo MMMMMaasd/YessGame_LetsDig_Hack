@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2867b941e3d13ff4fb911656b0e62569, type: 3}
+  m_Name: "Land_9_1_TJMD_\u5929\u673A\u79D8\u6BBF"
+  m_EditorClassIdentifier: 
+  landName: "\u5929\u673A\u79D8\u6BBF"
+  landID: Land_9_1_TJMD
+  landIcon: {fileID: 0}
+  landBackground: {fileID: 0}
+  rows: 16
+  cols: 16
+  landUnitGridCells: []
+  price: 15000000
+  _ingotPrice: 150000000
+  minObjectCount: 34
+  maxObjectCount: 34
+  treasureDrops:
+  - treasureID: T_BronzeDivineCauldron
+    treasure: {fileID: 0}
+    probability: 0.045
+  - treasureID: T_SoulDevouringBlade
+    treasure: {fileID: 0}
+    probability: 0.043
+  - treasureID: T_SupremeTrident
+    treasure: {fileID: 0}
+    probability: 0.041
+  - treasureID: T_JadeSpiritOrb
+    treasure: {fileID: 0}
+    probability: 0.039
+  - treasureID: T_FangTianHuaJi
+    treasure: {fileID: 0}
+    probability: 0.062
+  - treasureID: T_MagicBrush
+    treasure: {fileID: 0}
+    probability: 0.054
+  - treasureID: T_GoldStarAltar
+    treasure: {fileID: 0}
+    probability: 0.049
+  - treasureID: T_GoldenSword
+    treasure: {fileID: 0}
+    probability: 0.046
+  - treasureID: T_QingLongYanYueDao
+    treasure: {fileID: 0}
+    probability: 0.044
+  - treasureID: T_PhoenixMirror
+    treasure: {fileID: 0}
+    probability: 0.042
+  itemDrops:
+  - itemID: 16
+    probability: 0.05992
+    itemName: 
+    itemRarity: 
+  - itemID: 32
+    probability: 0.05992
+    itemName: 
+    itemRarity: 
+  - itemID: 33
+    probability: 0.05992
+    itemName: 
+    itemRarity: 
+  - itemID: 34
+    probability: 0.05564
+    itemName: 
+    itemRarity: 
+  - itemID: 35
+    probability: 0.05564
+    itemName: 
+    itemRarity: 
+  - itemID: 36
+    probability: 0.05136
+    itemName: 
+    itemRarity: 
+  - itemID: 37
+    probability: 0.04708
+    itemName: 
+    itemRarity: 
+  - itemID: 38
+    probability: 0.0428
+    itemName: 
+    itemRarity: 
+  - itemID: 39
+    probability: 0.03852
+    itemName: 
+    itemRarity: 
+  - itemID: 40
+    probability: 0.03424
+    itemName: 
+    itemRarity: 
+  - itemID: 41
+    probability: 0.02996
+    itemName: 
+    itemRarity: 
+  description: "\u5929\u673A\u4E0D\u53EF\u6CC4\u9732\uFF0C\u4F46\u5B9D\u7269\u53EF\u4EE5\u62FF\u8D70"
+  useCustomLevelConfig: 0
+  baseExpPerDig: 9
+  maxLevel: 10
+  levelDataList: []

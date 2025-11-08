@@ -1,0 +1,138 @@
+{
+  "systemConfig": {
+    "version": "1.0",
+    "lastUpdate": "2025-10-23",
+    "description": "PVP排行挑战榜系统配置"
+  },
+  
+  "ratingSystem": {
+    "initialRating": 1000,
+    "kFactor": 32,
+    "minRatingChange": 1,
+    "maxRatingChange": 100
+  },
+  
+  "ranking": {
+    "maxRankingSize": 100,
+    "rankingRefreshInterval": 60,
+    "displayRankingCount": 50,
+    "topRankHighlightCount": 3
+  },
+  
+  "challengeRules": {
+    "dailyChallengeLimit": 10,
+    "challengeCooldown": 300,
+    "allowChallengeLowerRank": true,
+    "rankDifferenceLimit": 10,
+    "defenderAdvantage": 0.1
+  },
+  
+  "battleSimulation": {
+    "battleRandomFactor": 0.2,
+    "powerCalculation": {
+      "hpWeight": 0.1,
+      "attackWeight": 5,
+      "defenseWeight": 3,
+      "speedWeight": 1,
+      "netWorthWeight": 0.001
+    }
+  },
+  
+  "rewards": {
+    "victoryGoldBase": 100,
+    "victoryGoldMultiplier": 0.1,
+    "defeatGoldCompensation": 10,
+    "specialRewards": [
+      {
+        "condition": "firstVictoryOfDay",
+        "goldBonus": 200,
+        "ingotBonus": 5
+      },
+      {
+        "condition": "winStreak5",
+        "goldBonus": 500,
+        "ingotBonus": 10
+      },
+      {
+        "condition": "reachTop10",
+        "goldBonus": 1000,
+        "ingotBonus": 20
+      }
+    ]
+  },
+  
+  "mockData": {
+    "enabled": true,
+    "count": 10,
+    "names": [
+      "寻宝大师·李白",
+      "收藏家·杜甫",
+      "鉴宝师·苏轼",
+      "古董商·王维",
+      "宝物猎人·白居易",
+      "文物专家·李商隐",
+      "珍宝行家·柳宗元",
+      "藏宝阁主·韩愈",
+      "奇珍斋主·刘禹锡",
+      "宝鉴大师·元稹"
+    ],
+    "ratingRange": [800, 1500],
+    "powerRange": [1000, 5000],
+    "netWorthRange": [10000, 500000],
+    "treasureCountRange": [5, 50]
+  },
+  
+  "rankTiers": [
+    {
+      "tier": "钻石",
+      "minRating": 1600,
+      "color": "#00FFFF",
+      "icon": "diamond",
+      "seasonReward": {
+        "gold": 10000,
+        "ingot": 100
+      }
+    },
+    {
+      "tier": "铂金",
+      "minRating": 1400,
+      "color": "#E5E4E2",
+      "icon": "platinum",
+      "seasonReward": {
+        "gold": 5000,
+        "ingot": 50
+      }
+    },
+    {
+      "tier": "黄金",
+      "minRating": 1200,
+      "color": "#FFD700",
+      "icon": "gold",
+      "seasonReward": {
+        "gold": 3000,
+        "ingot": 30
+      }
+    },
+    {
+      "tier": "白银",
+      "minRating": 1000,
+      "color": "#C0C0C0",
+      "icon": "silver",
+      "seasonReward": {
+        "gold": 1000,
+        "ingot": 10
+      }
+    },
+    {
+      "tier": "青铜",
+      "minRating": 0,
+      "color": "#CD7F32",
+      "icon": "bronze",
+      "seasonReward": {
+        "gold": 500,
+        "ingot": 5
+      }
+    }
+  ]
+}
+

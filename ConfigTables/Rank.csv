@@ -1,0 +1,16 @@
+ID,Name,DisplayName,Description,RequiredMeritPoints,RequiredItems,RequiredNetworth,UnlockedLands,DailySalary,PickaxeReward,IconPath,BackgroundColor
+1,Civilian,布衣,初入仕途的平民身份,0,,0,Land_1_1_HYTK;Land_1_2_SSBY,下品淬灵髓液:10;拜神贴:10;润灵浆:30;凝心露:3,PickaxeBlueprint:1,rank_civilian,#FFFFFF
+2,Clerk,书吏,负责文书工作的低级官员,400,,5000,Land_1_3_FQKD;Land_2_1_FZFX,下品淬灵髓液:20;拜神贴:20;润灵浆:100;凝心露:5,PickaxeBlueprint:1,rank_clerk,#F0F8FF
+3,Prefect,县尉,管理一县治安的官员,1000,,18000,Land_2_2_FYGL;Land_2_3_YGFX,下品淬灵髓液:30;拜神贴:30;下品淬灵髓液:150;凝心露:10,PickaxeBlueprint:1,rank_prefect,#E6E6FA
+4,Magistrate,知县,一县之长的地方官员,3000,,55000,Land_3_1_QSXK;Land_3_2_QCZF,元宝:400;拜神贴:40;下品淬灵髓液:200;凝心露:15,PickaxeBlueprint:2,rank_magistrate,#F5F5DC
+5,Prefectural,知府,管理一府的高级官员,8000,,140000,Land_3_3_TZTJ;Land_4_1_ZQML,元宝:500;拜神贴:50;下品淬灵髓液:250;凝心露:20,PickaxeBlueprint:2,rank_prefectural,#FFD700
+6,JuniorPrefect,同知,府级副职,20000,,320000,Land_4_2_XJTY;Land_4_3_YWTT,元宝:600;拜神贴:60;下品淬灵髓液:300;翠心珠:1,PickaxeBlueprint:2,rank_junior_prefect,#FFA500
+7,Governor,巡抚,管理一省军政的大员,45000,,700000,Land_5_1_LLCJ;Land_5_2_LLHL,元宝:700;拜神贴:70;下品淬灵髓液:350;翠心珠:3,PickaxeBlueprint:3,rank_governor,#FF6347
+8,ViceGovernor,布政使,省级行政长官,100000,,1500000,Land_5_3_SJTY;Land_6_1_BYQM,元宝:800;拜神贴:80;下品淬灵髓液:400;翠心珠:5,PickaxeBlueprint:3,rank_vice_governor,#FF4500
+9,Minister,尚书,朝廷六部尚书,220000,,3200000,Land_6_2_LJYD;Land_6_3_YBCT,元宝:900;拜神贴:90;下品淬灵髓液:450;翠心珠:10,PickaxeBlueprint:3,rank_minister,#8A2BE2
+10,GrandSecretary,大学士,内阁重臣,480000,,7000000,Land_7_1_XTGS;Land_7_2_LWTJ,元宝:1000;拜神贴:100;下品淬灵髓液:500;翠心珠:25,PickaxeBlueprint:4,rank_grand_secretary,#9932CC
+11,ChancellorLeft,左丞相,朝廷宰辅,1000000,,15000000,Land_7_3_XYJT;Land_8_1_YXWY,元宝:1100;拜神贴:110;下品淬灵髓液:550;翠心珠:20,PickaxeBlueprint:4,rank_chancellor_left,#8B008B
+12,ChancellorRight,右丞相,朝廷宰辅,2100000,,35000000,Land_8_2_NGCL;Land_8_3_XBDQ,元宝:1200;拜神贴:120;下品淬灵髓液:600;蕴心丹:1,PickaxeBlueprint:4,rank_chancellor_right,#4B0082
+13,Prince,亲王,皇室宗亲,4400000,,80000000,,元宝:1300;拜神贴:130;下品淬灵髓液:650;蕴心丹:3,PickaxeBlueprint:5,rank_prince,#800080
+14,CrownPrince,太子,储君之位,9000000,,200000000,,元宝:1400;拜神贴:140;下品淬灵髓液:700;蕴心丹:5,PickaxeBlueprint:6,rank_crown_prince,#9400D3
+15,Emperor,帝君,九五至尊的帝王身份,18000000,,500000000,,元宝:1500;拜神贴:150;下品淬灵髓液:750;蕴心丹:10,PickaxeBlueprint:7,rank_emperor,#FF1493

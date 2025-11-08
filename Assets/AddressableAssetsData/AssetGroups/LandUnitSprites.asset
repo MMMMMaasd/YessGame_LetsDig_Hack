@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: LandUnitSprites
+  m_EditorClassIdentifier: 
+  m_GroupName: LandUnitSprites
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 1560b3fb5fc474a8382a933d5320068e
+  m_SerializeEntries:
+  - m_GUID: 95e7d3df202024083bf51fc13c7d3530
+    m_Address: unit_dirt_layer1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 6e3af2cb2448e460cb2d9e10238ee460
+    m_Address: unit_fire_layer1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 87ff3a1d7ec36492e8012ec9046b09a2
+    m_Address: unit_fire_layer2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 0d3f391a1c46a4cee8d0ffee8f44311d
+    m_Address: unit_fire_layer3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: f7353f987333a46cfb7d86f266c88a87
+    m_Address: unit_hardrock_layer1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 446419322d291493a86b613be000c255
+    m_Address: unit_hardrock_layer2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 8f3180975e08f496e8f3967e635c1262
+    m_Address: unit_hardrock_layer3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 11e36b5e9a05940488898ec43711700c
+    m_Address: unit_hardrock_layer4
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: b55d0b4f4244d4b3bbc6737c1a676e32
+    m_Address: unit_hardrock_layer5
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: bc03a3e4b3ec64a98921f37d1c85b423
+    m_Address: unit_rock_layer1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 1c67009a03bab4919bec2f0e7aad9c67
+    m_Address: unit_rock_layer2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: cee995f9cc8db4755bddc9a5e79fd231
+    m_Address: unit_rockpink_layer1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: c2706a704212e468ea3003a8ad4d81e6
+    m_Address: unit_rockpink_layer2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 3f3afd46d4cc0438e93038c19f60d40f
+    m_Address: unit_rockpink_layer3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 705dfaed6d7aa488abb0f779a17ea4e1
+    m_Address: unit_rockpink_layer4
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cee42f24a2372490599724ab9344d0c8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a7c635995afe94a92aeb9641934bba93, type: 2}
+    - {fileID: 11400000, guid: acee6981144b744978dbcd1eb451d7e3, type: 2}

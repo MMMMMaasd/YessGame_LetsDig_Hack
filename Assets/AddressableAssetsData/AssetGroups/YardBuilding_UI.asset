@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: YardBuilding_UI
+  m_EditorClassIdentifier: 
+  m_GroupName: YardBuilding_UI
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 74d201161e69f471b85b09731555f577
+  m_SerializeEntries:
+  - m_GUID: cc40bebbc9445114398ed0781beb0940
+    m_Address: yard_side_room
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 2e7c907e7fe78cd4ab582c98120dd42c
+    m_Address: yard_small_garden
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: f8b3ea9ffb8c5498d8320af0dddaa98a
+    m_Address: yard_stone_lantern
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: d20d6dc939278f9418b425330b84f7e2
+    m_Address: yard_wooden_bench
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 010bc75ccc361c64dad237d53a45fed9
+    m_Address: yard_bamboo_fence
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a3e35797acabd40d8a34d65851bedd26
+    m_Address: yard_small_pond
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 048030cb16cc4884da69397079a9dd0b
+    m_Address: yard_potted_plant
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a664ef41c8f73434189c7381deeaff04
+    m_Address: yard_incense_burner
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e84eb79ac727ed044a388d1a0517f5ff
+    m_Address: yard_red_lantern
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 05c620aaa9782d441a23d8a3f9787886
+    m_Address: yard_stone_table
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 96e0defda828ab54e8c440210b37ed28
+    m_Address: yard_peach_tree
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: ac0cde14a603547ef90fc7de9d95972b
+    m_Address: yard_rock_garden
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 823f869063c46aa4bbe79c143102ecd9
+    m_Address: yard_wooden_screen
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 0c5833ab89a764bd98dc13a1cd88d9c6
+    m_Address: yard_fish_pond
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a3d2d1ef6239f5145b102582afc80f1e
+    m_Address: yard_plum_tree
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 1b26dea3e159f2d4296d73bdca21bc8f
+    m_Address: yard_bamboo_grove
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 718e8cbe76a6a33468fb4c165e438a8c
+    m_Address: yard_golden_tree
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 5d1aae7c2c9861648abd05ae38774e45
+    m_Address: yard_golden_pavilion
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 13ab6b3e0ab83f64b87e76dfe860bd39
+    m_Address: yard_dragon_wall
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 2eccec64bfc07e04fb12c4c150c6a177
+    m_Address: yard_treasure_house
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cee42f24a2372490599724ab9344d0c8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: fab51b372dff847d0a2925f94cf06beb, type: 2}
+    - {fileID: 11400000, guid: 024c136db36fd49c0bd9e7772343724d, type: 2}

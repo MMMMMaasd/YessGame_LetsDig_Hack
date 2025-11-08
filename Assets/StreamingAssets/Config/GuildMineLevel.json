@@ -1,0 +1,62 @@
+[
+  {
+    "Level": 1,
+    "ExpRequired": 0,
+    "RarityBonus": 0.0,
+    "Description": "初级矿工"
+  },
+  {
+    "Level": 2,
+    "ExpRequired": 10000,
+    "RarityBonus": 0.05,
+    "Description": "熟练矿工"
+  },
+  {
+    "Level": 3,
+    "ExpRequired": 30000,
+    "RarityBonus": 0.1,
+    "Description": "专业矿工"
+  },
+  {
+    "Level": 4,
+    "ExpRequired": 60000,
+    "RarityBonus": 0.15,
+    "Description": "资深矿工"
+  },
+  {
+    "Level": 5,
+    "ExpRequired": 100000,
+    "RarityBonus": 0.2,
+    "Description": "大师矿工"
+  },
+  {
+    "Level": 6,
+    "ExpRequired": 150000,
+    "RarityBonus": 0.25,
+    "Description": "宗师矿工"
+  },
+  {
+    "Level": 7,
+    "ExpRequired": 210000,
+    "RarityBonus": 0.3,
+    "Description": "传奇矿工"
+  },
+  {
+    "Level": 8,
+    "ExpRequired": 280000,
+    "RarityBonus": 0.35,
+    "Description": "史诗矿工"
+  },
+  {
+    "Level": 9,
+    "ExpRequired": 360000,
+    "RarityBonus": 0.4,
+    "Description": "无双矿工"
+  },
+  {
+    "Level": 10,
+    "ExpRequired": 450000,
+    "RarityBonus": 0.5,
+    "Description": "神话矿工"
+  }
+]

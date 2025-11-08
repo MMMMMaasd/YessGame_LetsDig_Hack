@@ -1,0 +1,122 @@
+[
+  {
+    "ID": 1,
+    "ItemName": "锄头图纸",
+    "ItemID": 20,
+    "ItemType": "Item",
+    "Amount": 1,
+    "CostMineContribution": 3000,
+    "LimitType": "Daily",
+    "LimitCount": 1,
+    "IconPath": "pickaxe_blueprint_icon",
+    "Description": "高级锄头图纸"
+  },
+  {
+    "ID": 2,
+    "ItemName": "上品淬灵髓液",
+    "ItemID": 16,
+    "ItemType": "Item",
+    "Amount": 1,
+    "CostMineContribution": 2500,
+    "LimitType": "Daily",
+    "LimitCount": 2,
+    "IconPath": "spirit_essence_high_icon",
+    "Description": "顶级强化材料"
+  },
+  {
+    "ID": 3,
+    "ItemName": "中品淬灵髓液",
+    "ItemID": 15,
+    "ItemType": "Item",
+    "Amount": 2,
+    "CostMineContribution": 1500,
+    "LimitType": "Daily",
+    "LimitCount": 3,
+    "IconPath": "spirit_essence_mid_icon",
+    "Description": "中级强化材料"
+  },
+  {
+    "ID": 4,
+    "ItemName": "下品淬灵髓液",
+    "ItemID": 13,
+    "ItemType": "Item",
+    "Amount": 3,
+    "CostMineContribution": 800,
+    "LimitType": "Daily",
+    "LimitCount": 5,
+    "IconPath": "spirit_essence_low_icon",
+    "Description": "初级强化材料"
+  },
+  {
+    "ID": 5,
+    "ItemName": "碧海青鳞碎片",
+    "ItemID": 29,
+    "ItemType": "Item",
+    "Amount": 1,
+    "CostMineContribution": 5000,
+    "LimitType": "Monthly",
+    "LimitCount": 1,
+    "IconPath": "bihaiqlnglin_fragment_icon",
+    "Description": "极品宝物碎片"
+  },
+  {
+    "ID": 6,
+    "ItemName": "极品碎片宝箱",
+    "ItemID": 30,
+    "ItemType": "Item",
+    "Amount": 1,
+    "CostMineContribution": 8000,
+    "LimitType": "Monthly",
+    "LimitCount": 1,
+    "IconPath": "mythic_fragment_box_icon",
+    "Description": "随机极品碎片"
+  },
+  {
+    "ID": 7,
+    "ItemName": "大功德簿",
+    "ItemID": 22,
+    "ItemType": "Item",
+    "Amount": 1,
+    "CostMineContribution": 2000,
+    "LimitType": "Daily",
+    "LimitCount": 3,
+    "IconPath": "merit_book_large_icon",
+    "Description": "官职经验"
+  },
+  {
+    "ID": 8,
+    "ItemName": "翠心珠",
+    "ItemID": 25,
+    "ItemType": "Item",
+    "Amount": 1,
+    "CostMineContribution": 3500,
+    "LimitType": "Monthly",
+    "LimitCount": 2,
+    "IconPath": "emerald_heart_pearl_icon",
+    "Description": "宝物突破材料"
+  },
+  {
+    "ID": 9,
+    "ItemName": "中体力丹",
+    "ItemID": 27,
+    "ItemType": "Item",
+    "Amount": 1,
+    "CostMineContribution": 1000,
+    "LimitType": "Daily",
+    "LimitCount": 5,
+    "IconPath": "medium_stamina_pill_icon",
+    "Description": "体力恢复"
+  },
+  {
+    "ID": 10,
+    "ItemName": "挖矿宝箱",
+    "ItemID": 31,
+    "ItemType": "Item",
+    "Amount": 1,
+    "CostMineContribution": 1500,
+    "LimitType": "Daily",
+    "LimitCount": 3,
+    "IconPath": "mining_treasure_box_icon",
+    "Description": "随机宝物或物品"
+  }
+]

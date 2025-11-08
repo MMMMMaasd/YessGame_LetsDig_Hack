@@ -1,0 +1,7 @@
+Layer,Width,Height,UnitHardness,DefaultUnitID,Description
+1,20,20,1,unit_dirt,第一层-松软土壤
+2,20,20,2,unit_rock,第二层-普通土壤
+3,20,20,3,unit_fire,第三层-紧实土壤
+4,20,20,4,unit_rockpink,第四层-坚硬岩石
+5,20,20,5,unit_hardrock,第五层-硬质岩石
+

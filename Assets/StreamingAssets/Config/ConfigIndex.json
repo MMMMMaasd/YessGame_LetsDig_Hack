@@ -1,0 +1,228 @@
+{
+  "version": "1.0",
+  "export_time": "2025-11-07 16:06:42",
+  "tables": [
+    "GuildMineLayerConfig",
+    "ObtainMethodConfig",
+    "GuildRoleConfig",
+    "LandTreasureDrops",
+    "BattleType",
+    "LandLevelData",
+    "GuildMineConfig",
+    "GuildConfig",
+    "TreasurePools",
+    "GuildMineItemSpawn",
+    "GuildMineTreasureSpawn",
+    "GuildMineSpawnPool",
+    "RarityCoefficient",
+    "GlobalConfig",
+    "MasterParams",
+    "Resource",
+    "YardBuilding",
+    "Level",
+    "GuildConstruction",
+    "LandConfig",
+    "GuildShop",
+    "Building",
+    "Item",
+    "GuildMineLevel",
+    "GuildMineExpReward",
+    "DropTable",
+    "LandUnitGrid",
+    "GuildActivityReward",
+    "LandUnit",
+    "Rank",
+    "ItemPools",
+    "LandItemDrops",
+    "Equipment",
+    "GuildMineLevelConfig",
+    "GuildHonor",
+    "GuildMineRewardConfig",
+    "Game2048Reward",
+    "Treasure",
+    "GuildBargainMerchant",
+    "Quest",
+    "ExponentialProbabilityConfig",
+    "PlayerLevel",
+    "GuildMineDropConfig",
+    "TreasureSkill"
+  ],
+  "table_info": {
+    "GuildMineLayerConfig": {
+      "record_count": 5,
+      "file_name": "GuildMineLayerConfig.json"
+    },
+    "ObtainMethodConfig": {
+      "record_count": 34,
+      "file_name": "ObtainMethodConfig.json"
+    },
+    "GuildRoleConfig": {
+      "record_count": 10,
+      "file_name": "GuildRoleConfig.json"
+    },
+    "LandTreasureDrops": {
+      "record_count": 189,
+      "file_name": "LandTreasureDrops.json"
+    },
+    "BattleType": {
+      "record_count": 5,
+      "file_name": "BattleType.json"
+    },
+    "LandLevelData": {
+      "record_count": 380,
+      "file_name": "LandLevelData.json"
+    },
+    "GuildMineConfig": {
+      "record_count": 10,
+      "file_name": "GuildMineConfig.json"
+    },
+    "GuildConfig": {
+      "record_count": 10,
+      "file_name": "GuildConfig.json"
+    },
+    "TreasurePools": {
+      "record_count": 31,
+      "file_name": "TreasurePools.json"
+    },
+    "GuildMineItemSpawn": {
+      "record_count": 96,
+      "file_name": "GuildMineItemSpawn.json"
+    },
+    "GuildMineTreasureSpawn": {
+      "record_count": 96,
+      "file_name": "GuildMineTreasureSpawn.json"
+    },
+    "GuildMineSpawnPool": {
+      "record_count": 69,
+      "file_name": "GuildMineSpawnPool.json"
+    },
+    "RarityCoefficient": {
+      "record_count": 22,
+      "file_name": "RarityCoefficient.json"
+    },
+    "GlobalConfig": {
+      "record_count": 19,
+      "file_name": "GlobalConfig.json"
+    },
+    "MasterParams": {
+      "record_count": 153,
+      "file_name": "MasterParams.json"
+    },
+    "Resource": {
+      "record_count": 10,
+      "file_name": "Resource.json"
+    },
+    "YardBuilding": {
+      "record_count": 49,
+      "file_name": "YardBuilding.json"
+    },
+    "Level": {
+      "record_count": 50,
+      "file_name": "Level.json"
+    },
+    "GuildConstruction": {
+      "record_count": 100,
+      "file_name": "GuildConstruction.json"
+    },
+    "LandConfig": {
+      "record_count": 30,
+      "file_name": "LandConfig.json"
+    },
+    "GuildShop": {
+      "record_count": 15,
+      "file_name": "GuildShop.json"
+    },
+    "Building": {
+      "record_count": 34,
+      "file_name": "Building.json"
+    },
+    "Item": {
+      "record_count": 159,
+      "file_name": "Item.json"
+    },
+    "GuildMineLevel": {
+      "record_count": 10,
+      "file_name": "GuildMineLevel.json"
+    },
+    "GuildMineExpReward": {
+      "record_count": 3,
+      "file_name": "GuildMineExpReward.json"
+    },
+    "DropTable": {
+      "record_count": 5,
+      "file_name": "DropTable.json"
+    },
+    "LandUnitGrid": {
+      "record_count": 30,
+      "file_name": "LandUnitGrid.json"
+    },
+    "GuildActivityReward": {
+      "record_count": 10,
+      "file_name": "GuildActivityReward.json"
+    },
+    "LandUnit": {
+      "record_count": 6,
+      "file_name": "LandUnit.json"
+    },
+    "Rank": {
+      "record_count": 15,
+      "file_name": "Rank.json"
+    },
+    "ItemPools": {
+      "record_count": 38,
+      "file_name": "ItemPools.json"
+    },
+    "LandItemDrops": {
+      "record_count": 78,
+      "file_name": "LandItemDrops.json"
+    },
+    "Equipment": {
+      "record_count": 22,
+      "file_name": "Equipment.json"
+    },
+    "GuildMineLevelConfig": {
+      "record_count": 10,
+      "file_name": "GuildMineLevelConfig.json"
+    },
+    "GuildHonor": {
+      "record_count": 20,
+      "file_name": "GuildHonor.json"
+    },
+    "GuildMineRewardConfig": {
+      "record_count": 10,
+      "file_name": "GuildMineRewardConfig.json"
+    },
+    "Game2048Reward": {
+      "record_count": 5,
+      "file_name": "Game2048Reward.json"
+    },
+    "Treasure": {
+      "record_count": 69,
+      "file_name": "Treasure.json"
+    },
+    "GuildBargainMerchant": {
+      "record_count": 10,
+      "file_name": "GuildBargainMerchant.json"
+    },
+    "Quest": {
+      "record_count": 10,
+      "file_name": "Quest.json"
+    },
+    "ExponentialProbabilityConfig": {
+      "record_count": 3,
+      "file_name": "ExponentialProbabilityConfig.json"
+    },
+    "PlayerLevel": {
+      "record_count": 40,
+      "file_name": "PlayerLevel.json"
+    },
+    "GuildMineDropConfig": {
+      "record_count": 28,
+      "file_name": "GuildMineDropConfig.json"
+    },
+    "TreasureSkill": {
+      "record_count": 26,
+      "file_name": "TreasureSkill.json"
+    }
+  }
+}

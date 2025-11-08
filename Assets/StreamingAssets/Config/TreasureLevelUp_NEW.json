@@ -1,0 +1,488 @@
+[
+  {
+    "ID": 1,
+    "Rarity": "凡品",
+    "FromLevel": 1,
+    "ToLevel": 2,
+    "HeartEssenceCost": 1,
+    "RarityMultiplier": 1.0,
+    "Description": "凡品宝物1级升级到2级"
+  },
+  {
+    "ID": 2,
+    "Rarity": "下品",
+    "FromLevel": 1,
+    "ToLevel": 2,
+    "HeartEssenceCost": 2,
+    "RarityMultiplier": 1.5,
+    "Description": "下品宝物1级升级到2级"
+  },
+  {
+    "ID": 3,
+    "Rarity": "中品",
+    "FromLevel": 1,
+    "ToLevel": 2,
+    "HeartEssenceCost": 3,
+    "RarityMultiplier": 2.0,
+    "Description": "中品宝物1级升级到2级"
+  },
+  {
+    "ID": 4,
+    "Rarity": "上品",
+    "FromLevel": 1,
+    "ToLevel": 2,
+    "HeartEssenceCost": 5,
+    "RarityMultiplier": 3.0,
+    "Description": "上品宝物1级升级到2级"
+  },
+  {
+    "ID": 5,
+    "Rarity": "极品",
+    "FromLevel": 1,
+    "ToLevel": 2,
+    "HeartEssenceCost": 8,
+    "RarityMultiplier": 4.5,
+    "Description": "极品宝物1级升级到2级"
+  },
+  {
+    "ID": 6,
+    "Rarity": "仙品",
+    "FromLevel": 1,
+    "ToLevel": 2,
+    "HeartEssenceCost": 12,
+    "RarityMultiplier": 6.5,
+    "Description": "仙品宝物1级升级到2级"
+  },
+  {
+    "ID": 7,
+    "Rarity": "完美",
+    "FromLevel": 1,
+    "ToLevel": 2,
+    "HeartEssenceCost": 18,
+    "RarityMultiplier": 9.0,
+    "Description": "完美宝物1级升级到2级"
+  },
+  {
+    "ID": 8,
+    "Rarity": "先天",
+    "FromLevel": 1,
+    "ToLevel": 2,
+    "HeartEssenceCost": 27,
+    "RarityMultiplier": 13.0,
+    "Description": "先天宝物1级升级到2级"
+  },
+  {
+    "ID": 9,
+    "Rarity": "至宝",
+    "FromLevel": 1,
+    "ToLevel": 2,
+    "HeartEssenceCost": 40,
+    "RarityMultiplier": 19.0,
+    "Description": "至宝宝物1级升级到2级"
+  },
+  {
+    "ID": 10,
+    "Rarity": "凡品",
+    "FromLevel": 2,
+    "ToLevel": 3,
+    "HeartEssenceCost": 1,
+    "RarityMultiplier": 1.0,
+    "Description": "凡品宝物2级升级到3级"
+  },
+  {
+    "ID": 11,
+    "Rarity": "下品",
+    "FromLevel": 2,
+    "ToLevel": 3,
+    "HeartEssenceCost": 2,
+    "RarityMultiplier": 1.5,
+    "Description": "下品宝物2级升级到3级"
+  },
+  {
+    "ID": 12,
+    "Rarity": "中品",
+    "FromLevel": 2,
+    "ToLevel": 3,
+    "HeartEssenceCost": 3,
+    "RarityMultiplier": 2.0,
+    "Description": "中品宝物2级升级到3级"
+  },
+  {
+    "ID": 13,
+    "Rarity": "上品",
+    "FromLevel": 2,
+    "ToLevel": 3,
+    "HeartEssenceCost": 5,
+    "RarityMultiplier": 3.0,
+    "Description": "上品宝物2级升级到3级"
+  },
+  {
+    "ID": 14,
+    "Rarity": "极品",
+    "FromLevel": 2,
+    "ToLevel": 3,
+    "HeartEssenceCost": 8,
+    "RarityMultiplier": 4.5,
+    "Description": "极品宝物2级升级到3级"
+  },
+  {
+    "ID": 15,
+    "Rarity": "仙品",
+    "FromLevel": 2,
+    "ToLevel": 3,
+    "HeartEssenceCost": 12,
+    "RarityMultiplier": 6.5,
+    "Description": "仙品宝物2级升级到3级"
+  },
+  {
+    "ID": 16,
+    "Rarity": "完美",
+    "FromLevel": 2,
+    "ToLevel": 3,
+    "HeartEssenceCost": 18,
+    "RarityMultiplier": 9.0,
+    "Description": "完美宝物2级升级到3级"
+  },
+  {
+    "ID": 17,
+    "Rarity": "先天",
+    "FromLevel": 2,
+    "ToLevel": 3,
+    "HeartEssenceCost": 27,
+    "RarityMultiplier": 13.0,
+    "Description": "先天宝物2级升级到3级"
+  },
+  {
+    "ID": 18,
+    "Rarity": "至宝",
+    "FromLevel": 2,
+    "ToLevel": 3,
+    "HeartEssenceCost": 40,
+    "RarityMultiplier": 19.0,
+    "Description": "至宝宝物2级升级到3级"
+  },
+  {
+    "ID": 19,
+    "Rarity": "凡品",
+    "FromLevel": 3,
+    "ToLevel": 4,
+    "HeartEssenceCost": 1,
+    "RarityMultiplier": 1.0,
+    "Description": "凡品宝物3级升级到4级"
+  },
+  {
+    "ID": 20,
+    "Rarity": "下品",
+    "FromLevel": 3,
+    "ToLevel": 4,
+    "HeartEssenceCost": 2,
+    "RarityMultiplier": 1.5,
+    "Description": "下品宝物3级升级到4级"
+  },
+  {
+    "ID": 21,
+    "Rarity": "中品",
+    "FromLevel": 3,
+    "ToLevel": 4,
+    "HeartEssenceCost": 3,
+    "RarityMultiplier": 2.0,
+    "Description": "中品宝物3级升级到4级"
+  },
+  {
+    "ID": 22,
+    "Rarity": "上品",
+    "FromLevel": 3,
+    "ToLevel": 4,
+    "HeartEssenceCost": 5,
+    "RarityMultiplier": 3.0,
+    "Description": "上品宝物3级升级到4级"
+  },
+  {
+    "ID": 23,
+    "Rarity": "极品",
+    "FromLevel": 3,
+    "ToLevel": 4,
+    "HeartEssenceCost": 8,
+    "RarityMultiplier": 4.5,
+    "Description": "极品宝物3级升级到4级"
+  },
+  {
+    "ID": 24,
+    "Rarity": "仙品",
+    "FromLevel": 3,
+    "ToLevel": 4,
+    "HeartEssenceCost": 12,
+    "RarityMultiplier": 6.5,
+    "Description": "仙品宝物3级升级到4级"
+  },
+  {
+    "ID": 25,
+    "Rarity": "完美",
+    "FromLevel": 3,
+    "ToLevel": 4,
+    "HeartEssenceCost": 18,
+    "RarityMultiplier": 9.0,
+    "Description": "完美宝物3级升级到4级"
+  },
+  {
+    "ID": 26,
+    "Rarity": "先天",
+    "FromLevel": 3,
+    "ToLevel": 4,
+    "HeartEssenceCost": 27,
+    "RarityMultiplier": 13.0,
+    "Description": "先天宝物3级升级到4级"
+  },
+  {
+    "ID": 27,
+    "Rarity": "至宝",
+    "FromLevel": 3,
+    "ToLevel": 4,
+    "HeartEssenceCost": 40,
+    "RarityMultiplier": 19.0,
+    "Description": "至宝宝物3级升级到4级"
+  },
+  {
+    "ID": 28,
+    "Rarity": "凡品",
+    "FromLevel": 4,
+    "ToLevel": 5,
+    "HeartEssenceCost": 1,
+    "RarityMultiplier": 1.0,
+    "Description": "凡品宝物4级升级到5级"
+  },
+  {
+    "ID": 29,
+    "Rarity": "下品",
+    "FromLevel": 4,
+    "ToLevel": 5,
+    "HeartEssenceCost": 2,
+    "RarityMultiplier": 1.5,
+    "Description": "下品宝物4级升级到5级"
+  },
+  {
+    "ID": 30,
+    "Rarity": "中品",
+    "FromLevel": 4,
+    "ToLevel": 5,
+    "HeartEssenceCost": 3,
+    "RarityMultiplier": 2.0,
+    "Description": "中品宝物4级升级到5级"
+  },
+  {
+    "ID": 31,
+    "Rarity": "上品",
+    "FromLevel": 4,
+    "ToLevel": 5,
+    "HeartEssenceCost": 5,
+    "RarityMultiplier": 3.0,
+    "Description": "上品宝物4级升级到5级"
+  },
+  {
+    "ID": 32,
+    "Rarity": "极品",
+    "FromLevel": 4,
+    "ToLevel": 5,
+    "HeartEssenceCost": 8,
+    "RarityMultiplier": 4.5,
+    "Description": "极品宝物4级升级到5级"
+  },
+  {
+    "ID": 33,
+    "Rarity": "仙品",
+    "FromLevel": 4,
+    "ToLevel": 5,
+    "HeartEssenceCost": 12,
+    "RarityMultiplier": 6.5,
+    "Description": "仙品宝物4级升级到5级"
+  },
+  {
+    "ID": 34,
+    "Rarity": "完美",
+    "FromLevel": 4,
+    "ToLevel": 5,
+    "HeartEssenceCost": 18,
+    "RarityMultiplier": 9.0,
+    "Description": "完美宝物4级升级到5级"
+  },
+  {
+    "ID": 35,
+    "Rarity": "先天",
+    "FromLevel": 4,
+    "ToLevel": 5,
+    "HeartEssenceCost": 27,
+    "RarityMultiplier": 13.0,
+    "Description": "先天宝物4级升级到5级"
+  },
+  {
+    "ID": 36,
+    "Rarity": "至宝",
+    "FromLevel": 4,
+    "ToLevel": 5,
+    "HeartEssenceCost": 40,
+    "RarityMultiplier": 19.0,
+    "Description": "至宝宝物4级升级到5级"
+  },
+  {
+    "ID": 37,
+    "Rarity": "凡品",
+    "FromLevel": 5,
+    "ToLevel": 6,
+    "HeartEssenceCost": 1,
+    "RarityMultiplier": 1.0,
+    "Description": "凡品宝物5级升级到6级"
+  },
+  {
+    "ID": 38,
+    "Rarity": "下品",
+    "FromLevel": 5,
+    "ToLevel": 6,
+    "HeartEssenceCost": 2,
+    "RarityMultiplier": 1.5,
+    "Description": "下品宝物5级升级到6级"
+  },
+  {
+    "ID": 39,
+    "Rarity": "中品",
+    "FromLevel": 5,
+    "ToLevel": 6,
+    "HeartEssenceCost": 3,
+    "RarityMultiplier": 2.0,
+    "Description": "中品宝物5级升级到6级"
+  },
+  {
+    "ID": 40,
+    "Rarity": "上品",
+    "FromLevel": 5,
+    "ToLevel": 6,
+    "HeartEssenceCost": 5,
+    "RarityMultiplier": 3.0,
+    "Description": "上品宝物5级升级到6级"
+  },
+  {
+    "ID": 41,
+    "Rarity": "极品",
+    "FromLevel": 5,
+    "ToLevel": 6,
+    "HeartEssenceCost": 8,
+    "RarityMultiplier": 4.5,
+    "Description": "极品宝物5级升级到6级"
+  },
+  {
+    "ID": 42,
+    "Rarity": "仙品",
+    "FromLevel": 5,
+    "ToLevel": 6,
+    "HeartEssenceCost": 12,
+    "RarityMultiplier": 6.5,
+    "Description": "仙品宝物5级升级到6级"
+  },
+  {
+    "ID": 43,
+    "Rarity": "完美",
+    "FromLevel": 5,
+    "ToLevel": 6,
+    "HeartEssenceCost": 18,
+    "RarityMultiplier": 9.0,
+    "Description": "完美宝物5级升级到6级"
+  },
+  {
+    "ID": 44,
+    "Rarity": "先天",
+    "FromLevel": 5,
+    "ToLevel": 6,
+    "HeartEssenceCost": 27,
+    "RarityMultiplier": 13.0,
+    "Description": "先天宝物5级升级到6级"
+  },
+  {
+    "ID": 45,
+    "Rarity": "至宝",
+    "FromLevel": 5,
+    "ToLevel": 6,
+    "HeartEssenceCost": 40,
+    "RarityMultiplier": 19.0,
+    "Description": "至宝宝物5级升级到6级"
+  },
+  {
+    "ID": 46,
+    "Rarity": "凡品",
+    "FromLevel": 6,
+    "ToLevel": 7,
+    "HeartEssenceCost": 2,
+    "RarityMultiplier": 1.0,
+    "Description": "凡品宝物6级升级到7级"
+  },
+  {
+    "ID": 47,
+    "Rarity": "下品",
+    "FromLevel": 6,
+    "ToLevel": 7,
+    "HeartEssenceCost": 3,
+    "RarityMultiplier": 1.5,
+    "Description": "下品宝物6级升级到7级"
+  },
+  {
+    "ID": 48,
+    "Rarity": "中品",
+    "FromLevel": 6,
+    "ToLevel": 7,
+    "HeartEssenceCost": 4,
+    "RarityMultiplier": 2.0,
+    "Description": "中品宝物6级升级到7级"
+  },
+  {
+    "ID": 49,
+    "Rarity": "上品",
+    "FromLevel": 6,
+    "ToLevel": 7,
+    "HeartEssenceCost": 6,
+    "RarityMultiplier": 3.0,
+    "Description": "上品宝物6级升级到7级"
+  },
+  {
+    "ID": 50,
+    "Rarity": "极品",
+    "FromLevel": 6,
+    "ToLevel": 7,
+    "HeartEssenceCost": 9,
+    "RarityMultiplier": 4.5,
+    "Description": "极品宝物6级升级到7级"
+  },
+  {
+    "ID": 51,
+    "Rarity": "仙品",
+    "FromLevel": 6,
+    "ToLevel": 7,
+    "HeartEssenceCost": 14,
+    "RarityMultiplier": 6.5,
+    "Description": "仙品宝物6级升级到7级"
+  },
+  {
+    "ID": 52,
+    "Rarity": "完美",
+    "FromLevel": 6,
+    "ToLevel": 7,
+    "HeartEssenceCost": 20,
+    "RarityMultiplier": 9.0,
+    "Description": "完美宝物6级升级到7级"
+  },
+  {
+    "ID": 53,
+    "Rarity": "先天",
+    "FromLevel": 6,
+    "ToLevel": 7,
+    "HeartEssenceCost": 30,
+    "RarityMultiplier": 13.0,
+    "Description": "先天宝物6级升级到7级"
+  },
+  {
+    "ID": 54,
+    "Rarity": "至宝",
+    "FromLevel": 6,
+    "ToLevel": 7,
+    "HeartEssenceCost": 45,
+    "RarityMultiplier": 19.0,
+    "Description": "至宝宝物6级升级到7级"
+  }
+]

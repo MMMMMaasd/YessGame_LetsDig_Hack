@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2867b941e3d13ff4fb911656b0e62569, type: 3}
+  m_Name: "Land_4_2_XJTY_\u7EE3\u9526\u5EAD\u9662"
+  m_EditorClassIdentifier: 
+  landName: "\u7EE3\u9526\u5EAD\u9662"
+  landID: Land_4_2_XJTY
+  landIcon: {fileID: 0}
+  landBackground: {fileID: 0}
+  rows: 11
+  cols: 11
+  landUnitGridCells: []
+  price: 60000
+  _ingotPrice: 600000
+  minObjectCount: 24
+  maxObjectCount: 24
+  treasureDrops:
+  - treasureID: T_StarAltar
+    treasure: {fileID: 0}
+    probability: 0.048
+  - treasureID: T_AzureSeaScale
+    treasure: {fileID: 0}
+    probability: 0.046
+  - treasureID: T_FangTianHuaJi
+    treasure: {fileID: 0}
+    probability: 0.044
+  - treasureID: T_PurpleFlameStone
+    treasure: {fileID: 0}
+    probability: 0.042
+  - treasureID: T_PurpleThunderMace
+    treasure: {fileID: 0}
+    probability: 0.04
+  - treasureID: T_BlazingTripleHalberd
+    treasure: {fileID: 0}
+    probability: 0.038
+  - treasureID: T_GoldenDragonSeal
+    treasure: {fileID: 0}
+    probability: 0.036
+  - treasureID: T_GoldenSacredBox
+    treasure: {fileID: 0}
+    probability: 0.034
+  - treasureID: T_DragonSword
+    treasure: {fileID: 0}
+    probability: 0.032
+  - treasureID: T_MagicBrush
+    treasure: {fileID: 0}
+    probability: 0.03
+  - treasureID: T_GoldStarAltar
+    treasure: {fileID: 0}
+    probability: 0.028
+  - treasureID: T_GoldenSword
+    treasure: {fileID: 0}
+    probability: 0.026
+  - treasureID: T_QingLongYanYueDao
+    treasure: {fileID: 0}
+    probability: 0.024
+  - treasureID: T_PhoenixMirror
+    treasure: {fileID: 0}
+    probability: 0.022
+  - treasureID: T_BronzeDivineCauldron
+    treasure: {fileID: 0}
+    probability: 0.02
+  - treasureID: T_SoulDevouringBlade
+    treasure: {fileID: 0}
+    probability: 0.018
+  - treasureID: T_SupremeTrident
+    treasure: {fileID: 0}
+    probability: 0.015
+  - treasureID: T_JadeSpiritOrb
+    treasure: {fileID: 0}
+    probability: 0.012
+  itemDrops:
+  - itemID: 1
+    probability: 0.021945
+    itemName: 
+    itemRarity: 
+  - itemID: 14
+    probability: 0.034137
+    itemName: 
+    itemRarity: 
+  - itemID: 13
+    probability: 0.034137
+    itemName: 
+    itemRarity: 
+  - itemID: 15
+    probability: 0.034137
+    itemName: 
+    itemRarity: 
+  - itemID: 26
+    probability: 0.034137
+    itemName: 
+    itemRarity: 
+  - itemID: 27
+    probability: 0.036575
+    itemName: 
+    itemRarity: 
+  - itemID: 21
+    probability: 0.036575
+    itemName: 
+    itemRarity: 
+  - itemID: 43
+    probability: 0.030479
+    itemName: 
+    itemRarity: 
+  - itemID: 16
+    probability: 0.042671
+    itemName: 
+    itemRarity: 
+  - itemID: 32
+    probability: 0.042671
+    itemName: 
+    itemRarity: 
+  - itemID: 33
+    probability: 0.036575
+    itemName: 
+    itemRarity: 
+  - itemID: 34
+    probability: 0.036575
+    itemName: 
+    itemRarity: 
+  - itemID: 35
+    probability: 0.024384
+    itemName: 
+    itemRarity: 
+  description: "\u5EAD\u9662\u6DF1\u6DF1\uFF0C\u5B9D\u7269\u91CD\u91CD"
+  useCustomLevelConfig: 0
+  baseExpPerDig: 4
+  maxLevel: 10
+  levelDataList: []

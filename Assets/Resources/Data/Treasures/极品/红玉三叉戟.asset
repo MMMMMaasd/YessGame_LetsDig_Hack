@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54c8a70dfdb9d4d1c954981da11f30da, type: 3}
+  m_Name: "\u7EA2\u7389\u4E09\u53C9\u621F"
+  m_EditorClassIdentifier: 
+  Treasure_ID: T_BlazingTripleHalberd
+  treasureName: "\u7EA2\u7389\u4E09\u53C9\u621F"
+  Shape:
+  - {x: 0, y: 0}
+  - {x: 0, y: 1}
+  PartSprites:
+  - {fileID: 21300000, guid: ea8560f067c6d0d428b598d2dfe57502, type: 3}
+  - {fileID: 21300000, guid: bce931d90938bdc4ca57a492c3b00aa6, type: 3}
+  FullSprite: {fileID: 21300000, guid: a5b60f47b34ecff47b9c76fed1bf4c4e, type: 3}
+  IsInLand: 0
+  IsInInventory: 0
+  PassiveIncome: 53
+  Rarity: 4
+  Level: 1
+  Description: 
+  BaseValue: 850

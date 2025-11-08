@@ -1,0 +1,62 @@
+[
+  {
+    "Level": 1,
+    "RequiredExp": 0,
+    "RarityBonus": 0,
+    "Description": "初级矿山"
+  },
+  {
+    "Level": 2,
+    "RequiredExp": 5000,
+    "RarityBonus": 5,
+    "Description": "基础矿山"
+  },
+  {
+    "Level": 3,
+    "RequiredExp": 15000,
+    "RarityBonus": 10,
+    "Description": "进阶矿山"
+  },
+  {
+    "Level": 4,
+    "RequiredExp": 35000,
+    "RarityBonus": 15,
+    "Description": "高级矿山"
+  },
+  {
+    "Level": 5,
+    "RequiredExp": 70000,
+    "RarityBonus": 20,
+    "Description": "精英矿山"
+  },
+  {
+    "Level": 6,
+    "RequiredExp": 120000,
+    "RarityBonus": 25,
+    "Description": "专家矿山"
+  },
+  {
+    "Level": 7,
+    "RequiredExp": 200000,
+    "RarityBonus": 30,
+    "Description": "大师矿山"
+  },
+  {
+    "Level": 8,
+    "RequiredExp": 320000,
+    "RarityBonus": 35,
+    "Description": "宗师矿山"
+  },
+  {
+    "Level": 9,
+    "RequiredExp": 500000,
+    "RarityBonus": 40,
+    "Description": "传奇矿山"
+  },
+  {
+    "Level": 10,
+    "RequiredExp": 800000,
+    "RarityBonus": 50,
+    "Description": "神话矿山"
+  }
+]

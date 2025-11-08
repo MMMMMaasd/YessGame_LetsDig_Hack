@@ -1,0 +1,4 @@
+ActionType,GuildExp,PlayerContribution,Description
+DigCell,0,1,挖掘一个格子一层（每层）
+FindItem,100,100,挖到任意物品
+FindTreasure,100,500,挖到任意宝物

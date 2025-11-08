@@ -1,0 +1,650 @@
+[
+  {
+    "ID": 1,
+    "Rarity": "凡品",
+    "BreakthroughLevel": 100,
+    "NewMaxLevel": 150,
+    "ConcentrationDewCost": 10,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "凡品宝物100级突破到150级上限，需要10个凝心露"
+  },
+  {
+    "ID": 2,
+    "Rarity": "下品",
+    "BreakthroughLevel": 100,
+    "NewMaxLevel": 150,
+    "ConcentrationDewCost": 15,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "下品宝物100级突破到150级上限，需要15个凝心露"
+  },
+  {
+    "ID": 3,
+    "Rarity": "中品",
+    "BreakthroughLevel": 100,
+    "NewMaxLevel": 150,
+    "ConcentrationDewCost": 20,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "中品宝物100级突破到150级上限，需要20个凝心露"
+  },
+  {
+    "ID": 4,
+    "Rarity": "上品",
+    "BreakthroughLevel": 100,
+    "NewMaxLevel": 150,
+    "ConcentrationDewCost": 30,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "上品宝物100级突破到150级上限，需要30个凝心露"
+  },
+  {
+    "ID": 5,
+    "Rarity": "极品",
+    "BreakthroughLevel": 100,
+    "NewMaxLevel": 150,
+    "ConcentrationDewCost": 45,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "极品宝物100级突破到150级上限，需要45个凝心露"
+  },
+  {
+    "ID": 6,
+    "Rarity": "仙品",
+    "BreakthroughLevel": 100,
+    "NewMaxLevel": 150,
+    "ConcentrationDewCost": 65,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "仙品宝物100级突破到150级上限，需要65个凝心露"
+  },
+  {
+    "ID": 7,
+    "Rarity": "完美",
+    "BreakthroughLevel": 100,
+    "NewMaxLevel": 150,
+    "ConcentrationDewCost": 90,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "完美宝物100级突破到150级上限，需要90个凝心露"
+  },
+  {
+    "ID": 8,
+    "Rarity": "先天",
+    "BreakthroughLevel": 100,
+    "NewMaxLevel": 150,
+    "ConcentrationDewCost": 130,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "先天宝物100级突破到150级上限，需要130个凝心露"
+  },
+  {
+    "ID": 9,
+    "Rarity": "至宝",
+    "BreakthroughLevel": 100,
+    "NewMaxLevel": 150,
+    "ConcentrationDewCost": 190,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "至宝宝物100级突破到150级上限，需要190个凝心露"
+  },
+  {
+    "ID": 10,
+    "Rarity": "凡品",
+    "BreakthroughLevel": 150,
+    "NewMaxLevel": 200,
+    "ConcentrationDewCost": 20,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "凡品宝物150级突破到200级上限，需要20个凝心露"
+  },
+  {
+    "ID": 11,
+    "Rarity": "下品",
+    "BreakthroughLevel": 150,
+    "NewMaxLevel": 200,
+    "ConcentrationDewCost": 30,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "下品宝物150级突破到200级上限，需要30个凝心露"
+  },
+  {
+    "ID": 12,
+    "Rarity": "中品",
+    "BreakthroughLevel": 150,
+    "NewMaxLevel": 200,
+    "ConcentrationDewCost": 40,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "中品宝物150级突破到200级上限，需要40个凝心露"
+  },
+  {
+    "ID": 13,
+    "Rarity": "上品",
+    "BreakthroughLevel": 150,
+    "NewMaxLevel": 200,
+    "ConcentrationDewCost": 60,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "上品宝物150级突破到200级上限，需要60个凝心露"
+  },
+  {
+    "ID": 14,
+    "Rarity": "极品",
+    "BreakthroughLevel": 150,
+    "NewMaxLevel": 200,
+    "ConcentrationDewCost": 90,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "极品宝物150级突破到200级上限，需要90个凝心露"
+  },
+  {
+    "ID": 15,
+    "Rarity": "仙品",
+    "BreakthroughLevel": 150,
+    "NewMaxLevel": 200,
+    "ConcentrationDewCost": 130,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "仙品宝物150级突破到200级上限，需要130个凝心露"
+  },
+  {
+    "ID": 16,
+    "Rarity": "完美",
+    "BreakthroughLevel": 150,
+    "NewMaxLevel": 200,
+    "ConcentrationDewCost": 180,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "完美宝物150级突破到200级上限，需要180个凝心露"
+  },
+  {
+    "ID": 17,
+    "Rarity": "先天",
+    "BreakthroughLevel": 150,
+    "NewMaxLevel": 200,
+    "ConcentrationDewCost": 260,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "先天宝物150级突破到200级上限，需要260个凝心露"
+  },
+  {
+    "ID": 18,
+    "Rarity": "至宝",
+    "BreakthroughLevel": 150,
+    "NewMaxLevel": 200,
+    "ConcentrationDewCost": 380,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "至宝宝物150级突破到200级上限，需要380个凝心露"
+  },
+  {
+    "ID": 19,
+    "Rarity": "凡品",
+    "BreakthroughLevel": 200,
+    "NewMaxLevel": 250,
+    "ConcentrationDewCost": 35,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "凡品宝物200级突破到250级上限，需要35个凝心露"
+  },
+  {
+    "ID": 20,
+    "Rarity": "下品",
+    "BreakthroughLevel": 200,
+    "NewMaxLevel": 250,
+    "ConcentrationDewCost": 52,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "下品宝物200级突破到250级上限，需要52个凝心露"
+  },
+  {
+    "ID": 21,
+    "Rarity": "中品",
+    "BreakthroughLevel": 200,
+    "NewMaxLevel": 250,
+    "ConcentrationDewCost": 70,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "中品宝物200级突破到250级上限，需要70个凝心露"
+  },
+  {
+    "ID": 22,
+    "Rarity": "上品",
+    "BreakthroughLevel": 200,
+    "NewMaxLevel": 250,
+    "ConcentrationDewCost": 105,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "上品宝物200级突破到250级上限，需要105个凝心露"
+  },
+  {
+    "ID": 23,
+    "Rarity": "极品",
+    "BreakthroughLevel": 200,
+    "NewMaxLevel": 250,
+    "ConcentrationDewCost": 157,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "极品宝物200级突破到250级上限，需要157个凝心露"
+  },
+  {
+    "ID": 24,
+    "Rarity": "仙品",
+    "BreakthroughLevel": 200,
+    "NewMaxLevel": 250,
+    "ConcentrationDewCost": 227,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "仙品宝物200级突破到250级上限，需要227个凝心露"
+  },
+  {
+    "ID": 25,
+    "Rarity": "完美",
+    "BreakthroughLevel": 200,
+    "NewMaxLevel": 250,
+    "ConcentrationDewCost": 315,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "完美宝物200级突破到250级上限，需要315个凝心露"
+  },
+  {
+    "ID": 26,
+    "Rarity": "先天",
+    "BreakthroughLevel": 200,
+    "NewMaxLevel": 250,
+    "ConcentrationDewCost": 455,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "先天宝物200级突破到250级上限，需要455个凝心露"
+  },
+  {
+    "ID": 27,
+    "Rarity": "至宝",
+    "BreakthroughLevel": 200,
+    "NewMaxLevel": 250,
+    "ConcentrationDewCost": 665,
+    "EmeraldHeartPearlCost": 0,
+    "Description": "至宝宝物200级突破到250级上限，需要665个凝心露"
+  },
+  {
+    "ID": 28,
+    "Rarity": "凡品",
+    "BreakthroughLevel": 250,
+    "NewMaxLevel": 300,
+    "ConcentrationDewCost": 60,
+    "EmeraldHeartPearlCost": 10,
+    "Description": "凡品宝物250级突破到300级上限，需要60个凝心露和10个翠心珠"
+  },
+  {
+    "ID": 29,
+    "Rarity": "下品",
+    "BreakthroughLevel": 250,
+    "NewMaxLevel": 300,
+    "ConcentrationDewCost": 90,
+    "EmeraldHeartPearlCost": 15,
+    "Description": "下品宝物250级突破到300级上限，需要90个凝心露和15个翠心珠"
+  },
+  {
+    "ID": 30,
+    "Rarity": "中品",
+    "BreakthroughLevel": 250,
+    "NewMaxLevel": 300,
+    "ConcentrationDewCost": 120,
+    "EmeraldHeartPearlCost": 20,
+    "Description": "中品宝物250级突破到300级上限，需要120个凝心露和20个翠心珠"
+  },
+  {
+    "ID": 31,
+    "Rarity": "上品",
+    "BreakthroughLevel": 250,
+    "NewMaxLevel": 300,
+    "ConcentrationDewCost": 180,
+    "EmeraldHeartPearlCost": 30,
+    "Description": "上品宝物250级突破到300级上限，需要180个凝心露和30个翠心珠"
+  },
+  {
+    "ID": 32,
+    "Rarity": "极品",
+    "BreakthroughLevel": 250,
+    "NewMaxLevel": 300,
+    "ConcentrationDewCost": 270,
+    "EmeraldHeartPearlCost": 45,
+    "Description": "极品宝物250级突破到300级上限，需要270个凝心露和45个翠心珠"
+  },
+  {
+    "ID": 33,
+    "Rarity": "仙品",
+    "BreakthroughLevel": 250,
+    "NewMaxLevel": 300,
+    "ConcentrationDewCost": 390,
+    "EmeraldHeartPearlCost": 65,
+    "Description": "仙品宝物250级突破到300级上限，需要390个凝心露和65个翠心珠"
+  },
+  {
+    "ID": 34,
+    "Rarity": "完美",
+    "BreakthroughLevel": 250,
+    "NewMaxLevel": 300,
+    "ConcentrationDewCost": 540,
+    "EmeraldHeartPearlCost": 90,
+    "Description": "完美宝物250级突破到300级上限，需要540个凝心露和90个翠心珠"
+  },
+  {
+    "ID": 35,
+    "Rarity": "先天",
+    "BreakthroughLevel": 250,
+    "NewMaxLevel": 300,
+    "ConcentrationDewCost": 780,
+    "EmeraldHeartPearlCost": 130,
+    "Description": "先天宝物250级突破到300级上限，需要780个凝心露和130个翠心珠"
+  },
+  {
+    "ID": 36,
+    "Rarity": "至宝",
+    "BreakthroughLevel": 250,
+    "NewMaxLevel": 300,
+    "ConcentrationDewCost": 1140,
+    "EmeraldHeartPearlCost": 190,
+    "Description": "至宝宝物250级突破到300级上限，需要1140个凝心露和190个翠心珠"
+  },
+  {
+    "ID": 37,
+    "Rarity": "凡品",
+    "BreakthroughLevel": 300,
+    "NewMaxLevel": 350,
+    "ConcentrationDewCost": 100,
+    "EmeraldHeartPearlCost": 20,
+    "Description": "凡品宝物300级突破到350级上限，需要100个凝心露和20个翠心珠"
+  },
+  {
+    "ID": 38,
+    "Rarity": "下品",
+    "BreakthroughLevel": 300,
+    "NewMaxLevel": 350,
+    "ConcentrationDewCost": 150,
+    "EmeraldHeartPearlCost": 30,
+    "Description": "下品宝物300级突破到350级上限，需要150个凝心露和30个翠心珠"
+  },
+  {
+    "ID": 39,
+    "Rarity": "中品",
+    "BreakthroughLevel": 300,
+    "NewMaxLevel": 350,
+    "ConcentrationDewCost": 200,
+    "EmeraldHeartPearlCost": 40,
+    "Description": "中品宝物300级突破到350级上限，需要200个凝心露和40个翠心珠"
+  },
+  {
+    "ID": 40,
+    "Rarity": "上品",
+    "BreakthroughLevel": 300,
+    "NewMaxLevel": 350,
+    "ConcentrationDewCost": 300,
+    "EmeraldHeartPearlCost": 60,
+    "Description": "上品宝物300级突破到350级上限，需要300个凝心露和60个翠心珠"
+  },
+  {
+    "ID": 41,
+    "Rarity": "极品",
+    "BreakthroughLevel": 300,
+    "NewMaxLevel": 350,
+    "ConcentrationDewCost": 450,
+    "EmeraldHeartPearlCost": 90,
+    "Description": "极品宝物300级突破到350级上限，需要450个凝心露和90个翠心珠"
+  },
+  {
+    "ID": 42,
+    "Rarity": "仙品",
+    "BreakthroughLevel": 300,
+    "NewMaxLevel": 350,
+    "ConcentrationDewCost": 650,
+    "EmeraldHeartPearlCost": 130,
+    "Description": "仙品宝物300级突破到350级上限，需要650个凝心露和130个翠心珠"
+  },
+  {
+    "ID": 43,
+    "Rarity": "完美",
+    "BreakthroughLevel": 300,
+    "NewMaxLevel": 350,
+    "ConcentrationDewCost": 900,
+    "EmeraldHeartPearlCost": 180,
+    "Description": "完美宝物300级突破到350级上限，需要900个凝心露和180个翠心珠"
+  },
+  {
+    "ID": 44,
+    "Rarity": "先天",
+    "BreakthroughLevel": 300,
+    "NewMaxLevel": 350,
+    "ConcentrationDewCost": 1300,
+    "EmeraldHeartPearlCost": 260,
+    "Description": "先天宝物300级突破到350级上限，需要1300个凝心露和260个翠心珠"
+  },
+  {
+    "ID": 45,
+    "Rarity": "至宝",
+    "BreakthroughLevel": 300,
+    "NewMaxLevel": 350,
+    "ConcentrationDewCost": 1900,
+    "EmeraldHeartPearlCost": 380,
+    "Description": "至宝宝物300级突破到350级上限，需要1900个凝心露和380个翠心珠"
+  },
+  {
+    "ID": 46,
+    "Rarity": "凡品",
+    "BreakthroughLevel": 350,
+    "NewMaxLevel": 400,
+    "ConcentrationDewCost": 160,
+    "EmeraldHeartPearlCost": 35,
+    "Description": "凡品宝物350级突破到400级上限，需要160个凝心露和35个翠心珠"
+  },
+  {
+    "ID": 47,
+    "Rarity": "下品",
+    "BreakthroughLevel": 350,
+    "NewMaxLevel": 400,
+    "ConcentrationDewCost": 240,
+    "EmeraldHeartPearlCost": 52,
+    "Description": "下品宝物350级突破到400级上限，需要240个凝心露和52个翠心珠"
+  },
+  {
+    "ID": 48,
+    "Rarity": "中品",
+    "BreakthroughLevel": 350,
+    "NewMaxLevel": 400,
+    "ConcentrationDewCost": 320,
+    "EmeraldHeartPearlCost": 70,
+    "Description": "中品宝物350级突破到400级上限，需要320个凝心露和70个翠心珠"
+  },
+  {
+    "ID": 49,
+    "Rarity": "上品",
+    "BreakthroughLevel": 350,
+    "NewMaxLevel": 400,
+    "ConcentrationDewCost": 480,
+    "EmeraldHeartPearlCost": 105,
+    "Description": "上品宝物350级突破到400级上限，需要480个凝心露和105个翠心珠"
+  },
+  {
+    "ID": 50,
+    "Rarity": "极品",
+    "BreakthroughLevel": 350,
+    "NewMaxLevel": 400,
+    "ConcentrationDewCost": 720,
+    "EmeraldHeartPearlCost": 157,
+    "Description": "极品宝物350级突破到400级上限，需要720个凝心露和157个翠心珠"
+  },
+  {
+    "ID": 51,
+    "Rarity": "仙品",
+    "BreakthroughLevel": 350,
+    "NewMaxLevel": 400,
+    "ConcentrationDewCost": 1040,
+    "EmeraldHeartPearlCost": 227,
+    "Description": "仙品宝物350级突破到400级上限，需要1040个凝心露和227个翠心珠"
+  },
+  {
+    "ID": 52,
+    "Rarity": "完美",
+    "BreakthroughLevel": 350,
+    "NewMaxLevel": 400,
+    "ConcentrationDewCost": 1440,
+    "EmeraldHeartPearlCost": 315,
+    "Description": "完美宝物350级突破到400级上限，需要1440个凝心露和315个翠心珠"
+  },
+  {
+    "ID": 53,
+    "Rarity": "先天",
+    "BreakthroughLevel": 350,
+    "NewMaxLevel": 400,
+    "ConcentrationDewCost": 2080,
+    "EmeraldHeartPearlCost": 455,
+    "Description": "先天宝物350级突破到400级上限，需要2080个凝心露和455个翠心珠"
+  },
+  {
+    "ID": 54,
+    "Rarity": "至宝",
+    "BreakthroughLevel": 350,
+    "NewMaxLevel": 400,
+    "ConcentrationDewCost": 3040,
+    "EmeraldHeartPearlCost": 665,
+    "Description": "至宝宝物350级突破到400级上限，需要3040个凝心露和665个翠心珠"
+  },
+  {
+    "ID": 55,
+    "Rarity": "凡品",
+    "BreakthroughLevel": 400,
+    "NewMaxLevel": 450,
+    "ConcentrationDewCost": 250,
+    "EmeraldHeartPearlCost": 60,
+    "Description": "凡品宝物400级突破到450级上限，需要250个凝心露和60个翠心珠"
+  },
+  {
+    "ID": 56,
+    "Rarity": "下品",
+    "BreakthroughLevel": 400,
+    "NewMaxLevel": 450,
+    "ConcentrationDewCost": 375,
+    "EmeraldHeartPearlCost": 90,
+    "Description": "下品宝物400级突破到450级上限，需要375个凝心露和90个翠心珠"
+  },
+  {
+    "ID": 57,
+    "Rarity": "中品",
+    "BreakthroughLevel": 400,
+    "NewMaxLevel": 450,
+    "ConcentrationDewCost": 500,
+    "EmeraldHeartPearlCost": 120,
+    "Description": "中品宝物400级突破到450级上限，需要500个凝心露和120个翠心珠"
+  },
+  {
+    "ID": 58,
+    "Rarity": "上品",
+    "BreakthroughLevel": 400,
+    "NewMaxLevel": 450,
+    "ConcentrationDewCost": 750,
+    "EmeraldHeartPearlCost": 180,
+    "Description": "上品宝物400级突破到450级上限，需要750个凝心露和180个翠心珠"
+  },
+  {
+    "ID": 59,
+    "Rarity": "极品",
+    "BreakthroughLevel": 400,
+    "NewMaxLevel": 450,
+    "ConcentrationDewCost": 1125,
+    "EmeraldHeartPearlCost": 270,
+    "Description": "极品宝物400级突破到450级上限，需要1125个凝心露和270个翠心珠"
+  },
+  {
+    "ID": 60,
+    "Rarity": "仙品",
+    "BreakthroughLevel": 400,
+    "NewMaxLevel": 450,
+    "ConcentrationDewCost": 1625,
+    "EmeraldHeartPearlCost": 390,
+    "Description": "仙品宝物400级突破到450级上限，需要1625个凝心露和390个翠心珠"
+  },
+  {
+    "ID": 61,
+    "Rarity": "完美",
+    "BreakthroughLevel": 400,
+    "NewMaxLevel": 450,
+    "ConcentrationDewCost": 2250,
+    "EmeraldHeartPearlCost": 540,
+    "Description": "完美宝物400级突破到450级上限，需要2250个凝心露和540个翠心珠"
+  },
+  {
+    "ID": 62,
+    "Rarity": "先天",
+    "BreakthroughLevel": 400,
+    "NewMaxLevel": 450,
+    "ConcentrationDewCost": 3250,
+    "EmeraldHeartPearlCost": 780,
+    "Description": "先天宝物400级突破到450级上限，需要3250个凝心露和780个翠心珠"
+  },
+  {
+    "ID": 63,
+    "Rarity": "至宝",
+    "BreakthroughLevel": 400,
+    "NewMaxLevel": 450,
+    "ConcentrationDewCost": 4750,
+    "EmeraldHeartPearlCost": 1140,
+    "Description": "至宝宝物400级突破到450级上限，需要4750个凝心露和1140个翠心珠"
+  },
+  {
+    "ID": 64,
+    "Rarity": "凡品",
+    "BreakthroughLevel": 450,
+    "NewMaxLevel": 500,
+    "ConcentrationDewCost": 380,
+    "EmeraldHeartPearlCost": 100,
+    "Description": "凡品宝物450级突破到500级上限，需要380个凝心露和100个翠心珠"
+  },
+  {
+    "ID": 65,
+    "Rarity": "下品",
+    "BreakthroughLevel": 450,
+    "NewMaxLevel": 500,
+    "ConcentrationDewCost": 570,
+    "EmeraldHeartPearlCost": 150,
+    "Description": "下品宝物450级突破到500级上限，需要570个凝心露和150个翠心珠"
+  },
+  {
+    "ID": 66,
+    "Rarity": "中品",
+    "BreakthroughLevel": 450,
+    "NewMaxLevel": 500,
+    "ConcentrationDewCost": 760,
+    "EmeraldHeartPearlCost": 200,
+    "Description": "中品宝物450级突破到500级上限，需要760个凝心露和200个翠心珠"
+  },
+  {
+    "ID": 67,
+    "Rarity": "上品",
+    "BreakthroughLevel": 450,
+    "NewMaxLevel": 500,
+    "ConcentrationDewCost": 1140,
+    "EmeraldHeartPearlCost": 300,
+    "Description": "上品宝物450级突破到500级上限，需要1140个凝心露和300个翠心珠"
+  },
+  {
+    "ID": 68,
+    "Rarity": "极品",
+    "BreakthroughLevel": 450,
+    "NewMaxLevel": 500,
+    "ConcentrationDewCost": 1710,
+    "EmeraldHeartPearlCost": 450,
+    "Description": "极品宝物450级突破到500级上限，需要1710个凝心露和450个翠心珠"
+  },
+  {
+    "ID": 69,
+    "Rarity": "仙品",
+    "BreakthroughLevel": 450,
+    "NewMaxLevel": 500,
+    "ConcentrationDewCost": 2470,
+    "EmeraldHeartPearlCost": 650,
+    "Description": "仙品宝物450级突破到500级上限，需要2470个凝心露和650个翠心珠"
+  },
+  {
+    "ID": 70,
+    "Rarity": "完美",
+    "BreakthroughLevel": 450,
+    "NewMaxLevel": 500,
+    "ConcentrationDewCost": 3420,
+    "EmeraldHeartPearlCost": 900,
+    "Description": "完美宝物450级突破到500级上限，需要3420个凝心露和900个翠心珠"
+  },
+  {
+    "ID": 71,
+    "Rarity": "先天",
+    "BreakthroughLevel": 450,
+    "NewMaxLevel": 500,
+    "ConcentrationDewCost": 4940,
+    "EmeraldHeartPearlCost": 1300,
+    "Description": "先天宝物450级突破到500级上限，需要4940个凝心露和1300个翠心珠"
+  },
+  {
+    "ID": 72,
+    "Rarity": "至宝",
+    "BreakthroughLevel": 450,
+    "NewMaxLevel": 500,
+    "ConcentrationDewCost": 7220,
+    "EmeraldHeartPearlCost": 1900,
+    "Description": "至宝宝物450级突破到500级上限，需要7220个凝心露和1900个翠心珠"
+  }
+]

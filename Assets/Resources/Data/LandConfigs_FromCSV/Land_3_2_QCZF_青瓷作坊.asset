@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2867b941e3d13ff4fb911656b0e62569, type: 3}
+  m_Name: "Land_3_2_QCZF_\u9752\u74F7\u4F5C\u574A"
+  m_EditorClassIdentifier: 
+  landName: "\u9752\u74F7\u4F5C\u574A"
+  landID: Land_3_2_QCZF
+  landIcon: {fileID: 0}
+  landBackground: {fileID: 0}
+  rows: 10
+  cols: 10
+  landUnitGridCells: []
+  price: 10000
+  _ingotPrice: 100000
+  minObjectCount: 22
+  maxObjectCount: 22
+  treasureDrops:
+  - treasureID: T_PhoenixFeatherSword
+    treasure: {fileID: 0}
+    probability: 0.065
+  - treasureID: T_FrostDivineHalberd
+    treasure: {fileID: 0}
+    probability: 0.062
+  - treasureID: T_JadeBoneStaff
+    treasure: {fileID: 0}
+    probability: 0.058
+  - treasureID: T_CinnabarTreasureBox
+    treasure: {fileID: 0}
+    probability: 0.055
+  - treasureID: T_VermilionBirdStaff
+    treasure: {fileID: 0}
+    probability: 0.052
+  - treasureID: T_DragonSoulScimitar
+    treasure: {fileID: 0}
+    probability: 0.048
+  - treasureID: T_StarAltar
+    treasure: {fileID: 0}
+    probability: 0.045
+  - treasureID: T_AzureSeaScale
+    treasure: {fileID: 0}
+    probability: 0.042
+  - treasureID: T_FangTianHuaJi
+    treasure: {fileID: 0}
+    probability: 0.038
+  - treasureID: T_PurpleFlameStone
+    treasure: {fileID: 0}
+    probability: 0.035
+  - treasureID: T_PurpleThunderMace
+    treasure: {fileID: 0}
+    probability: 0.032
+  - treasureID: T_GoldenDragonSeal
+    treasure: {fileID: 0}
+    probability: 0.028
+  - treasureID: T_GoldenSacredBox
+    treasure: {fileID: 0}
+    probability: 0.025
+  - treasureID: T_DragonSword
+    treasure: {fileID: 0}
+    probability: 0.022
+  - treasureID: T_MagicBrush
+    treasure: {fileID: 0}
+    probability: 0.018
+  - treasureID: T_GoldStarAltar
+    treasure: {fileID: 0}
+    probability: 0.015
+  - treasureID: T_GoldenSword
+    treasure: {fileID: 0}
+    probability: 0.01
+  itemDrops:
+  - itemID: 1
+    probability: 0.031818
+    itemName: 
+    itemRarity: 
+  - itemID: 14
+    probability: 0.037121
+    itemName: 
+    itemRarity: 
+  - itemID: 13
+    probability: 0.037121
+    itemName: 
+    itemRarity: 
+  - itemID: 15
+    probability: 0.037121
+    itemName: 
+    itemRarity: 
+  - itemID: 26
+    probability: 0.031818
+    itemName: 
+    itemRarity: 
+  - itemID: 27
+    probability: 0.031818
+    itemName: 
+    itemRarity: 
+  - itemID: 21
+    probability: 0.031818
+    itemName: 
+    itemRarity: 
+  - itemID: 43
+    probability: 0.026515
+    itemName: 
+    itemRarity: 
+  - itemID: 16
+    probability: 0.031818
+    itemName: 
+    itemRarity: 
+  - itemID: 32
+    probability: 0.031818
+    itemName: 
+    itemRarity: 
+  - itemID: 33
+    probability: 0.021212
+    itemName: 
+    itemRarity: 
+  description: "\u4F5C\u574A\u4E2D\u9057\u7559\u7684\u74F7\u5668\u4EF7\u503C\u8FDE\u57CE"
+  useCustomLevelConfig: 0
+  baseExpPerDig: 3
+  maxLevel: 10
+  levelDataList: []

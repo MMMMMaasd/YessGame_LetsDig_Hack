@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "export_time": "2025-09-25 05:21:52",
+  "tables": [
+    "Resource",
+    "Level",
+    "Building",
+    "Item",
+    "DropTable",
+    "Equipment",
+    "Treasure",
+    "Quest",
+    "PlayerLevel"
+  ],
+  "table_info": {
+    "Resource": {
+      "record_count": 10,
+      "file_name": "Resource.json"
+    },
+    "Level": {
+      "record_count": 25,
+      "file_name": "Level.json"
+    },
+    "Building": {
+      "record_count": 34,
+      "file_name": "Building.json"
+    },
+    "Item": {
+      "record_count": 4,
+      "file_name": "Item.json"
+    },
+    "DropTable": {
+      "record_count": 5,
+      "file_name": "DropTable.json"
+    },
+    "Equipment": {
+      "record_count": 22,
+      "file_name": "Equipment.json"
+    },
+    "Treasure": {
+      "record_count": 56,
+      "file_name": "Treasure.json"
+    },
+    "Quest": {
+      "record_count": 10,
+      "file_name": "Quest.json"
+    },
+    "PlayerLevel": {
+      "record_count": 40,
+      "file_name": "PlayerLevel.json"
+    }
+  }
+}

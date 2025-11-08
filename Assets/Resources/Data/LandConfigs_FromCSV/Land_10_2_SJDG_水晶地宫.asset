@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2867b941e3d13ff4fb911656b0e62569, type: 3}
+  m_Name: "Land_10_2_SJDG_\u6C34\u6676\u5730\u5BAB"
+  m_EditorClassIdentifier: 
+  landName: "\u6C34\u6676\u5730\u5BAB"
+  landID: Land_10_2_SJDG
+  landIcon: {fileID: 0}
+  landBackground: {fileID: 0}
+  rows: 17
+  cols: 17
+  landUnitGridCells: []
+  price: 70000000
+  _ingotPrice: 700000000
+  minObjectCount: 36
+  maxObjectCount: 36
+  treasureDrops:
+  - treasureID: T_FangTianHuaJi
+    treasure: {fileID: 0}
+    probability: 0.07
+  - treasureID: T_MagicBrush
+    treasure: {fileID: 0}
+    probability: 0.062
+  - treasureID: T_GoldStarAltar
+    treasure: {fileID: 0}
+    probability: 0.057
+  - treasureID: T_GoldenSword
+    treasure: {fileID: 0}
+    probability: 0.054
+  - treasureID: T_QingLongYanYueDao
+    treasure: {fileID: 0}
+    probability: 0.052
+  - treasureID: T_PhoenixMirror
+    treasure: {fileID: 0}
+    probability: 0.05
+  - treasureID: T_BronzeDivineCauldron
+    treasure: {fileID: 0}
+    probability: 0.048
+  - treasureID: T_SoulDevouringBlade
+    treasure: {fileID: 0}
+    probability: 0.046
+  - treasureID: T_SupremeTrident
+    treasure: {fileID: 0}
+    probability: 0.044
+  - treasureID: T_JadeSpiritOrb
+    treasure: {fileID: 0}
+    probability: 0.042
+  itemDrops:
+  - itemID: 16
+    probability: 0.051701
+    itemName: 
+    itemRarity: 
+  - itemID: 32
+    probability: 0.051701
+    itemName: 
+    itemRarity: 
+  - itemID: 33
+    probability: 0.051701
+    itemName: 
+    itemRarity: 
+  - itemID: 34
+    probability: 0.048469
+    itemName: 
+    itemRarity: 
+  - itemID: 35
+    probability: 0.048469
+    itemName: 
+    itemRarity: 
+  - itemID: 36
+    probability: 0.045238
+    itemName: 
+    itemRarity: 
+  - itemID: 37
+    probability: 0.042007
+    itemName: 
+    itemRarity: 
+  - itemID: 38
+    probability: 0.038776
+    itemName: 
+    itemRarity: 
+  - itemID: 39
+    probability: 0.035544
+    itemName: 
+    itemRarity: 
+  - itemID: 40
+    probability: 0.032313
+    itemName: 
+    itemRarity: 
+  - itemID: 41
+    probability: 0.029082
+    itemName: 
+    itemRarity: 
+  description: "\u5730\u5BAB\u6DF1\u5904\uFF0C\u6C34\u6676\u6210\u6D77"
+  useCustomLevelConfig: 0
+  baseExpPerDig: 10
+  maxLevel: 10
+  levelDataList: []

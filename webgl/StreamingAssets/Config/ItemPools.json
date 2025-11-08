@@ -1,0 +1,382 @@
+[
+  {
+    "Tier": 1,
+    "ItemID": 1,
+    "ItemName": "地契",
+    "Rarity": "Common",
+    "UtilityWeight": 1.5,
+    "MinProb": 0.15,
+    "MaxProb": 0.25,
+    "Description": "前期核心货币"
+  },
+  {
+    "Tier": 1,
+    "ItemID": 14,
+    "ItemName": "功德簿",
+    "Rarity": "Rare",
+    "UtilityWeight": 2.0,
+    "MinProb": 0.2,
+    "MaxProb": 0.3,
+    "Description": "前期官爵经验主要来源"
+  },
+  {
+    "Tier": 1,
+    "ItemID": 13,
+    "ItemName": "下品淬灵髓液",
+    "Rarity": "Rare",
+    "UtilityWeight": 1.2,
+    "MinProb": 0.15,
+    "MaxProb": 0.25,
+    "Description": "前期宝物养成"
+  },
+  {
+    "Tier": 1,
+    "ItemID": 26,
+    "ItemName": "小体力丹",
+    "Rarity": "Epic",
+    "UtilityWeight": 1.0,
+    "MinProb": 0.1,
+    "MaxProb": 0.2,
+    "Description": "体力补充"
+  },
+  {
+    "Tier": 1,
+    "ItemID": 21,
+    "ItemName": "锄头图纸残页",
+    "Rarity": "Legendary",
+    "UtilityWeight": 0.8,
+    "MinProb": 0.05,
+    "MaxProb": 0.15,
+    "Description": "锄头合成材料"
+  },
+  {
+    "Tier": 2,
+    "ItemID": 1,
+    "ItemName": "地契",
+    "Rarity": "Common",
+    "UtilityWeight": 1.3,
+    "MinProb": 0.12,
+    "MaxProb": 0.2,
+    "Description": "持续需求"
+  },
+  {
+    "Tier": 2,
+    "ItemID": 14,
+    "ItemName": "功德簿",
+    "Rarity": "Rare",
+    "UtilityWeight": 1.8,
+    "MinProb": 0.15,
+    "MaxProb": 0.25,
+    "Description": "持续需求"
+  },
+  {
+    "Tier": 2,
+    "ItemID": 13,
+    "ItemName": "下品淬灵髓液",
+    "Rarity": "Rare",
+    "UtilityWeight": 1.5,
+    "MinProb": 0.12,
+    "MaxProb": 0.2,
+    "Description": "持续养成"
+  },
+  {
+    "Tier": 2,
+    "ItemID": 15,
+    "ItemName": "中品淬灵髓液",
+    "Rarity": "Epic",
+    "UtilityWeight": 1.2,
+    "MinProb": 0.1,
+    "MaxProb": 0.18,
+    "Description": "进阶养成"
+  },
+  {
+    "Tier": 2,
+    "ItemID": 26,
+    "ItemName": "小体力丹",
+    "Rarity": "Epic",
+    "UtilityWeight": 0.9,
+    "MinProb": 0.08,
+    "MaxProb": 0.15,
+    "Description": "体力补充"
+  },
+  {
+    "Tier": 2,
+    "ItemID": 24,
+    "ItemName": "凝心露",
+    "Rarity": "Epic",
+    "UtilityWeight": 0.8,
+    "MinProb": 0.06,
+    "MaxProb": 0.12,
+    "Description": "突破材料"
+  },
+  {
+    "Tier": 2,
+    "ItemID": 21,
+    "ItemName": "锄头图纸残页",
+    "Rarity": "Legendary",
+    "UtilityWeight": 0.7,
+    "MinProb": 0.05,
+    "MaxProb": 0.12,
+    "Description": "锄头合成材料"
+  },
+  {
+    "Tier": 3,
+    "ItemID": 1,
+    "ItemName": "地契",
+    "Rarity": "Common",
+    "UtilityWeight": 1.0,
+    "MinProb": 0.08,
+    "MaxProb": 0.15,
+    "Description": "持续需求"
+  },
+  {
+    "Tier": 3,
+    "ItemID": 22,
+    "ItemName": "大功德簿",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.8,
+    "MinProb": 0.1,
+    "MaxProb": 0.18,
+    "Description": "中期官爵经验"
+  },
+  {
+    "Tier": 3,
+    "ItemID": 15,
+    "ItemName": "中品淬灵髓液",
+    "Rarity": "Epic",
+    "UtilityWeight": 1.5,
+    "MinProb": 0.12,
+    "MaxProb": 0.2,
+    "Description": "主要养成"
+  },
+  {
+    "Tier": 3,
+    "ItemID": 16,
+    "ItemName": "上品淬灵髓液",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.3,
+    "MinProb": 0.08,
+    "MaxProb": 0.15,
+    "Description": "高级养成"
+  },
+  {
+    "Tier": 3,
+    "ItemID": 27,
+    "ItemName": "中体力丹",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.0,
+    "MinProb": 0.07,
+    "MaxProb": 0.13,
+    "Description": "体力补充"
+  },
+  {
+    "Tier": 3,
+    "ItemID": 18,
+    "ItemName": "淬灵宝箱",
+    "Rarity": "Epic",
+    "UtilityWeight": 1.1,
+    "MinProb": 0.1,
+    "MaxProb": 0.18,
+    "Description": "随机养成材料"
+  },
+  {
+    "Tier": 3,
+    "ItemID": 24,
+    "ItemName": "凝心露",
+    "Rarity": "Epic",
+    "UtilityWeight": 0.9,
+    "MinProb": 0.06,
+    "MaxProb": 0.12,
+    "Description": "突破材料"
+  },
+  {
+    "Tier": 3,
+    "ItemID": 21,
+    "ItemName": "锄头图纸残页",
+    "Rarity": "Legendary",
+    "UtilityWeight": 0.6,
+    "MinProb": 0.04,
+    "MaxProb": 0.1,
+    "Description": "锄头合成材料"
+  },
+  {
+    "Tier": 4,
+    "ItemID": 22,
+    "ItemName": "大功德簿",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.6,
+    "MinProb": 0.12,
+    "MaxProb": 0.2,
+    "Description": "持续需求"
+  },
+  {
+    "Tier": 4,
+    "ItemID": 16,
+    "ItemName": "上品淬灵髓液",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.8,
+    "MinProb": 0.15,
+    "MaxProb": 0.25,
+    "Description": "主要养成"
+  },
+  {
+    "Tier": 4,
+    "ItemID": 27,
+    "ItemName": "中体力丹",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.2,
+    "MinProb": 0.1,
+    "MaxProb": 0.18,
+    "Description": "体力补充"
+  },
+  {
+    "Tier": 4,
+    "ItemID": 25,
+    "ItemName": "翠心珠",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.0,
+    "MinProb": 0.08,
+    "MaxProb": 0.15,
+    "Description": "高级突破"
+  },
+  {
+    "Tier": 4,
+    "ItemID": 18,
+    "ItemName": "淬灵宝箱",
+    "Rarity": "Epic",
+    "UtilityWeight": 1.3,
+    "MinProb": 0.12,
+    "MaxProb": 0.2,
+    "Description": "随机养成材料"
+  },
+  {
+    "Tier": 4,
+    "ItemID": 29,
+    "ItemName": "碧海青鳞碎片",
+    "Rarity": "Legendary",
+    "UtilityWeight": 0.7,
+    "MinProb": 0.05,
+    "MaxProb": 0.12,
+    "Description": "极品宝物碎片"
+  },
+  {
+    "Tier": 4,
+    "ItemID": 21,
+    "ItemName": "锄头图纸残页",
+    "Rarity": "Legendary",
+    "UtilityWeight": 0.5,
+    "MinProb": 0.03,
+    "MaxProb": 0.08,
+    "Description": "锄头合成材料"
+  },
+  {
+    "Tier": 5,
+    "ItemID": 22,
+    "ItemName": "大功德簿",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.4,
+    "MinProb": 0.1,
+    "MaxProb": 0.18,
+    "Description": "持续需求"
+  },
+  {
+    "Tier": 5,
+    "ItemID": 16,
+    "ItemName": "上品淬灵髓液",
+    "Rarity": "Legendary",
+    "UtilityWeight": 2.0,
+    "MinProb": 0.18,
+    "MaxProb": 0.3,
+    "Description": "主要养成"
+  },
+  {
+    "Tier": 5,
+    "ItemID": 27,
+    "ItemName": "中体力丹",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.3,
+    "MinProb": 0.12,
+    "MaxProb": 0.2,
+    "Description": "体力补充"
+  },
+  {
+    "Tier": 5,
+    "ItemID": 25,
+    "ItemName": "翠心珠",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.2,
+    "MinProb": 0.1,
+    "MaxProb": 0.18,
+    "Description": "突破材料"
+  },
+  {
+    "Tier": 5,
+    "ItemID": 29,
+    "ItemName": "碧海青鳞碎片",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.0,
+    "MinProb": 0.08,
+    "MaxProb": 0.15,
+    "Description": "极品宝物碎片"
+  },
+  {
+    "Tier": 5,
+    "ItemID": 30,
+    "ItemName": "极品碎片宝箱",
+    "Rarity": "Legendary",
+    "UtilityWeight": 0.9,
+    "MinProb": 0.07,
+    "MaxProb": 0.15,
+    "Description": "随机极品碎片"
+  },
+  {
+    "Tier": 6,
+    "ItemID": 22,
+    "ItemName": "大功德簿",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.2,
+    "MinProb": 0.08,
+    "MaxProb": 0.15,
+    "Description": "持续需求"
+  },
+  {
+    "Tier": 6,
+    "ItemID": 16,
+    "ItemName": "上品淬灵髓液",
+    "Rarity": "Legendary",
+    "UtilityWeight": 2.2,
+    "MinProb": 0.2,
+    "MaxProb": 0.35,
+    "Description": "主要养成"
+  },
+  {
+    "Tier": 6,
+    "ItemID": 27,
+    "ItemName": "中体力丹",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.5,
+    "MinProb": 0.15,
+    "MaxProb": 0.25,
+    "Description": "体力补充"
+  },
+  {
+    "Tier": 6,
+    "ItemID": 25,
+    "ItemName": "翠心珠",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.3,
+    "MinProb": 0.12,
+    "MaxProb": 0.2,
+    "Description": "突破材料"
+  },
+  {
+    "Tier": 6,
+    "ItemID": 29,
+    "ItemName": "碧海青鳞碎片",
+    "Rarity": "Legendary",
+    "UtilityWeight": 1.2,
+    "MinProb": 0.1,
+    "MaxProb": 0.18,
+    "Description": "极品宝物碎片"
+  }
+]

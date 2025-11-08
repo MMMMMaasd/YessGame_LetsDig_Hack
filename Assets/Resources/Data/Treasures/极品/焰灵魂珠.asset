@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54c8a70dfdb9d4d1c954981da11f30da, type: 3}
+  m_Name: "\u7130\u7075\u9B42\u73E0"
+  m_EditorClassIdentifier: 
+  Treasure_ID: T_StarAltar
+  treasureName: "\u7130\u7075\u9B42\u73E0"
+  Shape:
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}
+  - {x: 0, y: 1}
+  - {x: 1, y: 1}
+  PartSprites:
+  - {fileID: 21300000, guid: 66247134a5737a1479465cf19b7a60e8, type: 3}
+  - {fileID: 21300000, guid: 84ae310f9dac9944291a533f238b64c5, type: 3}
+  - {fileID: 21300000, guid: 036a5fd2134d6c846be2a17d9b8b91ef, type: 3}
+  - {fileID: 21300000, guid: 1ab87d238723fad4b87ce5b65a1ce894, type: 3}
+  FullSprite: {fileID: 21300000, guid: 675504e9168a22f4a8e1e3fe0f32755f, type: 3}
+  IsInLand: 0
+  IsInInventory: 0
+  PassiveIncome: 54
+  Rarity: 4
+  Level: 1
+  Description: 
+  BaseValue: 880

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9b460d8a49044ac89076c3a25b34a9b, type: 3}
+  m_Name: TreasureDatabase
+  m_EditorClassIdentifier: 
+  AllTreasures:
+  - {fileID: 11400000, guid: c7dcab44bd9e8d440a7fe66b1edd04ae, type: 2}
+  - {fileID: 11400000, guid: ac29863401234344ba5ff2a2405ba108, type: 2}
+  - {fileID: 11400000, guid: 7768a12b551731545b27e03b0b6f5c02, type: 2}
+  - {fileID: 11400000, guid: 48708d5aae97b0148abb79de1b31d509, type: 2}
+  - {fileID: 11400000, guid: 9c6ec7f5d852404459337fa2336aee9c, type: 2}
+  - {fileID: 11400000, guid: d5d1c138d0ac43246b9ee2027b73e2e6, type: 2}
+  - {fileID: 11400000, guid: 70cb8274988655049966db3970d141a5, type: 2}
+  - {fileID: 11400000, guid: a044b87b8db0786479693346635d6552, type: 2}
+  - {fileID: 11400000, guid: 07e4999409aa1c346b41d71083eab669, type: 2}
+  - {fileID: 11400000, guid: 5f00085dd0bd39945b42e17706984087, type: 2}
+  - {fileID: 11400000, guid: 275d1fe7384f38b40aadda5f18b8128e, type: 2}
+  - {fileID: 11400000, guid: 2b661a1cdce869a41b71856e6b51fbe9, type: 2}
+  - {fileID: 11400000, guid: 57fc7281fc311164db34ac2e588b6df0, type: 2}

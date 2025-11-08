@@ -1,0 +1,154 @@
+Category,ParamKey,ParamValue,Description,Formula
+Growth,g_price,0.28,地块价格增长率,Price(n) = P0 * (1+g_price)^(n-1) * chapterMultiplier[c]
+Growth,g_exp,0.22,地块经验增长率,RequiredExp(L) = E0 * (1+g_exp)^(L-1)
+Growth,g_enemy,0.35,敌方身价增长率,EnemyNetWorth(k) = W0 * (1+g_enemy)^(k-1) * chapterMultiplier[c]
+Growth,g_merit,0.42,官爵功德增长率,Merit(r) = M0 * (1+g_merit)^(r-1)
+Growth,g_base,0.55,宝物基础身价增长率,BaseValue(r) = B0 * (1+g_base)^rankIndex(r)
+Base,P0,0.0,地块基础价格（首个免费）,
+Base,E0,30.0,地块经验基础值,
+Base,W0,100.0,副本敌方基础身价,
+Base,M0,800.0,官爵基础功德需求,
+Base,B0,50.0,宝物基础身价,
+Curve,alpha,1.35,地块经验曲线强度,
+Curve,gamma,1.25,宝物等级增量曲线强度,
+Curve,k,0.35,地块等级加成平滑系数,
+Curve,b_max,0.1,地块等级最大加成,
+Coefficient,kQualityValue,0.65,品质价值定价系数,
+Coefficient,kStamina,0.75,体力价值定价系数,
+Coefficient,rho,0.15,宝物收益转化率,
+Share,treasureShare_T1,0.15,1档地块宝物目标份额,
+Share,treasureShare_T2,0.25,2档地块宝物目标份额,
+Share,treasureShare_T3,0.35,3档地块宝物目标份额,
+Share,treasureShare_T4,0.45,4档地块宝物目标份额,
+Share,treasureShare_T5,0.52,5档地块宝物目标份额,
+Share,treasureShare_T6,0.56,6档地块宝物目标份额,
+Chapter,chapterMultiplier_1,1.0,第1章倍率,
+Chapter,chapterMultiplier_2,1.8,第2章倍率,
+Chapter,chapterMultiplier_3,3.5,第3章倍率,
+Chapter,chapterMultiplier_4,7.0,第4章倍率,
+Chapter,chapterMultiplier_5,15.0,第5章倍率,
+Object,minObjectCount_T1,1.0,1档地块最小对象数,
+Object,maxObjectCount_T1,2.0,1档地块最大对象数,
+Object,minObjectCount_T2,1.0,2档地块最小对象数,
+Object,maxObjectCount_T2,2.0,2档地块最大对象数,
+Object,minObjectCount_T3,1.0,3档地块最小对象数,
+Object,maxObjectCount_T3,3.0,3档地块最大对象数,
+Object,minObjectCount_T4,2.0,4档地块最小对象数,
+Object,maxObjectCount_T4,3.0,4档地块最大对象数,
+Object,minObjectCount_T5,2.0,5档地块最小对象数,
+Object,maxObjectCount_T5,4.0,5档地块最大对象数,
+Object,minObjectCount_T6,2.0,6档地块最小对象数,
+Object,maxObjectCount_T6,4.0,6档地块最大对象数,
+Target,dailyPlayTime_min,20.0,目标最小日游戏时长(分钟),
+Target,firstPassRate,0.65,目标首次通过率,
+Target,rankUpDays_early,2.0,前期升官目标天数,
+Target,rankUpDays_mid,4.0,中期升官目标天数,
+Target,rankUpDays_late,7.0,后期升官目标天数,
+Target,landBuyDays_early,1.0,前期买地目标天数,
+Target,landBuyDays_mid,2.0,中期买地目标天数,
+Target,landBuyDays_late,3.0,后期买地目标天数,
+Economy,inflationControl,0.95,通胀控制系数（产出=消耗*系数）,
+Event,eventDropMultiplier,1.0,活动掉落倍率,
+Event,boxRateMultiplier,1.0,宝箱概率倍率,
+TreasureUpgrade,rarity_凡品,1.0,凡品稀有度升级成本系数,
+TreasureUpgrade,rarity_下品,1.5,下品稀有度升级成本系数,
+TreasureUpgrade,rarity_中品,2.0,中品稀有度升级成本系数,
+TreasureUpgrade,rarity_上品,3.0,上品稀有度升级成本系数,
+TreasureUpgrade,rarity_极品,4.5,极品稀有度升级成本系数,
+TreasureUpgrade,rarity_仙品,6.5,仙品稀有度升级成本系数,
+TreasureUpgrade,rarity_完美,9.0,完美稀有度升级成本系数,
+TreasureUpgrade,rarity_先天,13.0,先天稀有度升级成本系数,
+TreasureUpgrade,rarity_至宝,19.0,至宝稀有度升级成本系数,
+TreasureUpgrade,level1_10_base,1.0,1-10级基础成本,
+TreasureUpgrade,level1_10_rate,0.2,1-10级线性增长率,cost = base + (level-1) * rate
+TreasureUpgrade,level11_50_base,2.0,11-50级基础成本,
+TreasureUpgrade,level11_50_exp,1.05,11-50级指数,cost = base + (level-10)^exp
+TreasureUpgrade,level51_100_base,50.0,51-100级基础成本,
+TreasureUpgrade,level51_100_exp,1.08,51-100级指数,cost = base + (level-50)^exp
+TreasureUpgrade,level101_200_base,150.0,101-200级基础成本,
+TreasureUpgrade,level101_200_exp,1.12,101-200级指数,cost = base + (level-100)^exp
+TreasureUpgrade,level201_300_base,800.0,201-300级基础成本,
+TreasureUpgrade,level201_300_exp,1.15,201-300级指数,cost = base + (level-200)^exp
+TreasureUpgrade,level301_500_base,5000.0,301-500级基础成本,
+TreasureUpgrade,level301_500_exp,1.18,301-500级指数,cost = base + (level-300)^exp
+TreasureBreakthrough,bt100_dew,10.0,100级突破凝心露基础成本,
+TreasureBreakthrough,bt100_pearl,0.0,100级突破翠心珠基础成本,
+TreasureBreakthrough,bt150_dew,20.0,150级突破凝心露基础成本,
+TreasureBreakthrough,bt150_pearl,0.0,150级突破翠心珠基础成本,
+TreasureBreakthrough,bt200_dew,35.0,200级突破凝心露基础成本,
+TreasureBreakthrough,bt200_pearl,0.0,200级突破翠心珠基础成本,
+TreasureBreakthrough,bt250_dew,60.0,250级突破凝心露基础成本,
+TreasureBreakthrough,bt250_pearl,10.0,250级突破翠心珠基础成本,
+TreasureBreakthrough,bt300_dew,100.0,300级突破凝心露基础成本,
+TreasureBreakthrough,bt300_pearl,20.0,300级突破翠心珠基础成本,
+TreasureBreakthrough,bt350_dew,160.0,350级突破凝心露基础成本,
+TreasureBreakthrough,bt350_pearl,35.0,350级突破翠心珠基础成本,
+TreasureBreakthrough,bt400_dew,250.0,400级突破凝心露基础成本,
+TreasureBreakthrough,bt400_pearl,60.0,400级突破翠心珠基础成本,
+TreasureBreakthrough,bt450_dew,380.0,450级突破凝心露基础成本,
+TreasureBreakthrough,bt450_pearl,100.0,450级突破翠心珠基础成本,
+TreasureValue,valueFormula_levelWeight,1.0,价值公式-等级权重,Value = Level * Quality * Star * RarityMultiplier
+TreasureValue,valueFormula_qualityWeight,1.0,价值公式-品质权重,简化公式，品质权重为1
+TreasureValue,valueFormula_starWeight,1.0,价值公式-星级权重,简化公式，星级权重为1
+TreasureValue,valueRarity_凡品,1.0,凡品价值系数,
+TreasureValue,valueRarity_下品,1.2,下品价值系数,
+TreasureValue,valueRarity_中品,1.5,中品价值系数,
+TreasureValue,valueRarity_上品,2.0,上品价值系数,
+TreasureValue,valueRarity_极品,3.0,极品价值系数,
+TreasureValue,valueRarity_仙品,5.0,仙品价值系数,
+TreasureValue,valueRarity_完美,8.0,完美价值系数,
+TreasureValue,valueRarity_先天,12.0,先天价值系数,
+TreasureValue,valueRarity_至宝,20.0,至宝价值系数,
+TreasureValue,baseValueWeight,0.1,BaseValue在身价中的权重系数,最终身价会加上 BaseValue × 等级 × 此系数
+TreasureIncome,incomeBase,1.0,金币产出基础系数,每访客金币 = BaseIncome × (1 + 等级×等级系数 + 品质×品质系数) × 稀有度系数
+TreasureIncome,incomeLevelCoeff,0.005,金币产出-等级系数,缓慢增长，默认0.005
+TreasureIncome,incomeQualityCoeff,0.003,金币产出-品质系数,缓慢增长，默认0.003
+TreasureIncome,incomeRarity_凡品,1.0,金币产出-凡品系数,
+TreasureIncome,incomeRarity_下品,1.1,金币产出-下品系数,
+TreasureIncome,incomeRarity_中品,1.2,金币产出-中品系数,
+TreasureIncome,incomeRarity_上品,1.4,金币产出-上品系数,
+TreasureIncome,incomeRarity_极品,1.7,金币产出-极品系数,
+TreasureIncome,incomeRarity_仙品,2.2,金币产出-仙品系数,
+TreasureIncome,incomeRarity_完美,3.0,金币产出-完美系数,
+TreasureIncome,incomeRarity_先天,4.5,金币产出-先天系数,
+TreasureIncome,incomeRarity_至宝,7.0,金币产出-至宝系数,
+TreasureIncome,incomeStarCoeff,0.15,金币产出的星级系数（星级影响最大！）,
+QualitySystem,essenceMultiplier_凡品,1.0,淬灵髓液效率-凡品,每个淬灵髓液增加的品质点数
+QualitySystem,essenceMultiplier_下品,1.2,淬灵髓液效率-下品,
+QualitySystem,essenceMultiplier_中品,1.5,淬灵髓液效率-中品,
+QualitySystem,essenceMultiplier_上品,2.0,淬灵髓液效率-上品,
+QualitySystem,essenceMultiplier_极品,2.5,淬灵髓液效率-极品,
+QualitySystem,essenceMultiplier_仙品,3.5,淬灵髓液效率-仙品,
+QualitySystem,essenceMultiplier_完美,5.0,淬灵髓液效率-完美,
+QualitySystem,essenceMultiplier_先天,7.0,淬灵髓液效率-先天,
+QualitySystem,essenceMultiplier_至宝,10.0,淬灵髓液效率-至宝,
+TreasureRankUp,rankUp_凡品_itemID,51.0,凡品→下品升阶道具ID（照心铜镜）,
+TreasureRankUp,rankUp_凡品_cost,20.0,凡品→下品需要照心铜镜数量,
+TreasureRankUp,rankUp_下品_itemID,51.0,下品→中品升阶道具ID（照心铜镜）,
+TreasureRankUp,rankUp_下品_cost,40.0,下品→中品需要照心铜镜数量,
+TreasureRankUp,rankUp_中品_itemID,51.0,中品→上品升阶道具ID（照心铜镜）,
+TreasureRankUp,rankUp_中品_cost,100.0,中品→上品需要照心铜镜数量,
+TreasureRankUp,rankUp_上品_itemID,51.0,上品→极品升阶道具ID（照心铜镜）,
+TreasureRankUp,rankUp_上品_cost,20.0,上品→极品需要照心铜镜数量,
+TreasureRankUp,rankUp_极品_itemID,52.0,极品→仙品升阶道具ID（明心银镜）,
+TreasureRankUp,rankUp_极品_cost,40.0,极品→仙品需要明心银镜数量,
+TreasureRankUp,rankUp_仙品_itemID,53.0,仙品→完美升阶道具ID（透心金镜）,
+TreasureRankUp,rankUp_仙品_cost,80.0,仙品→完美需要透心金镜数量,
+TreasureRankUp,rankUp_完美_itemID,54.0,完美→先天升阶道具ID（净心玉镜）,
+TreasureRankUp,rankUp_完美_cost,150.0,完美→先天需要净心玉镜数量,
+TreasureRankUp,rankUp_先天_itemID,55.0,先天→至宝升阶道具ID（悟心天镜）,
+TreasureRankUp,rankUp_先天_cost,200.0,先天→至宝需要悟心天镜数量,
+AutoDig,dominationThreshold,80.0,统治阈值（完成度百分比）,玩家完成度>=此值才能将地块加入自动挖掘
+AutoDig,simulationClicks,12.0,统治模拟挖掘次数,模拟玩家有12次挖掘机会
+AutoDig,coverageEfficiency,0.75,覆盖效率系数,考虑边界、重叠、实际操作等因素的综合效率
+AutoDig,rankGapForDomination,2,统治判断官爵差距,玩家官爵-地块官爵>=此值即统治（例如：官爵3可统治官爵1地块）
+BatchDig,batchDigMaxCount,0,一键开启单次最大数量,单次批量开启的最大地块数量（0或负数=不限制）
+GoldSystem,goldToEssenceCost,100,金币兑换淬心髓液单价,凝练系统：100金币=1个下品淬心髓液
+GoldSystem,goldToLandDeedCost,1500,金币兑换地契单价,土地神系统：1500金币=1个地契
+GoldSystem,essenceItemID,43,淬心髓液物品ID,下品淬心髓液的ItemID
+GoldSystem,landDeedItemID,1,地契物品ID,地契的ItemID
+YardVisitor,baseMaxVisitors,5,基础访客上限,MaxVisitors = base + floor(attraction / perVisitorAttraction)
+YardVisitor,attractionPerVisitor,2,每增加1访客需要的吸引力（改为2，提升更快）,每2吸引力+1访客上限
+YardVisitor,baseSpawnInterval,5.0,Spawn基础间隔(秒),"SpawnInterval = max(min, base * (1 - attr * coeff))"
+YardVisitor,minSpawnInterval,1.0,Spawn最小间隔(秒),
+YardVisitor,attractionIntervalCoeff,0.002,吸引力对Spawn间隔的影响系数,每点吸引力减少0.2%间隔

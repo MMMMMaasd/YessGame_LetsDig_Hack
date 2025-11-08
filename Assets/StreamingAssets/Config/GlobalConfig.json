@@ -1,0 +1,116 @@
+[
+  {
+    "ID": 1,
+    "ConfigKey": "CurrentExponentialModelID",
+    "ConfigValue": "1",
+    "Description": "当前使用的指数概率模型ID"
+  },
+  {
+    "ID": 2,
+    "ConfigKey": "EnableExponentialModel",
+    "ConfigValue": true,
+    "Description": "是否启用指数概率模型"
+  },
+  {
+    "ID": 3,
+    "ConfigKey": "DebugMode",
+    "ConfigValue": false,
+    "Description": "是否启用调试模式"
+  },
+  {
+    "ID": 4,
+    "ConfigKey": "GoldToLandDeedRate",
+    "ConfigValue": "100",
+    "Description": "金币兑换地契比例(多少金币换1地契)"
+  },
+  {
+    "ID": 5,
+    "ConfigKey": "LandDeedExchangeMinAmount",
+    "ConfigValue": "1",
+    "Description": "地契兑换最小数量"
+  },
+  {
+    "ID": 6,
+    "ConfigKey": "LandDeedExchangeMaxAmount",
+    "ConfigValue": "10000",
+    "Description": "地契兑换最大数量"
+  },
+  {
+    "ID": 7,
+    "ConfigKey": "PlayerInitialGold",
+    "ConfigValue": "0",
+    "Description": "玩家初始金币数量"
+  },
+  {
+    "ID": 8,
+    "ConfigKey": "TreasureShareSlope",
+    "ConfigValue": "0.08",
+    "Description": "宝物份额递增斜率"
+  },
+  {
+    "ID": 9,
+    "ConfigKey": "kQualityValue",
+    "ConfigValue": "0.65",
+    "Description": "品质价值定价系数"
+  },
+  {
+    "ID": 10,
+    "ConfigKey": "kStamina",
+    "ConfigValue": "0.75",
+    "Description": "体力价值定价系数"
+  },
+  {
+    "ID": 11,
+    "ConfigKey": "EventDropMultiplier",
+    "ConfigValue": "1.0",
+    "Description": "活动掉落倍率"
+  },
+  {
+    "ID": 12,
+    "ConfigKey": "AutoDigUnlockProgress",
+    "ConfigValue": "80",
+    "Description": "自动挖地解锁进度（百分比，能完成X%即可统治）"
+  },
+  {
+    "ID": 13,
+    "ConfigKey": "AutoDigInterval",
+    "ConfigValue": "30",
+    "Description": "自动挖地间隔（秒）"
+  },
+  {
+    "ID": 14,
+    "ConfigKey": "AutoDig10xTime",
+    "ConfigValue": "300",
+    "Description": "自动挖地10连总时长（秒）"
+  },
+  {
+    "ID": 15,
+    "ConfigKey": "AutoDigEnabled",
+    "ConfigValue": true,
+    "Description": "是否启用自动挖地功能"
+  },
+  {
+    "ID": 16,
+    "ConfigKey": "AutoDigTrialClicks",
+    "ConfigValue": "12",
+    "Description": "模拟挖掘次数（评估统治能力的体力限制）"
+  },
+  {
+    "ID": 17,
+    "ConfigKey": "AutoDigAvgDigRequired",
+    "ConfigValue": "3",
+    "Description": "每个格子平均挖掘需求（层数）"
+  },
+  {
+    "ID": 18,
+    "ConfigKey": "AutoDigMaxOfflineHours",
+    "ConfigValue": "8",
+    "Description": "离线产出最大时长（小时，防止离线太久获得过多奖励）"
+  },
+  {
+    "ID": 19,
+    "ConfigKey": "MaxPendingLootCount",
+    "ConfigValue": "50",
+    "Description": "待拾取战利品数量上限（防止离线太久产出过多导致游戏卡顿）"
+  }
+]

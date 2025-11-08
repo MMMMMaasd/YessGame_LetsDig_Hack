@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54c8a70dfdb9d4d1c954981da11f30da, type: 3}
+  m_Name: "\u6728\u5251"
+  m_EditorClassIdentifier: 
+  Treasure_ID: T_SilverBracelet
+  treasureName: "\u6728\u5251"
+  Shape:
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}
+  PartSprites:
+  - {fileID: 21300000, guid: c77c17ec1d23ce7479701da9d50e9b82, type: 3}
+  - {fileID: 21300000, guid: 1879c215b46182245a4034a06514270c, type: 3}
+  FullSprite: {fileID: 21300000, guid: 5a9bf81121fe0d44f8ac452dc4064ad2, type: 3}
+  IsInLand: 0
+  IsInInventory: 0
+  PassiveIncome: 3
+  Rarity: 0
+  Level: 6
+  Description: 
+  BaseValue: 5
+  RequiredFragments: 20

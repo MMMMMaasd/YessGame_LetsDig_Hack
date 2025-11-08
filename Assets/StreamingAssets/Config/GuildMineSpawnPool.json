@@ -1,0 +1,692 @@
+[
+  {
+    "ID": 1,
+    "Layer": 1,
+    "SpawnType": "Treasure",
+    "SpawnID": 1001,
+    "SpawnWeight": 5,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第1层-开元通宝"
+  },
+  {
+    "ID": 2,
+    "Layer": 1,
+    "SpawnType": "Treasure",
+    "SpawnID": 1002,
+    "SpawnWeight": 5,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第1层-木剑"
+  },
+  {
+    "ID": 3,
+    "Layer": 1,
+    "SpawnType": "Treasure",
+    "SpawnID": 1003,
+    "SpawnWeight": 5,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第1层-木质宝盒"
+  },
+  {
+    "ID": 4,
+    "Layer": 1,
+    "SpawnType": "Treasure",
+    "SpawnID": 1004,
+    "SpawnWeight": 4,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第1层-枯损翼羽"
+  },
+  {
+    "ID": 5,
+    "Layer": 1,
+    "SpawnType": "Treasure",
+    "SpawnID": 1005,
+    "SpawnWeight": 4,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第1层-碎骨配饰"
+  },
+  {
+    "ID": 6,
+    "Layer": 1,
+    "SpawnType": "Item",
+    "SpawnID": 13,
+    "SpawnWeight": 10,
+    "MinCount": 1,
+    "MaxCount": 3,
+    "Description": "第1层-下品淬灵髓液"
+  },
+  {
+    "ID": 7,
+    "Layer": 1,
+    "SpawnType": "Item",
+    "SpawnID": 14,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 2,
+    "Description": "第1层-中品淬灵髓液"
+  },
+  {
+    "ID": 8,
+    "Layer": 1,
+    "SpawnType": "Item",
+    "SpawnID": 20,
+    "SpawnWeight": 5,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第1层-锄头图纸"
+  },
+  {
+    "ID": 9,
+    "Layer": 1,
+    "SpawnType": "Item",
+    "SpawnID": 21,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 3,
+    "Description": "第1层-锄头图纸残页"
+  },
+  {
+    "ID": 10,
+    "Layer": 1,
+    "SpawnType": "Item",
+    "SpawnID": 1,
+    "SpawnWeight": 15,
+    "MinCount": 50,
+    "MaxCount": 200,
+    "Description": "第1层-金币"
+  },
+  {
+    "ID": 11,
+    "Layer": 1,
+    "SpawnType": "Item",
+    "SpawnID": 3,
+    "SpawnWeight": 10,
+    "MinCount": 5,
+    "MaxCount": 20,
+    "Description": "第1层-木材"
+  },
+  {
+    "ID": 12,
+    "Layer": 1,
+    "SpawnType": "Item",
+    "SpawnID": 4,
+    "SpawnWeight": 10,
+    "MinCount": 5,
+    "MaxCount": 20,
+    "Description": "第1层-石料"
+  },
+  {
+    "ID": 13,
+    "Layer": 1,
+    "SpawnType": "Item",
+    "SpawnID": 28,
+    "SpawnWeight": 11,
+    "MinCount": 2,
+    "MaxCount": 4,
+    "Description": "第1层-小体力丹"
+  },
+  {
+    "ID": 14,
+    "Layer": 2,
+    "SpawnType": "Treasure",
+    "SpawnID": 1008,
+    "SpawnWeight": 6,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第2层-六贯古钱"
+  },
+  {
+    "ID": 15,
+    "Layer": 2,
+    "SpawnType": "Treasure",
+    "SpawnID": 1009,
+    "SpawnWeight": 6,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第2层-兽牙"
+  },
+  {
+    "ID": 16,
+    "Layer": 2,
+    "SpawnType": "Treasure",
+    "SpawnID": 1010,
+    "SpawnWeight": 5,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第2层-厚土剑"
+  },
+  {
+    "ID": 17,
+    "Layer": 2,
+    "SpawnType": "Treasure",
+    "SpawnID": 1011,
+    "SpawnWeight": 5,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第2层-暗影利刃"
+  },
+  {
+    "ID": 18,
+    "Layer": 2,
+    "SpawnType": "Treasure",
+    "SpawnID": 1012,
+    "SpawnWeight": 4,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第2层-珍珠"
+  },
+  {
+    "ID": 19,
+    "Layer": 2,
+    "SpawnType": "Item",
+    "SpawnID": 13,
+    "SpawnWeight": 9,
+    "MinCount": 1,
+    "MaxCount": 3,
+    "Description": "第2层-下品淬灵髓液"
+  },
+  {
+    "ID": 20,
+    "Layer": 2,
+    "SpawnType": "Item",
+    "SpawnID": 14,
+    "SpawnWeight": 9,
+    "MinCount": 1,
+    "MaxCount": 2,
+    "Description": "第2层-中品淬灵髓液"
+  },
+  {
+    "ID": 21,
+    "Layer": 2,
+    "SpawnType": "Item",
+    "SpawnID": 15,
+    "SpawnWeight": 6,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第2层-上品淬灵髓液"
+  },
+  {
+    "ID": 22,
+    "Layer": 2,
+    "SpawnType": "Item",
+    "SpawnID": 20,
+    "SpawnWeight": 6,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第2层-锄头图纸"
+  },
+  {
+    "ID": 23,
+    "Layer": 2,
+    "SpawnType": "Item",
+    "SpawnID": 22,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 2,
+    "Description": "第2层-大功德簿"
+  },
+  {
+    "ID": 24,
+    "Layer": 2,
+    "SpawnType": "Item",
+    "SpawnID": 1,
+    "SpawnWeight": 14,
+    "MinCount": 80,
+    "MaxCount": 300,
+    "Description": "第2层-金币"
+  },
+  {
+    "ID": 25,
+    "Layer": 2,
+    "SpawnType": "Item",
+    "SpawnID": 3,
+    "SpawnWeight": 9,
+    "MinCount": 10,
+    "MaxCount": 30,
+    "Description": "第2层-木材"
+  },
+  {
+    "ID": 26,
+    "Layer": 2,
+    "SpawnType": "Item",
+    "SpawnID": 5,
+    "SpawnWeight": 6,
+    "MinCount": 5,
+    "MaxCount": 15,
+    "Description": "第2层-铁矿"
+  },
+  {
+    "ID": 27,
+    "Layer": 2,
+    "SpawnType": "Item",
+    "SpawnID": 27,
+    "SpawnWeight": 7,
+    "MinCount": 1,
+    "MaxCount": 3,
+    "Description": "第2层-中体力丹"
+  },
+  {
+    "ID": 28,
+    "Layer": 3,
+    "SpawnType": "Treasure",
+    "SpawnID": 1014,
+    "SpawnWeight": 7,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第3层-碎石阵"
+  },
+  {
+    "ID": 29,
+    "Layer": 3,
+    "SpawnType": "Treasure",
+    "SpawnID": 1015,
+    "SpawnWeight": 7,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第3层-精铁匕首"
+  },
+  {
+    "ID": 30,
+    "Layer": 3,
+    "SpawnType": "Treasure",
+    "SpawnID": 1016,
+    "SpawnWeight": 6,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第3层-贝壳"
+  },
+  {
+    "ID": 31,
+    "Layer": 3,
+    "SpawnType": "Treasure",
+    "SpawnID": 1017,
+    "SpawnWeight": 5,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第3层-赤木宝箱"
+  },
+  {
+    "ID": 32,
+    "Layer": 3,
+    "SpawnType": "Treasure",
+    "SpawnID": 1018,
+    "SpawnWeight": 3,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第3层-冰晶宝石"
+  },
+  {
+    "ID": 33,
+    "Layer": 3,
+    "SpawnType": "Item",
+    "SpawnID": 14,
+    "SpawnWeight": 9,
+    "MinCount": 1,
+    "MaxCount": 2,
+    "Description": "第3层-中品淬灵髓液"
+  },
+  {
+    "ID": 34,
+    "Layer": 3,
+    "SpawnType": "Item",
+    "SpawnID": 15,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第3层-上品淬灵髓液"
+  },
+  {
+    "ID": 35,
+    "Layer": 3,
+    "SpawnType": "Item",
+    "SpawnID": 20,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第3层-锄头图纸"
+  },
+  {
+    "ID": 36,
+    "Layer": 3,
+    "SpawnType": "Item",
+    "SpawnID": 22,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 2,
+    "Description": "第3层-大功德簿"
+  },
+  {
+    "ID": 37,
+    "Layer": 3,
+    "SpawnType": "Item",
+    "SpawnID": 25,
+    "SpawnWeight": 6,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第3层-翠心珠"
+  },
+  {
+    "ID": 38,
+    "Layer": 3,
+    "SpawnType": "Item",
+    "SpawnID": 1,
+    "SpawnWeight": 12,
+    "MinCount": 100,
+    "MaxCount": 400,
+    "Description": "第3层-金币"
+  },
+  {
+    "ID": 39,
+    "Layer": 3,
+    "SpawnType": "Item",
+    "SpawnID": 5,
+    "SpawnWeight": 7,
+    "MinCount": 10,
+    "MaxCount": 30,
+    "Description": "第3层-铁矿"
+  },
+  {
+    "ID": 40,
+    "Layer": 3,
+    "SpawnType": "Item",
+    "SpawnID": 6,
+    "SpawnWeight": 6,
+    "MinCount": 3,
+    "MaxCount": 10,
+    "Description": "第3层-铜矿"
+  },
+  {
+    "ID": 41,
+    "Layer": 3,
+    "SpawnType": "Item",
+    "SpawnID": 26,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 2,
+    "Description": "第3层-大体力丹"
+  },
+  {
+    "ID": 42,
+    "Layer": 4,
+    "SpawnType": "Treasure",
+    "SpawnID": 1019,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第4层-玄铁双刃"
+  },
+  {
+    "ID": 43,
+    "Layer": 4,
+    "SpawnType": "Treasure",
+    "SpawnID": 1020,
+    "SpawnWeight": 7,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第4层-玉木发髻"
+  },
+  {
+    "ID": 44,
+    "Layer": 4,
+    "SpawnType": "Treasure",
+    "SpawnID": 1021,
+    "SpawnWeight": 6,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第4层-鸳鸯秋千"
+  },
+  {
+    "ID": 45,
+    "Layer": 4,
+    "SpawnType": "Treasure",
+    "SpawnID": 1022,
+    "SpawnWeight": 5,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第4层-龙纹剑"
+  },
+  {
+    "ID": 46,
+    "Layer": 4,
+    "SpawnType": "Treasure",
+    "SpawnID": 1023,
+    "SpawnWeight": 4,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第4层-青铜香炉"
+  },
+  {
+    "ID": 47,
+    "Layer": 4,
+    "SpawnType": "Item",
+    "SpawnID": 15,
+    "SpawnWeight": 10,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第4层-上品淬灵髓液"
+  },
+  {
+    "ID": 48,
+    "Layer": 4,
+    "SpawnType": "Item",
+    "SpawnID": 16,
+    "SpawnWeight": 7,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第4层-极品淬灵髓液"
+  },
+  {
+    "ID": 49,
+    "Layer": 4,
+    "SpawnType": "Item",
+    "SpawnID": 20,
+    "SpawnWeight": 7,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第4层-锄头图纸"
+  },
+  {
+    "ID": 50,
+    "Layer": 4,
+    "SpawnType": "Item",
+    "SpawnID": 22,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 2,
+    "Description": "第4层-大功德簿"
+  },
+  {
+    "ID": 51,
+    "Layer": 4,
+    "SpawnType": "Item",
+    "SpawnID": 25,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第4层-翠心珠"
+  },
+  {
+    "ID": 52,
+    "Layer": 4,
+    "SpawnType": "Item",
+    "SpawnID": 1,
+    "SpawnWeight": 11,
+    "MinCount": 200,
+    "MaxCount": 600,
+    "Description": "第4层-金币"
+  },
+  {
+    "ID": 53,
+    "Layer": 4,
+    "SpawnType": "Item",
+    "SpawnID": 6,
+    "SpawnWeight": 7,
+    "MinCount": 5,
+    "MaxCount": 15,
+    "Description": "第4层-铜矿"
+  },
+  {
+    "ID": 54,
+    "Layer": 4,
+    "SpawnType": "Item",
+    "SpawnID": 7,
+    "SpawnWeight": 5,
+    "MinCount": 2,
+    "MaxCount": 5,
+    "Description": "第4层-银矿"
+  },
+  {
+    "ID": 55,
+    "Layer": 4,
+    "SpawnType": "Item",
+    "SpawnID": 26,
+    "SpawnWeight": 7,
+    "MinCount": 1,
+    "MaxCount": 2,
+    "Description": "第4层-大体力丹"
+  },
+  {
+    "ID": 56,
+    "Layer": 5,
+    "SpawnType": "Treasure",
+    "SpawnID": 1024,
+    "SpawnWeight": 9,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第5层-凤凰羽衣"
+  },
+  {
+    "ID": 57,
+    "Layer": 5,
+    "SpawnType": "Treasure",
+    "SpawnID": 1025,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第5层-九龙壁"
+  },
+  {
+    "ID": 58,
+    "Layer": 5,
+    "SpawnType": "Treasure",
+    "SpawnID": 1026,
+    "SpawnWeight": 7,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第5层-盘龙玉佩"
+  },
+  {
+    "ID": 59,
+    "Layer": 5,
+    "SpawnType": "Treasure",
+    "SpawnID": 1027,
+    "SpawnWeight": 6,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第5层-麒麟宝印"
+  },
+  {
+    "ID": 60,
+    "Layer": 5,
+    "SpawnType": "Treasure",
+    "SpawnID": 1028,
+    "SpawnWeight": 5,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第5层-七星宝剑"
+  },
+  {
+    "ID": 61,
+    "Layer": 5,
+    "SpawnType": "Item",
+    "SpawnID": 16,
+    "SpawnWeight": 9,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第5层-极品淬灵髓液"
+  },
+  {
+    "ID": 62,
+    "Layer": 5,
+    "SpawnType": "Item",
+    "SpawnID": 20,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第5层-锄头图纸"
+  },
+  {
+    "ID": 63,
+    "Layer": 5,
+    "SpawnType": "Item",
+    "SpawnID": 22,
+    "SpawnWeight": 9,
+    "MinCount": 1,
+    "MaxCount": 2,
+    "Description": "第5层-大功德簿"
+  },
+  {
+    "ID": 64,
+    "Layer": 5,
+    "SpawnType": "Item",
+    "SpawnID": 25,
+    "SpawnWeight": 8,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第5层-翠心珠"
+  },
+  {
+    "ID": 65,
+    "Layer": 5,
+    "SpawnType": "Item",
+    "SpawnID": 30,
+    "SpawnWeight": 6,
+    "MinCount": 1,
+    "MaxCount": 1,
+    "Description": "第5层-极品碎片宝箱"
+  },
+  {
+    "ID": 66,
+    "Layer": 5,
+    "SpawnType": "Item",
+    "SpawnID": 1,
+    "SpawnWeight": 10,
+    "MinCount": 300,
+    "MaxCount": 1000,
+    "Description": "第5层-金币"
+  },
+  {
+    "ID": 67,
+    "Layer": 5,
+    "SpawnType": "Item",
+    "SpawnID": 7,
+    "SpawnWeight": 6,
+    "MinCount": 5,
+    "MaxCount": 10,
+    "Description": "第5层-银矿"
+  },
+  {
+    "ID": 68,
+    "Layer": 5,
+    "SpawnType": "Item",
+    "SpawnID": 8,
+    "SpawnWeight": 4,
+    "MinCount": 1,
+    "MaxCount": 3,
+    "Description": "第5层-金矿"
+  },
+  {
+    "ID": 69,
+    "Layer": 5,
+    "SpawnType": "Item",
+    "SpawnID": 26,
+    "SpawnWeight": 5,
+    "MinCount": 1,
+    "MaxCount": 2,
+    "Description": "第5层-大体力丹"
+  }
+]

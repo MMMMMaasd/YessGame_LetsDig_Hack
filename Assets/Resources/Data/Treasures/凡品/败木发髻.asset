@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54c8a70dfdb9d4d1c954981da11f30da, type: 3}
+  m_Name: "\u8D25\u6728\u53D1\u9AFB"
+  m_EditorClassIdentifier: 
+  Treasure_ID: T_EmeraldNecklace
+  treasureName: "\u8D25\u6728\u53D1\u9AFB"
+  Shape:
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}
+  PartSprites:
+  - {fileID: 21300000, guid: d386454c09a2dd74990b20d2eabee539, type: 3}
+  - {fileID: 21300000, guid: 650f0b4d93cc2dc48996f3791598a1be, type: 3}
+  FullSprite: {fileID: 21300000, guid: 87f563d244bf74040b0763b9c0607a4a, type: 3}
+  IsInLand: 0
+  IsInInventory: 0
+  PassiveIncome: 2
+  Rarity: 0
+  Level: 2
+  Description: 
+  BaseValue: 6

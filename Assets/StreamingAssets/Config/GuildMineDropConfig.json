@@ -1,0 +1,226 @@
+[
+  {
+    "ID": 1,
+    "Layer": 1,
+    "DropType": "Treasure",
+    "Rarity": "Common",
+    "BaseDropRate": 5.0,
+    "Description": "第1层普通宝物掉落率(%)"
+  },
+  {
+    "ID": 2,
+    "Layer": 1,
+    "DropType": "Treasure",
+    "Rarity": "Rare",
+    "BaseDropRate": 2.0,
+    "Description": "第1层稀有宝物掉落率(%)"
+  },
+  {
+    "ID": 3,
+    "Layer": 1,
+    "DropType": "Treasure",
+    "Rarity": "Epic",
+    "BaseDropRate": 0.5,
+    "Description": "第1层史诗宝物掉落率(%)"
+  },
+  {
+    "ID": 4,
+    "Layer": 1,
+    "DropType": "Treasure",
+    "Rarity": "Legendary",
+    "BaseDropRate": 0.1,
+    "Description": "第1层传说宝物掉落率(%)"
+  },
+  {
+    "ID": 5,
+    "Layer": 1,
+    "DropType": "Item",
+    "Rarity": "Common",
+    "BaseDropRate": 8.0,
+    "Description": "第1层普通物品掉落率(%)"
+  },
+  {
+    "ID": 6,
+    "Layer": 2,
+    "DropType": "Treasure",
+    "Rarity": "Common",
+    "BaseDropRate": 6.0,
+    "Description": "第2层普通宝物掉落率(%)"
+  },
+  {
+    "ID": 7,
+    "Layer": 2,
+    "DropType": "Treasure",
+    "Rarity": "Rare",
+    "BaseDropRate": 3.0,
+    "Description": "第2层稀有宝物掉落率(%)"
+  },
+  {
+    "ID": 8,
+    "Layer": 2,
+    "DropType": "Treasure",
+    "Rarity": "Epic",
+    "BaseDropRate": 1.0,
+    "Description": "第2层史诗宝物掉落率(%)"
+  },
+  {
+    "ID": 9,
+    "Layer": 2,
+    "DropType": "Treasure",
+    "Rarity": "Legendary",
+    "BaseDropRate": 0.2,
+    "Description": "第2层传说宝物掉落率(%)"
+  },
+  {
+    "ID": 10,
+    "Layer": 2,
+    "DropType": "Item",
+    "Rarity": "Common",
+    "BaseDropRate": 10.0,
+    "Description": "第2层普通物品掉落率(%)"
+  },
+  {
+    "ID": 11,
+    "Layer": 3,
+    "DropType": "Treasure",
+    "Rarity": "Common",
+    "BaseDropRate": 7.0,
+    "Description": "第3层普通宝物掉落率(%)"
+  },
+  {
+    "ID": 12,
+    "Layer": 3,
+    "DropType": "Treasure",
+    "Rarity": "Rare",
+    "BaseDropRate": 4.0,
+    "Description": "第3层稀有宝物掉落率(%)"
+  },
+  {
+    "ID": 13,
+    "Layer": 3,
+    "DropType": "Treasure",
+    "Rarity": "Epic",
+    "BaseDropRate": 1.5,
+    "Description": "第3层史诗宝物掉落率(%)"
+  },
+  {
+    "ID": 14,
+    "Layer": 3,
+    "DropType": "Treasure",
+    "Rarity": "Legendary",
+    "BaseDropRate": 0.3,
+    "Description": "第3层传说宝物掉落率(%)"
+  },
+  {
+    "ID": 15,
+    "Layer": 3,
+    "DropType": "Treasure",
+    "Rarity": "Mythic",
+    "BaseDropRate": 0.05,
+    "Description": "第3层神话宝物掉落率(%)"
+  },
+  {
+    "ID": 16,
+    "Layer": 3,
+    "DropType": "Item",
+    "Rarity": "Rare",
+    "BaseDropRate": 8.0,
+    "Description": "第3层稀有物品掉落率(%)"
+  },
+  {
+    "ID": 17,
+    "Layer": 4,
+    "DropType": "Treasure",
+    "Rarity": "Common",
+    "BaseDropRate": 8.0,
+    "Description": "第4层普通宝物掉落率(%)"
+  },
+  {
+    "ID": 18,
+    "Layer": 4,
+    "DropType": "Treasure",
+    "Rarity": "Rare",
+    "BaseDropRate": 5.0,
+    "Description": "第4层稀有宝物掉落率(%)"
+  },
+  {
+    "ID": 19,
+    "Layer": 4,
+    "DropType": "Treasure",
+    "Rarity": "Epic",
+    "BaseDropRate": 2.0,
+    "Description": "第4层史诗宝物掉落率(%)"
+  },
+  {
+    "ID": 20,
+    "Layer": 4,
+    "DropType": "Treasure",
+    "Rarity": "Legendary",
+    "BaseDropRate": 0.5,
+    "Description": "第4层传说宝物掉落率(%)"
+  },
+  {
+    "ID": 21,
+    "Layer": 4,
+    "DropType": "Treasure",
+    "Rarity": "Mythic",
+    "BaseDropRate": 0.1,
+    "Description": "第4层神话宝物掉落率(%)"
+  },
+  {
+    "ID": 22,
+    "Layer": 4,
+    "DropType": "Item",
+    "Rarity": "Epic",
+    "BaseDropRate": 5.0,
+    "Description": "第4层史诗物品掉落率(%)"
+  },
+  {
+    "ID": 23,
+    "Layer": 5,
+    "DropType": "Treasure",
+    "Rarity": "Rare",
+    "BaseDropRate": 8.0,
+    "Description": "第5层稀有宝物掉落率(%)"
+  },
+  {
+    "ID": 24,
+    "Layer": 5,
+    "DropType": "Treasure",
+    "Rarity": "Epic",
+    "BaseDropRate": 4.0,
+    "Description": "第5层史诗宝物掉落率(%)"
+  },
+  {
+    "ID": 25,
+    "Layer": 5,
+    "DropType": "Treasure",
+    "Rarity": "Legendary",
+    "BaseDropRate": 1.5,
+    "Description": "第5层传说宝物掉落率(%)"
+  },
+  {
+    "ID": 26,
+    "Layer": 5,
+    "DropType": "Treasure",
+    "Rarity": "Mythic",
+    "BaseDropRate": 0.3,
+    "Description": "第5层神话宝物掉落率(%)"
+  },
+  {
+    "ID": 27,
+    "Layer": 5,
+    "DropType": "Item",
+    "Rarity": "Epic",
+    "BaseDropRate": 8.0,
+    "Description": "第5层史诗物品掉落率(%)"
+  },
+  {
+    "ID": 28,
+    "Layer": 5,
+    "DropType": "Item",
+    "Rarity": "Legendary",
+    "BaseDropRate": 3.0,
+    "Description": "第5层传说物品掉落率(%)"
+  }
+]

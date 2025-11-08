@@ -1,0 +1,82 @@
+[
+  {
+    "GuildLevel": 1,
+    "MaxMembers": 20,
+    "MaxViceLeaders": 1,
+    "MaxOfficers": 2,
+    "MaxElites": 5,
+    "Description": "初级公会：20人，1副盟主，2官员，5精英"
+  },
+  {
+    "GuildLevel": 2,
+    "MaxMembers": 30,
+    "MaxViceLeaders": 1,
+    "MaxOfficers": 3,
+    "MaxElites": 8,
+    "Description": "二级公会：30人，1副盟主，3官员，8精英"
+  },
+  {
+    "GuildLevel": 3,
+    "MaxMembers": 40,
+    "MaxViceLeaders": 1,
+    "MaxOfficers": 4,
+    "MaxElites": 10,
+    "Description": "三级公会：40人，1副盟主，4官员，10精英"
+  },
+  {
+    "GuildLevel": 4,
+    "MaxMembers": 50,
+    "MaxViceLeaders": 1,
+    "MaxOfficers": 5,
+    "MaxElites": 12,
+    "Description": "四级公会：50人，1副盟主，5官员，12精英"
+  },
+  {
+    "GuildLevel": 5,
+    "MaxMembers": 60,
+    "MaxViceLeaders": 1,
+    "MaxOfficers": 6,
+    "MaxElites": 15,
+    "Description": "五级公会：60人，1副盟主，6官员，15精英"
+  },
+  {
+    "GuildLevel": 6,
+    "MaxMembers": 70,
+    "MaxViceLeaders": 1,
+    "MaxOfficers": 7,
+    "MaxElites": 18,
+    "Description": "六级公会：70人，1副盟主，7官员，18精英"
+  },
+  {
+    "GuildLevel": 7,
+    "MaxMembers": 80,
+    "MaxViceLeaders": 1,
+    "MaxOfficers": 8,
+    "MaxElites": 20,
+    "Description": "七级公会：80人，1副盟主，8官员，20精英"
+  },
+  {
+    "GuildLevel": 8,
+    "MaxMembers": 90,
+    "MaxViceLeaders": 1,
+    "MaxOfficers": 9,
+    "MaxElites": 25,
+    "Description": "八级公会：90人，1副盟主，9官员，25精英"
+  },
+  {
+    "GuildLevel": 9,
+    "MaxMembers": 100,
+    "MaxViceLeaders": 1,
+    "MaxOfficers": 10,
+    "MaxElites": 30,
+    "Description": "九级公会：100人，1副盟主，10官员，30精英"
+  },
+  {
+    "GuildLevel": 10,
+    "MaxMembers": 120,
+    "MaxViceLeaders": 1,
+    "MaxOfficers": 12,
+    "MaxElites": 35,
+    "Description": "满级公会：120人，1副盟主，12官员，35精英"
+  }
+]

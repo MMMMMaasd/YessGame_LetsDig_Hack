@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: RankIcons
+  m_EditorClassIdentifier: 
+  m_GroupName: RankIcons
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 940902af50d43453bbbc29fb9dc412b2
+  m_SerializeEntries:
+  - m_GUID: c4e59f939e7d64b789b23531bf795606
+    m_Address: rank_civilian
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 36c1223d8c5c74080a1649503d1a7db6
+    m_Address: rank_clerk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 5bbb12215b7034789915e3807a5c97e9
+    m_Address: rank_magistrate
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: c36a31e51c58549b29bbc94022a61f46
+    m_Address: rank_prefect
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 4339188672b3f422ba3a4316023cdcc3
+    m_Address: rank_prefectural
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cee42f24a2372490599724ab9344d0c8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: afc51a9a22e1548469032aee62f40bb8, type: 2}
+    - {fileID: 11400000, guid: d999a8be4007c4877b3fd3b9a07fc9b1, type: 2}

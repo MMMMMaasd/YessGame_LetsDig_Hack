@@ -1,0 +1,112 @@
+[
+  {
+    "ID": 1,
+    "Level": 1,
+    "RequiredExp": 0,
+    "MemberLimit": 20,
+    "DailyGoldBonus": 1000,
+    "DailyLandDeedBonus": 5,
+    "UnlockFeatures": "基础功能",
+    "CreateCost": 5000,
+    "Description": "初级公会"
+  },
+  {
+    "ID": 2,
+    "Level": 2,
+    "RequiredExp": 5000,
+    "MemberLimit": 30,
+    "DailyGoldBonus": 2000,
+    "DailyLandDeedBonus": 10,
+    "UnlockFeatures": "公会商店",
+    "CreateCost": 0,
+    "Description": "二级公会"
+  },
+  {
+    "ID": 3,
+    "Level": 3,
+    "RequiredExp": 15000,
+    "MemberLimit": 40,
+    "DailyGoldBonus": 5000,
+    "DailyLandDeedBonus": 20,
+    "UnlockFeatures": "公会副本",
+    "CreateCost": 0,
+    "Description": "三级公会"
+  },
+  {
+    "ID": 4,
+    "Level": 4,
+    "RequiredExp": 35000,
+    "MemberLimit": 50,
+    "DailyGoldBonus": 10000,
+    "DailyLandDeedBonus": 40,
+    "UnlockFeatures": "公会战",
+    "CreateCost": 0,
+    "Description": "四级公会"
+  },
+  {
+    "ID": 5,
+    "Level": 5,
+    "RequiredExp": 70000,
+    "MemberLimit": 60,
+    "DailyGoldBonus": 20000,
+    "DailyLandDeedBonus": 80,
+    "UnlockFeatures": "全部功能",
+    "CreateCost": 0,
+    "Description": "五级公会"
+  },
+  {
+    "ID": 6,
+    "Level": 6,
+    "RequiredExp": 120000,
+    "MemberLimit": 70,
+    "DailyGoldBonus": 40000,
+    "DailyLandDeedBonus": 150,
+    "UnlockFeatures": "顶级福利",
+    "CreateCost": 0,
+    "Description": "六级公会"
+  },
+  {
+    "ID": 7,
+    "Level": 7,
+    "RequiredExp": 200000,
+    "MemberLimit": 80,
+    "DailyGoldBonus": 80000,
+    "DailyLandDeedBonus": 300,
+    "UnlockFeatures": "超级福利",
+    "CreateCost": 0,
+    "Description": "七级公会"
+  },
+  {
+    "ID": 8,
+    "Level": 8,
+    "RequiredExp": 350000,
+    "MemberLimit": 90,
+    "DailyGoldBonus": 150000,
+    "DailyLandDeedBonus": 600,
+    "UnlockFeatures": "至尊福利",
+    "CreateCost": 0,
+    "Description": "八级公会"
+  },
+  {
+    "ID": 9,
+    "Level": 9,
+    "RequiredExp": 600000,
+    "MemberLimit": 100,
+    "DailyGoldBonus": 300000,
+    "DailyLandDeedBonus": 1200,
+    "UnlockFeatures": "传说福利",
+    "CreateCost": 0,
+    "Description": "九级公会"
+  },
+  {
+    "ID": 10,
+    "Level": 10,
+    "RequiredExp": 1000000,
+    "MemberLimit": 120,
+    "DailyGoldBonus": 600000,
+    "DailyLandDeedBonus": 2500,
+    "UnlockFeatures": "最高福利",
+    "CreateCost": 0,
+    "Description": "满级公会"
+  }
+]

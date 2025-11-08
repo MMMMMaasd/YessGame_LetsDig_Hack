@@ -1,0 +1,359 @@
+[
+  {
+    "Category": "Growth",
+    "ParamKey": "g_price",
+    "ParamValue": 0.28,
+    "Description": "地块价格增长率",
+    "Formula": "Price(n) = P0 * (1+g_price)^(n-1) * chapterMultiplier[c]"
+  },
+  {
+    "Category": "Growth",
+    "ParamKey": "g_exp",
+    "ParamValue": 0.22,
+    "Description": "地块经验增长率",
+    "Formula": "RequiredExp(L) = E0 * (1+g_exp)^(L-1)"
+  },
+  {
+    "Category": "Growth",
+    "ParamKey": "g_enemy",
+    "ParamValue": 0.35,
+    "Description": "敌方身价增长率",
+    "Formula": "EnemyNetWorth(k) = W0 * (1+g_enemy)^(k-1) * chapterMultiplier[c]"
+  },
+  {
+    "Category": "Growth",
+    "ParamKey": "g_merit",
+    "ParamValue": 0.42,
+    "Description": "官爵功德增长率",
+    "Formula": "Merit(r) = M0 * (1+g_merit)^(r-1)"
+  },
+  {
+    "Category": "Growth",
+    "ParamKey": "g_base",
+    "ParamValue": 0.55,
+    "Description": "宝物基础身价增长率",
+    "Formula": "BaseValue(r) = B0 * (1+g_base)^rankIndex(r)"
+  },
+  {
+    "Category": "Base",
+    "ParamKey": "P0",
+    "ParamValue": 0.0,
+    "Description": "地块基础价格（首个免费）",
+    "Formula": null
+  },
+  {
+    "Category": "Base",
+    "ParamKey": "E0",
+    "ParamValue": 30.0,
+    "Description": "地块经验基础值",
+    "Formula": null
+  },
+  {
+    "Category": "Base",
+    "ParamKey": "W0",
+    "ParamValue": 100.0,
+    "Description": "副本敌方基础身价",
+    "Formula": null
+  },
+  {
+    "Category": "Base",
+    "ParamKey": "M0",
+    "ParamValue": 800.0,
+    "Description": "官爵基础功德需求",
+    "Formula": null
+  },
+  {
+    "Category": "Base",
+    "ParamKey": "B0",
+    "ParamValue": 50.0,
+    "Description": "宝物基础身价",
+    "Formula": null
+  },
+  {
+    "Category": "Curve",
+    "ParamKey": "alpha",
+    "ParamValue": 1.35,
+    "Description": "地块经验曲线强度",
+    "Formula": null
+  },
+  {
+    "Category": "Curve",
+    "ParamKey": "gamma",
+    "ParamValue": 1.25,
+    "Description": "宝物等级增量曲线强度",
+    "Formula": null
+  },
+  {
+    "Category": "Curve",
+    "ParamKey": "k",
+    "ParamValue": 0.35,
+    "Description": "地块等级加成平滑系数",
+    "Formula": null
+  },
+  {
+    "Category": "Curve",
+    "ParamKey": "b_max",
+    "ParamValue": 0.1,
+    "Description": "地块等级最大加成",
+    "Formula": null
+  },
+  {
+    "Category": "Coefficient",
+    "ParamKey": "kQualityValue",
+    "ParamValue": 0.65,
+    "Description": "品质价值定价系数",
+    "Formula": null
+  },
+  {
+    "Category": "Coefficient",
+    "ParamKey": "kStamina",
+    "ParamValue": 0.75,
+    "Description": "体力价值定价系数",
+    "Formula": null
+  },
+  {
+    "Category": "Coefficient",
+    "ParamKey": "rho",
+    "ParamValue": 0.15,
+    "Description": "宝物收益转化率",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T1",
+    "ParamValue": 0.15,
+    "Description": "1档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T2",
+    "ParamValue": 0.25,
+    "Description": "2档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T3",
+    "ParamValue": 0.35,
+    "Description": "3档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T4",
+    "ParamValue": 0.45,
+    "Description": "4档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T5",
+    "ParamValue": 0.52,
+    "Description": "5档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T6",
+    "ParamValue": 0.56,
+    "Description": "6档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Chapter",
+    "ParamKey": "chapterMultiplier_1",
+    "ParamValue": 1.0,
+    "Description": "第1章倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Chapter",
+    "ParamKey": "chapterMultiplier_2",
+    "ParamValue": 1.8,
+    "Description": "第2章倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Chapter",
+    "ParamKey": "chapterMultiplier_3",
+    "ParamValue": 3.5,
+    "Description": "第3章倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Chapter",
+    "ParamKey": "chapterMultiplier_4",
+    "ParamValue": 7.0,
+    "Description": "第4章倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Chapter",
+    "ParamKey": "chapterMultiplier_5",
+    "ParamValue": 15.0,
+    "Description": "第5章倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T1",
+    "ParamValue": 1.0,
+    "Description": "1档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T1",
+    "ParamValue": 2.0,
+    "Description": "1档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T2",
+    "ParamValue": 1.0,
+    "Description": "2档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T2",
+    "ParamValue": 2.0,
+    "Description": "2档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T3",
+    "ParamValue": 1.0,
+    "Description": "3档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T3",
+    "ParamValue": 3.0,
+    "Description": "3档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T4",
+    "ParamValue": 2.0,
+    "Description": "4档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T4",
+    "ParamValue": 3.0,
+    "Description": "4档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T5",
+    "ParamValue": 2.0,
+    "Description": "5档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T5",
+    "ParamValue": 4.0,
+    "Description": "5档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T6",
+    "ParamValue": 2.0,
+    "Description": "6档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T6",
+    "ParamValue": 4.0,
+    "Description": "6档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "dailyPlayTime_min",
+    "ParamValue": 20.0,
+    "Description": "目标最小日游戏时长(分钟)",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "firstPassRate",
+    "ParamValue": 0.65,
+    "Description": "目标首次通过率",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "rankUpDays_early",
+    "ParamValue": 2.0,
+    "Description": "前期升官目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "rankUpDays_mid",
+    "ParamValue": 4.0,
+    "Description": "中期升官目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "rankUpDays_late",
+    "ParamValue": 7.0,
+    "Description": "后期升官目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "landBuyDays_early",
+    "ParamValue": 1.0,
+    "Description": "前期买地目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "landBuyDays_mid",
+    "ParamValue": 2.0,
+    "Description": "中期买地目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "landBuyDays_late",
+    "ParamValue": 3.0,
+    "Description": "后期买地目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Economy",
+    "ParamKey": "inflationControl",
+    "ParamValue": 0.95,
+    "Description": "通胀控制系数（产出=消耗*系数）",
+    "Formula": null
+  },
+  {
+    "Category": "Event",
+    "ParamKey": "eventDropMultiplier",
+    "ParamValue": 1.0,
+    "Description": "活动掉落倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Event",
+    "ParamKey": "boxRateMultiplier",
+    "ParamValue": 1.0,
+    "Description": "宝箱概率倍率",
+    "Formula": null
+  }
+]

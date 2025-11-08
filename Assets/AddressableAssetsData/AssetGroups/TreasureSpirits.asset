@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: TreasureSpirits
+  m_EditorClassIdentifier: 
+  m_GroupName: TreasureSpirits
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 7cab53fad7dee4f6cbe407512ae4efdf
+  m_SerializeEntries:
+  - m_GUID: e8247c06d105e4013843f0c6af8cf22a
+    m_Address: "spirit_\u6728\u8D28\u5B9D\u76D2"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 94b5d469375c342d1a5fe821abddcf9b
+    m_Address: "spirit_\u6728\u5251"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 4e7b297886f8043e4882ac9096cd4e3c
+    m_Address: "spirit_\u5F00\u5143\u901A\u5B9D"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: de27645c36f1a4242839d0855d9dc531
+    m_Address: "spirit_\u65B9\u5929\u753B\u621F"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 7aafc9c77af4a47f6b887f50e66aef95
+    m_Address: "spirit_\u795E\u7B14"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 468acf28c2c8a4f22980a862d276653c
+    m_Address: "spirit_\u9752\u9F99\u5043\u6708\u5200"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cee42f24a2372490599724ab9344d0c8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: e6e6f776e87914695ab2d9daa8830ac4, type: 2}
+    - {fileID: 11400000, guid: 746409cfe39884ee1afa314b8e60568c, type: 2}

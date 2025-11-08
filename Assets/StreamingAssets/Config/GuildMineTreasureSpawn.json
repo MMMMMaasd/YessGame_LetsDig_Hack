@@ -1,0 +1,674 @@
+[
+  {
+    "ID": 1,
+    "Layer": 1,
+    "TreasureID": 1001,
+    "SpawnWeight": 8,
+    "Description": "第1层-开元通宝"
+  },
+  {
+    "ID": 2,
+    "Layer": 1,
+    "TreasureID": 1002,
+    "SpawnWeight": 8,
+    "Description": "第1层-木剑"
+  },
+  {
+    "ID": 3,
+    "Layer": 1,
+    "TreasureID": 1003,
+    "SpawnWeight": 8,
+    "Description": "第1层-木质宝盒"
+  },
+  {
+    "ID": 4,
+    "Layer": 1,
+    "TreasureID": 1004,
+    "SpawnWeight": 7,
+    "Description": "第1层-枯损翼羽"
+  },
+  {
+    "ID": 5,
+    "Layer": 1,
+    "TreasureID": 1005,
+    "SpawnWeight": 7,
+    "Description": "第1层-碎骨配饰"
+  },
+  {
+    "ID": 6,
+    "Layer": 1,
+    "TreasureID": 1006,
+    "SpawnWeight": 7,
+    "Description": "第1层-败木发髻"
+  },
+  {
+    "ID": 7,
+    "Layer": 1,
+    "TreasureID": 1007,
+    "SpawnWeight": 5,
+    "Description": "第1层-龟壳"
+  },
+  {
+    "ID": 8,
+    "Layer": 1,
+    "TreasureID": 1008,
+    "SpawnWeight": 6,
+    "Description": "第1层-六贯古钱"
+  },
+  {
+    "ID": 9,
+    "Layer": 1,
+    "TreasureID": 1009,
+    "SpawnWeight": 6,
+    "Description": "第1层-兽牙"
+  },
+  {
+    "ID": 10,
+    "Layer": 1,
+    "TreasureID": 1010,
+    "SpawnWeight": 5,
+    "Description": "第1层-厚土剑"
+  },
+  {
+    "ID": 11,
+    "Layer": 1,
+    "TreasureID": 1011,
+    "SpawnWeight": 5,
+    "Description": "第1层-暗影利刃"
+  },
+  {
+    "ID": 12,
+    "Layer": 1,
+    "TreasureID": 1012,
+    "SpawnWeight": 5,
+    "Description": "第1层-珍珠"
+  },
+  {
+    "ID": 13,
+    "Layer": 1,
+    "TreasureID": 1013,
+    "SpawnWeight": 5,
+    "Description": "第1层-白玉发髻"
+  },
+  {
+    "ID": 14,
+    "Layer": 1,
+    "TreasureID": 1014,
+    "SpawnWeight": 4,
+    "Description": "第1层-碎石阵"
+  },
+  {
+    "ID": 15,
+    "Layer": 1,
+    "TreasureID": 1015,
+    "SpawnWeight": 4,
+    "Description": "第1层-精铁匕首"
+  },
+  {
+    "ID": 16,
+    "Layer": 1,
+    "TreasureID": 1016,
+    "SpawnWeight": 4,
+    "Description": "第1层-贝壳"
+  },
+  {
+    "ID": 17,
+    "Layer": 1,
+    "TreasureID": 1017,
+    "SpawnWeight": 3,
+    "Description": "第1层-赤木宝箱"
+  },
+  {
+    "ID": 18,
+    "Layer": 1,
+    "TreasureID": 1018,
+    "SpawnWeight": 1,
+    "Description": "第1层-冰晶宝石"
+  },
+  {
+    "ID": 19,
+    "Layer": 1,
+    "TreasureID": 1019,
+    "SpawnWeight": 1,
+    "Description": "第1层-玄铁双刃"
+  },
+  {
+    "ID": 20,
+    "Layer": 1,
+    "TreasureID": 1020,
+    "SpawnWeight": 1,
+    "Description": "第1层-玉木发髻"
+  },
+  {
+    "ID": 21,
+    "Layer": 2,
+    "TreasureID": 1008,
+    "SpawnWeight": 7,
+    "Description": "第2层-六贯古钱"
+  },
+  {
+    "ID": 22,
+    "Layer": 2,
+    "TreasureID": 1009,
+    "SpawnWeight": 7,
+    "Description": "第2层-兽牙"
+  },
+  {
+    "ID": 23,
+    "Layer": 2,
+    "TreasureID": 1010,
+    "SpawnWeight": 7,
+    "Description": "第2层-厚土剑"
+  },
+  {
+    "ID": 24,
+    "Layer": 2,
+    "TreasureID": 1011,
+    "SpawnWeight": 6,
+    "Description": "第2层-暗影利刃"
+  },
+  {
+    "ID": 25,
+    "Layer": 2,
+    "TreasureID": 1012,
+    "SpawnWeight": 6,
+    "Description": "第2层-珍珠"
+  },
+  {
+    "ID": 26,
+    "Layer": 2,
+    "TreasureID": 1013,
+    "SpawnWeight": 6,
+    "Description": "第2层-白玉发髻"
+  },
+  {
+    "ID": 27,
+    "Layer": 2,
+    "TreasureID": 1014,
+    "SpawnWeight": 5,
+    "Description": "第2层-碎石阵"
+  },
+  {
+    "ID": 28,
+    "Layer": 2,
+    "TreasureID": 1015,
+    "SpawnWeight": 5,
+    "Description": "第2层-精铁匕首"
+  },
+  {
+    "ID": 29,
+    "Layer": 2,
+    "TreasureID": 1016,
+    "SpawnWeight": 5,
+    "Description": "第2层-贝壳"
+  },
+  {
+    "ID": 30,
+    "Layer": 2,
+    "TreasureID": 1017,
+    "SpawnWeight": 5,
+    "Description": "第2层-赤木宝箱"
+  },
+  {
+    "ID": 31,
+    "Layer": 2,
+    "TreasureID": 1018,
+    "SpawnWeight": 6,
+    "Description": "第2层-冰晶宝石"
+  },
+  {
+    "ID": 32,
+    "Layer": 2,
+    "TreasureID": 1019,
+    "SpawnWeight": 5,
+    "Description": "第2层-玄铁双刃"
+  },
+  {
+    "ID": 33,
+    "Layer": 2,
+    "TreasureID": 1020,
+    "SpawnWeight": 5,
+    "Description": "第2层-玉木发髻"
+  },
+  {
+    "ID": 34,
+    "Layer": 2,
+    "TreasureID": 1021,
+    "SpawnWeight": 5,
+    "Description": "第2层-精木宝箱"
+  },
+  {
+    "ID": 35,
+    "Layer": 2,
+    "TreasureID": 1022,
+    "SpawnWeight": 5,
+    "Description": "第2层-纸箓护符"
+  },
+  {
+    "ID": 36,
+    "Layer": 2,
+    "TreasureID": 1023,
+    "SpawnWeight": 4,
+    "Description": "第2层-翠玉钢匕"
+  },
+  {
+    "ID": 37,
+    "Layer": 2,
+    "TreasureID": 1024,
+    "SpawnWeight": 4,
+    "Description": "第2层-金铜发髻"
+  },
+  {
+    "ID": 38,
+    "Layer": 2,
+    "TreasureID": 1025,
+    "SpawnWeight": 3,
+    "Description": "第2层-铁铜铃"
+  },
+  {
+    "ID": 39,
+    "Layer": 2,
+    "TreasureID": 1026,
+    "SpawnWeight": 2,
+    "Description": "第2层-铜兽带钩"
+  },
+  {
+    "ID": 40,
+    "Layer": 2,
+    "TreasureID": 1027,
+    "SpawnWeight": 2,
+    "Description": "第2层-银斧战戟"
+  },
+  {
+    "ID": 41,
+    "Layer": 3,
+    "TreasureID": 1018,
+    "SpawnWeight": 8,
+    "Description": "第3层-冰晶宝石"
+  },
+  {
+    "ID": 42,
+    "Layer": 3,
+    "TreasureID": 1019,
+    "SpawnWeight": 8,
+    "Description": "第3层-玄铁双刃"
+  },
+  {
+    "ID": 43,
+    "Layer": 3,
+    "TreasureID": 1020,
+    "SpawnWeight": 7,
+    "Description": "第3层-玉木发髻"
+  },
+  {
+    "ID": 44,
+    "Layer": 3,
+    "TreasureID": 1021,
+    "SpawnWeight": 7,
+    "Description": "第3层-精木宝箱"
+  },
+  {
+    "ID": 45,
+    "Layer": 3,
+    "TreasureID": 1022,
+    "SpawnWeight": 7,
+    "Description": "第3层-纸箓护符"
+  },
+  {
+    "ID": 46,
+    "Layer": 3,
+    "TreasureID": 1023,
+    "SpawnWeight": 6,
+    "Description": "第3层-翠玉钢匕"
+  },
+  {
+    "ID": 47,
+    "Layer": 3,
+    "TreasureID": 1024,
+    "SpawnWeight": 6,
+    "Description": "第3层-金铜发髻"
+  },
+  {
+    "ID": 48,
+    "Layer": 3,
+    "TreasureID": 1025,
+    "SpawnWeight": 6,
+    "Description": "第3层-铁铜铃"
+  },
+  {
+    "ID": 49,
+    "Layer": 3,
+    "TreasureID": 1026,
+    "SpawnWeight": 6,
+    "Description": "第3层-铜兽带钩"
+  },
+  {
+    "ID": 50,
+    "Layer": 3,
+    "TreasureID": 1027,
+    "SpawnWeight": 6,
+    "Description": "第3层-银斧战戟"
+  },
+  {
+    "ID": 51,
+    "Layer": 3,
+    "TreasureID": 1028,
+    "SpawnWeight": 5,
+    "Description": "第3层-青莲护符"
+  },
+  {
+    "ID": 52,
+    "Layer": 3,
+    "TreasureID": 1029,
+    "SpawnWeight": 5,
+    "Description": "第3层-青锋铜剑"
+  },
+  {
+    "ID": 53,
+    "Layer": 3,
+    "TreasureID": 1030,
+    "SpawnWeight": 5,
+    "Description": "第3层-翠玉神杖"
+  },
+  {
+    "ID": 54,
+    "Layer": 3,
+    "TreasureID": 1031,
+    "SpawnWeight": 4,
+    "Description": "第3层-黄金权杖"
+  },
+  {
+    "ID": 55,
+    "Layer": 3,
+    "TreasureID": 1032,
+    "SpawnWeight": 4,
+    "Description": "第3层-白玉宝盒"
+  },
+  {
+    "ID": 56,
+    "Layer": 3,
+    "TreasureID": 1033,
+    "SpawnWeight": 3,
+    "Description": "第3层-云纹古镜"
+  },
+  {
+    "ID": 57,
+    "Layer": 3,
+    "TreasureID": 1034,
+    "SpawnWeight": 3,
+    "Description": "第3层-紫晶耳坠"
+  },
+  {
+    "ID": 58,
+    "Layer": 3,
+    "TreasureID": 1035,
+    "SpawnWeight": 2,
+    "Description": "第3层-凤羽冠"
+  },
+  {
+    "ID": 59,
+    "Layer": 3,
+    "TreasureID": 1036,
+    "SpawnWeight": 1,
+    "Description": "第3层-青锋长剑"
+  },
+  {
+    "ID": 60,
+    "Layer": 3,
+    "TreasureID": 1037,
+    "SpawnWeight": 1,
+    "Description": "第3层-蓝宝石坠饰"
+  },
+  {
+    "ID": 61,
+    "Layer": 4,
+    "TreasureID": 1030,
+    "SpawnWeight": 7,
+    "Description": "第4层-翠玉神杖"
+  },
+  {
+    "ID": 62,
+    "Layer": 4,
+    "TreasureID": 1031,
+    "SpawnWeight": 7,
+    "Description": "第4层-黄金权杖"
+  },
+  {
+    "ID": 63,
+    "Layer": 4,
+    "TreasureID": 1032,
+    "SpawnWeight": 7,
+    "Description": "第4层-白玉宝盒"
+  },
+  {
+    "ID": 64,
+    "Layer": 4,
+    "TreasureID": 1033,
+    "SpawnWeight": 6,
+    "Description": "第4层-云纹古镜"
+  },
+  {
+    "ID": 65,
+    "Layer": 4,
+    "TreasureID": 1034,
+    "SpawnWeight": 6,
+    "Description": "第4层-紫晶耳坠"
+  },
+  {
+    "ID": 66,
+    "Layer": 4,
+    "TreasureID": 1035,
+    "SpawnWeight": 6,
+    "Description": "第4层-凤羽冠"
+  },
+  {
+    "ID": 67,
+    "Layer": 4,
+    "TreasureID": 1036,
+    "SpawnWeight": 6,
+    "Description": "第4层-青锋长剑"
+  },
+  {
+    "ID": 68,
+    "Layer": 4,
+    "TreasureID": 1037,
+    "SpawnWeight": 6,
+    "Description": "第4层-蓝宝石坠饰"
+  },
+  {
+    "ID": 69,
+    "Layer": 4,
+    "TreasureID": 1038,
+    "SpawnWeight": 5,
+    "Description": "第4层-碧海青鳞"
+  },
+  {
+    "ID": 70,
+    "Layer": 4,
+    "TreasureID": 1039,
+    "SpawnWeight": 5,
+    "Description": "第4层-金凤玉佩"
+  },
+  {
+    "ID": 71,
+    "Layer": 4,
+    "TreasureID": 1040,
+    "SpawnWeight": 5,
+    "Description": "第4层-青龙宝剑"
+  },
+  {
+    "ID": 72,
+    "Layer": 4,
+    "TreasureID": 1041,
+    "SpawnWeight": 5,
+    "Description": "第4层-龙魂战戟"
+  },
+  {
+    "ID": 73,
+    "Layer": 4,
+    "TreasureID": 1042,
+    "SpawnWeight": 4,
+    "Description": "第4层-黄金宝箱"
+  },
+  {
+    "ID": 74,
+    "Layer": 4,
+    "TreasureID": 1043,
+    "SpawnWeight": 4,
+    "Description": "第4层-白银发髻"
+  },
+  {
+    "ID": 75,
+    "Layer": 4,
+    "TreasureID": 1044,
+    "SpawnWeight": 4,
+    "Description": "第4层-铜质古钟"
+  },
+  {
+    "ID": 76,
+    "Layer": 4,
+    "TreasureID": 1045,
+    "SpawnWeight": 3,
+    "Description": "第4层-铁质护符"
+  },
+  {
+    "ID": 77,
+    "Layer": 4,
+    "TreasureID": 1046,
+    "SpawnWeight": 3,
+    "Description": "第4层-金属权杖"
+  },
+  {
+    "ID": 78,
+    "Layer": 4,
+    "TreasureID": 1047,
+    "SpawnWeight": 2,
+    "Description": "第4层-宝石项链"
+  },
+  {
+    "ID": 79,
+    "Layer": 4,
+    "TreasureID": 1048,
+    "SpawnWeight": 2,
+    "Description": "第4层-珍珠手链"
+  },
+  {
+    "ID": 80,
+    "Layer": 4,
+    "TreasureID": 1049,
+    "SpawnWeight": 2,
+    "Description": "第4层-玉石戒指"
+  },
+  {
+    "ID": 81,
+    "Layer": 5,
+    "TreasureID": 1038,
+    "SpawnWeight": 10,
+    "Description": "第5层-碧海青鳞"
+  },
+  {
+    "ID": 82,
+    "Layer": 5,
+    "TreasureID": 1039,
+    "SpawnWeight": 9,
+    "Description": "第5层-金凤玉佩"
+  },
+  {
+    "ID": 83,
+    "Layer": 5,
+    "TreasureID": 1040,
+    "SpawnWeight": 9,
+    "Description": "第5层-青龙宝剑"
+  },
+  {
+    "ID": 84,
+    "Layer": 5,
+    "TreasureID": 1041,
+    "SpawnWeight": 8,
+    "Description": "第5层-龙魂战戟"
+  },
+  {
+    "ID": 85,
+    "Layer": 5,
+    "TreasureID": 1042,
+    "SpawnWeight": 8,
+    "Description": "第5层-黄金宝箱"
+  },
+  {
+    "ID": 86,
+    "Layer": 5,
+    "TreasureID": 1043,
+    "SpawnWeight": 7,
+    "Description": "第5层-白银发髻"
+  },
+  {
+    "ID": 87,
+    "Layer": 5,
+    "TreasureID": 1044,
+    "SpawnWeight": 7,
+    "Description": "第5层-铜质古钟"
+  },
+  {
+    "ID": 88,
+    "Layer": 5,
+    "TreasureID": 1045,
+    "SpawnWeight": 7,
+    "Description": "第5层-铁质护符"
+  },
+  {
+    "ID": 89,
+    "Layer": 5,
+    "TreasureID": 1046,
+    "SpawnWeight": 6,
+    "Description": "第5层-金属权杖"
+  },
+  {
+    "ID": 90,
+    "Layer": 5,
+    "TreasureID": 1047,
+    "SpawnWeight": 6,
+    "Description": "第5层-宝石项链"
+  },
+  {
+    "ID": 91,
+    "Layer": 5,
+    "TreasureID": 1048,
+    "SpawnWeight": 6,
+    "Description": "第5层-珍珠手链"
+  },
+  {
+    "ID": 92,
+    "Layer": 5,
+    "TreasureID": 1049,
+    "SpawnWeight": 5,
+    "Description": "第5层-玉石戒指"
+  },
+  {
+    "ID": 93,
+    "Layer": 5,
+    "TreasureID": 1050,
+    "SpawnWeight": 5,
+    "Description": "第5层-神秘宝物A"
+  },
+  {
+    "ID": 94,
+    "Layer": 5,
+    "TreasureID": 1051,
+    "SpawnWeight": 4,
+    "Description": "第5层-神秘宝物B"
+  },
+  {
+    "ID": 95,
+    "Layer": 5,
+    "TreasureID": 1052,
+    "SpawnWeight": 2,
+    "Description": "第5层-神秘宝物C"
+  },
+  {
+    "ID": 96,
+    "Layer": 5,
+    "TreasureID": 1053,
+    "SpawnWeight": 1,
+    "Description": "第5层-神秘宝物D"
+  }
+]

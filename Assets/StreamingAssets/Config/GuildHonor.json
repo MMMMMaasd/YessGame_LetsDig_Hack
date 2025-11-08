@@ -1,0 +1,222 @@
+[
+  {
+    "ID": 1,
+    "HonorName": "初出茅庐",
+    "Description": "创建公会即可获得",
+    "UnlockedIconPath": "guild_honor_new_unlocked",
+    "LockedIconPath": "guild_honor_new_locked",
+    "ConditionType": "GuildLevel",
+    "ConditionValue": 1,
+    "HonorPoints": 100,
+    "Category": "基础荣誉"
+  },
+  {
+    "ID": 2,
+    "HonorName": "小有名气",
+    "Description": "公会等级达到5级",
+    "UnlockedIconPath": "guild_honor_level5_unlocked",
+    "LockedIconPath": "guild_honor_level5_locked",
+    "ConditionType": "GuildLevel",
+    "ConditionValue": 5,
+    "HonorPoints": 100,
+    "Category": "等级荣誉"
+  },
+  {
+    "ID": 3,
+    "HonorName": "声名鹊起",
+    "Description": "公会等级达到10级",
+    "UnlockedIconPath": "guild_honor_level10_unlocked",
+    "LockedIconPath": "guild_honor_level10_locked",
+    "ConditionType": "GuildLevel",
+    "ConditionValue": 10,
+    "HonorPoints": 100,
+    "Category": "等级荣誉"
+  },
+  {
+    "ID": 4,
+    "HonorName": "名震四方",
+    "Description": "公会等级达到20级",
+    "UnlockedIconPath": "guild_honor_level20_unlocked",
+    "LockedIconPath": "guild_honor_level20_locked",
+    "ConditionType": "GuildLevel",
+    "ConditionValue": 20,
+    "HonorPoints": 100,
+    "Category": "等级荣誉"
+  },
+  {
+    "ID": 5,
+    "HonorName": "天下闻名",
+    "Description": "公会等级达到50级",
+    "UnlockedIconPath": "guild_honor_level50_unlocked",
+    "LockedIconPath": "guild_honor_level50_locked",
+    "ConditionType": "GuildLevel",
+    "ConditionValue": 50,
+    "HonorPoints": 100,
+    "Category": "等级荣誉"
+  },
+  {
+    "ID": 6,
+    "HonorName": "人气新秀",
+    "Description": "公会成员达到5人",
+    "UnlockedIconPath": "guild_honor_members5_unlocked",
+    "LockedIconPath": "guild_honor_members5_locked",
+    "ConditionType": "MemberCount",
+    "ConditionValue": 5,
+    "HonorPoints": 100,
+    "Category": "人气荣誉"
+  },
+  {
+    "ID": 7,
+    "HonorName": "人丁兴旺",
+    "Description": "公会成员达到10人",
+    "UnlockedIconPath": "guild_honor_members10_unlocked",
+    "LockedIconPath": "guild_honor_members10_locked",
+    "ConditionType": "MemberCount",
+    "ConditionValue": 10,
+    "HonorPoints": 100,
+    "Category": "人气荣誉"
+  },
+  {
+    "ID": 8,
+    "HonorName": "商会大亨",
+    "Description": "公会成员达到20人",
+    "UnlockedIconPath": "guild_honor_members20_unlocked",
+    "LockedIconPath": "guild_honor_members20_locked",
+    "ConditionType": "MemberCount",
+    "ConditionValue": 20,
+    "HonorPoints": 100,
+    "Category": "人气荣誉"
+  },
+  {
+    "ID": 9,
+    "HonorName": "富甲一方",
+    "Description": "公会成员达到50人",
+    "UnlockedIconPath": "guild_honor_members50_unlocked",
+    "LockedIconPath": "guild_honor_members50_locked",
+    "ConditionType": "MemberCount",
+    "ConditionValue": 50,
+    "HonorPoints": 100,
+    "Category": "人气荣誉"
+  },
+  {
+    "ID": 10,
+    "HonorName": "藏山探险家",
+    "Description": "挖掘等级达到3级",
+    "UnlockedIconPath": "guild_honor_minelvl3_unlocked",
+    "LockedIconPath": "guild_honor_minelvl3_locked",
+    "ConditionType": "MineLevel",
+    "ConditionValue": 3,
+    "HonorPoints": 100,
+    "Category": "挖掘荣誉"
+  },
+  {
+    "ID": 11,
+    "HonorName": "藏山大师",
+    "Description": "挖掘等级达到5级",
+    "UnlockedIconPath": "guild_honor_minelvl5_unlocked",
+    "LockedIconPath": "guild_honor_minelvl5_locked",
+    "ConditionType": "MineLevel",
+    "ConditionValue": 5,
+    "HonorPoints": 100,
+    "Category": "挖掘荣誉"
+  },
+  {
+    "ID": 12,
+    "HonorName": "藏山传说",
+    "Description": "挖掘等级达到8级",
+    "UnlockedIconPath": "guild_honor_minelvl8_unlocked",
+    "LockedIconPath": "guild_honor_minelvl8_locked",
+    "ConditionType": "MineLevel",
+    "ConditionValue": 8,
+    "HonorPoints": 100,
+    "Category": "挖掘荣誉"
+  },
+  {
+    "ID": 13,
+    "HonorName": "经验丰富",
+    "Description": "公会经验达到50000点",
+    "UnlockedIconPath": "guild_honor_exp50k_unlocked",
+    "LockedIconPath": "guild_honor_exp50k_locked",
+    "ConditionType": "GuildExp",
+    "ConditionValue": 50000,
+    "HonorPoints": 100,
+    "Category": "经验荣誉"
+  },
+  {
+    "ID": 14,
+    "HonorName": "经验老道",
+    "Description": "公会经验达到100000点",
+    "UnlockedIconPath": "guild_honor_exp100k_unlocked",
+    "LockedIconPath": "guild_honor_exp100k_locked",
+    "ConditionType": "GuildExp",
+    "ConditionValue": 100000,
+    "HonorPoints": 100,
+    "Category": "经验荣誉"
+  },
+  {
+    "ID": 15,
+    "HonorName": "藏山初探",
+    "Description": "挖掘经验达到10000点",
+    "UnlockedIconPath": "guild_honor_mineexp10k_unlocked",
+    "LockedIconPath": "guild_honor_mineexp10k_locked",
+    "ConditionType": "MineExp",
+    "ConditionValue": 10000,
+    "HonorPoints": 100,
+    "Category": "挖掘荣誉"
+  },
+  {
+    "ID": 16,
+    "HonorName": "藏山精通",
+    "Description": "挖掘经验达到50000点",
+    "UnlockedIconPath": "guild_honor_mineexp50k_unlocked",
+    "LockedIconPath": "guild_honor_mineexp50k_locked",
+    "ConditionType": "MineExp",
+    "ConditionValue": 50000,
+    "HonorPoints": 100,
+    "Category": "挖掘荣誉"
+  },
+  {
+    "ID": 17,
+    "HonorName": "强者云集",
+    "Description": "公会总战力达到10000",
+    "UnlockedIconPath": "guild_honor_power10k_unlocked",
+    "LockedIconPath": "guild_honor_power10k_locked",
+    "ConditionType": "TotalPower",
+    "ConditionValue": 10000,
+    "HonorPoints": 100,
+    "Category": "战力荣誉"
+  },
+  {
+    "ID": 18,
+    "HonorName": "无敌商会",
+    "Description": "公会总战力达到50000",
+    "UnlockedIconPath": "guild_honor_power50k_unlocked",
+    "LockedIconPath": "guild_honor_power50k_locked",
+    "ConditionType": "TotalPower",
+    "ConditionValue": 50000,
+    "HonorPoints": 100,
+    "Category": "战力荣誉"
+  },
+  {
+    "ID": 19,
+    "HonorName": "活跃商会",
+    "Description": "公会活跃度累计达到1000",
+    "UnlockedIconPath": "guild_honor_activity1k_unlocked",
+    "LockedIconPath": "guild_honor_activity1k_locked",
+    "ConditionType": "TotalActivity",
+    "ConditionValue": 1000,
+    "HonorPoints": 100,
+    "Category": "活跃荣誉"
+  },
+  {
+    "ID": 20,
+    "HonorName": "超级活跃",
+    "Description": "公会活跃度累计达到5000",
+    "UnlockedIconPath": "guild_honor_activity5k_unlocked",
+    "LockedIconPath": "guild_honor_activity5k_locked",
+    "ConditionType": "TotalActivity",
+    "ConditionValue": 5000,
+    "HonorPoints": 100,
+    "Category": "活跃荣誉"
+  }
+]

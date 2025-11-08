@@ -1,0 +1,261 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2867b941e3d13ff4fb911656b0e62569, type: 3}
+  m_Name: "Land_2_3_YGFX_\u7389\u9601\u5E9F\u589F"
+  m_EditorClassIdentifier: 
+  landName: "\u7389\u9601\u5E9F\u589F"
+  landID: Land_2_3_YGFX
+  landIcon: {fileID: 0}
+  landBackground: {fileID: 0}
+  rows: 8
+  cols: 8
+  landUnitGridCells:
+  - x_in_land: 0
+    y_in_land: 0
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 1
+    y_in_land: 0
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 2
+    y_in_land: 0
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 3
+    y_in_land: 0
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 4
+    y_in_land: 0
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 5
+    y_in_land: 0
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 6
+    y_in_land: 0
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 7
+    y_in_land: 0
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 0
+    y_in_land: 1
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 1
+    y_in_land: 1
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 2
+    y_in_land: 1
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 3
+    y_in_land: 1
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 4
+    y_in_land: 1
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 5
+    y_in_land: 1
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 6
+    y_in_land: 1
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 7
+    y_in_land: 1
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 0
+    y_in_land: 2
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 1
+    y_in_land: 2
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 2
+    y_in_land: 2
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 3
+    y_in_land: 2
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 4
+    y_in_land: 2
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 5
+    y_in_land: 2
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 6
+    y_in_land: 2
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 7
+    y_in_land: 2
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 0
+    y_in_land: 3
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 1
+    y_in_land: 3
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 2
+    y_in_land: 3
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 3
+    y_in_land: 3
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 4
+    y_in_land: 3
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 5
+    y_in_land: 3
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 6
+    y_in_land: 3
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 7
+    y_in_land: 3
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 0
+    y_in_land: 4
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 1
+    y_in_land: 4
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 2
+    y_in_land: 4
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 3
+    y_in_land: 4
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 4
+    y_in_land: 4
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 5
+    y_in_land: 4
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 6
+    y_in_land: 4
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 7
+    y_in_land: 4
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 0
+    y_in_land: 5
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 1
+    y_in_land: 5
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 2
+    y_in_land: 5
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 3
+    y_in_land: 5
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 4
+    y_in_land: 5
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 5
+    y_in_land: 5
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 6
+    y_in_land: 5
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 7
+    y_in_land: 5
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 0
+    y_in_land: 6
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 1
+    y_in_land: 6
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 2
+    y_in_land: 6
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 3
+    y_in_land: 6
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 4
+    y_in_land: 6
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 5
+    y_in_land: 6
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 6
+    y_in_land: 6
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 7
+    y_in_land: 6
+    landUnit: {fileID: 11400000, guid: dc405d217973b2c4d8555dbd4ff85674, type: 2}
+  - x_in_land: 0
+    y_in_land: 7
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 1
+    y_in_land: 7
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 2
+    y_in_land: 7
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 3
+    y_in_land: 7
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 4
+    y_in_land: 7
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 5
+    y_in_land: 7
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 6
+    y_in_land: 7
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  - x_in_land: 7
+    y_in_land: 7
+    landUnit: {fileID: 11400000, guid: e71b59b93ec21994d86de7157c5ad668, type: 2}
+  price: 24
+  _ingotPrice: 240
+  minObjectCount: 2
+  maxObjectCount: 4
+  treasureDrops:
+  - treasureID: T_DragonScrollGold
+    treasure: {fileID: 0}
+    probability: 0.01
+  - treasureID: T_SilverAxeHalberd
+    treasure: {fileID: 0}
+    probability: 0.03
+  - treasureID: T_LotusTalisman
+    treasure: {fileID: 0}
+    probability: 0.03
+  - treasureID: T_AzureEdgeSword
+    treasure: {fileID: 0}
+    probability: 0.03
+  - treasureID: T_JadeBoneStaff
+    treasure: {fileID: 0}
+    probability: 0.034
+  - treasureID: T_CinnabarTreasureBox
+    treasure: {fileID: 0}
+    probability: 0.036
+  - treasureID: T_MysticalIceTablet
+    treasure: {fileID: 0}
+    probability: 0.03
+  itemDrops:
+  - itemID: 15
+    probability: 0.4
+    itemName: 
+    itemRarity: 
+  - itemID: 44
+    probability: 0.25
+    itemName: 
+    itemRarity: 
+  - itemID: 3043
+    probability: 0.14
+    itemName: 
+    itemRarity: 
+  - itemID: 24
+    probability: 0.01
+    itemName: 
+    itemRarity: 
+  description: "\u7389\u77F3\u788E\u7247\u4E0B\u57CB\u85CF\u7740\u771F\u6B63\u7684\u5B9D\u85CF"
+  useCustomLevelConfig: 0
+  baseExpPerDig: 2
+  maxLevel: 10
+  levelDataList: []

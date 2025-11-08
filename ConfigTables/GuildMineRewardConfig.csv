@@ -1,0 +1,12 @@
+ID,ItemName,ItemID,ItemType,Amount,CostMineContribution,LimitType,LimitCount,IconPath,Description
+1,锄头图纸,20,Item,1,3000,Daily,1,pickaxe_blueprint_icon,高级锄头图纸
+2,上品淬灵髓液,16,Item,1,2500,Daily,2,spirit_essence_high_icon,顶级强化材料
+3,中品淬灵髓液,15,Item,2,1500,Daily,3,spirit_essence_mid_icon,中级强化材料
+4,下品淬灵髓液,13,Item,3,800,Daily,5,spirit_essence_low_icon,初级强化材料
+5,碧海青鳞碎片,29,Item,1,5000,Monthly,1,bihaiqlnglin_fragment_icon,极品宝物碎片
+6,极品碎片宝箱,30,Item,1,8000,Monthly,1,mythic_fragment_box_icon,随机极品碎片
+7,大功德簿,22,Item,1,2000,Daily,3,merit_book_large_icon,官职经验
+8,翠心珠,25,Item,1,3500,Monthly,2,emerald_heart_pearl_icon,宝物突破材料
+9,中体力丹,27,Item,1,1000,Daily,5,medium_stamina_pill_icon,体力恢复
+10,挖矿宝箱,31,Item,1,1500,Daily,3,mining_treasure_box_icon,随机宝物或物品
+

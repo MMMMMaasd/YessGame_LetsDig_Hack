@@ -1,0 +1,20 @@
+[
+  {
+    "ID": 1,
+    "ConfigName": "Default",
+    "Beta": 1.0,
+    "Description": "默认配置 - 平衡的概率调整"
+  },
+  {
+    "ID": 2,
+    "ConfigName": "Conservative",
+    "Beta": 0.5,
+    "Description": "保守配置 - 微妙的概率变化"
+  },
+  {
+    "ID": 3,
+    "ConfigName": "Aggressive",
+    "Beta": 2.0,
+    "Description": "激进配置 - 明显的概率变化"
+  }
+]

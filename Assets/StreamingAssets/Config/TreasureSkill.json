@@ -1,0 +1,236 @@
+[
+  {
+    "SkillID": 1001,
+    "SkillName": "虎牢关斩将",
+    "IconKey": "skill_hulao_zhan",
+    "Description": "当年虎牢关前，吕布力战三英而不败。此技能激活后，宝物产出速度大幅提升，彰显无双战力。",
+    "EffectType": "IncomeBoost",
+    "EffectValue1": 50.0,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 1002,
+    "SkillName": "辕门射戟",
+    "IconKey": "skill_yuanmen_sheji",
+    "Description": "吕布辕门射戟，一箭定纷争。此技能可使宝物价值短时间内暴涨，展现精准无匹的神技。",
+    "EffectType": "ValueBoost",
+    "EffectValue1": 100.0,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 1003,
+    "SkillName": "并州狼骑",
+    "IconKey": "skill_bingzhou_langqi",
+    "Description": "率领并州狼骑纵横天下，所向披靡。此技能使宝物获得的金币翻倍，体现骑兵之威。",
+    "EffectType": "GoldMultiplier",
+    "EffectValue1": 2.0,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 1004,
+    "SkillName": "天下无双",
+    "IconKey": "skill_tianxia_wushuang",
+    "Description": "人中吕布，马中赤兔，天下无双之名响彻九州。此技能全面提升宝物属性，傲视群雄。",
+    "EffectType": "AllBoost",
+    "EffectValue1": 30.0,
+    "EffectValue2": 30.0
+  },
+  {
+    "SkillID": 1005,
+    "SkillName": "方天画戟·神威",
+    "IconKey": "skill_fangtian_shenwei",
+    "Description": "方天画戟在手，神威无敌。此技能激活后，宝物进入狂暴状态，所有产出翻三倍。",
+    "EffectType": "SuperBoost",
+    "EffectValue1": 3.0,
+    "EffectValue2": 3.0
+  },
+  {
+    "SkillID": 2001,
+    "SkillName": "青龙偃月刀·义薄云天",
+    "IconKey": "skill_qinglong_yi",
+    "Description": "关羽持青龙偃月刀，义薄云天，忠贞不渝。此技能使宝物产出稳定提升。",
+    "EffectType": "IncomeBoost",
+    "EffectValue1": 40.0,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 2002,
+    "SkillName": "过五关斩六将",
+    "IconKey": "skill_wuguan_liujiang",
+    "Description": "关羽过五关斩六将，威震华夏。此技能大幅提升宝物价值。",
+    "EffectType": "ValueBoost",
+    "EffectValue1": 80.0,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 2003,
+    "SkillName": "千里走单骑",
+    "IconKey": "skill_qianli_danqi",
+    "Description": "千里走单骑护嫂，忠义无双。此技能使金币获取速度加快。",
+    "EffectType": "GoldMultiplier",
+    "EffectValue1": 1.5,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 2004,
+    "SkillName": "刮骨疗毒",
+    "IconKey": "skill_guagu_liaodu",
+    "Description": "刮骨疗毒谈笑自若，展现非凡意志。此技能提升宝物所有属性。",
+    "EffectType": "AllBoost",
+    "EffectValue1": 25.0,
+    "EffectValue2": 25.0
+  },
+  {
+    "SkillID": 2005,
+    "SkillName": "单刀赴会",
+    "IconKey": "skill_dandao_fuhui",
+    "Description": "单刀赴会，胆识过人。此技能激活后宝物进入强化状态。",
+    "EffectType": "SuperBoost",
+    "EffectValue1": 2.5,
+    "EffectValue2": 2.5
+  },
+  {
+    "SkillID": 3001,
+    "SkillName": "丈八蛇矛·猛张飞",
+    "IconKey": "skill_zhangba_meng",
+    "Description": "张飞手持丈八蛇矛，勇猛无敌。此技能提升宝物产出。",
+    "EffectType": "IncomeBoost",
+    "EffectValue1": 45.0,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 3002,
+    "SkillName": "当阳桥怒吼",
+    "IconKey": "skill_dangyang_nuhou",
+    "Description": "当阳桥前一声怒吼，吓退曹军百万。此技能提升宝物威慑力。",
+    "EffectType": "ValueBoost",
+    "EffectValue1": 90.0,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 3003,
+    "SkillName": "义释严颜",
+    "IconKey": "skill_yishi_yanyan",
+    "Description": "义释严颜，彰显侠义之心。此技能增加金币产出。",
+    "EffectType": "GoldMultiplier",
+    "EffectValue1": 1.8,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 3004,
+    "SkillName": "长坂坡七进七出",
+    "IconKey": "skill_changbanpo_qijin",
+    "Description": "长坂坡七进七出，救出幼主。此技能全面强化宝物。",
+    "EffectType": "AllBoost",
+    "EffectValue1": 28.0,
+    "EffectValue2": 28.0
+  },
+  {
+    "SkillID": 3005,
+    "SkillName": "桃园结义",
+    "IconKey": "skill_taoyuan_jieyi",
+    "Description": "桃园三结义，生死与共。此技能激活后宝物获得极大加成。",
+    "EffectType": "SuperBoost",
+    "EffectValue1": 2.8,
+    "EffectValue2": 2.8
+  },
+  {
+    "SkillID": 4001,
+    "SkillName": "霸王之力",
+    "IconKey": "skill_bawang_li",
+    "Description": "力拔山兮气盖世！大幅提升攻击力。【战斗技能】",
+    "EffectType": "AttackBoost",
+    "EffectValue1": 0.5,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 4002,
+    "SkillName": "金刚不坏",
+    "IconKey": "skill_jinggang_buhuai",
+    "Description": "固若金汤，坚不可摧。大幅提升防御力。【战斗技能】",
+    "EffectType": "DefenseBoost",
+    "EffectValue1": 0.4,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 4003,
+    "SkillName": "破釜沉舟",
+    "IconKey": "skill_pofu_chenzhou",
+    "Description": "背水一战，激发潜能。提升暴击率。【战斗技能】",
+    "EffectType": "CriticalRateBoost",
+    "EffectValue1": 0.15,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 4004,
+    "SkillName": "疾风骤雨",
+    "IconKey": "skill_jifeng_zhouyu",
+    "Description": "疾如风，快如电。大幅提升行动速度。【战斗技能】",
+    "EffectType": "SpeedBoost",
+    "EffectValue1": 0.3,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 4005,
+    "SkillName": "连环攻击",
+    "IconKey": "skill_lianhuan_gongji",
+    "Description": "一击不成，再来一击！有30%概率攻击两次。【战斗技能】",
+    "EffectType": "DoubleAttack",
+    "EffectValue1": 0.3,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 4006,
+    "SkillName": "泰山压顶",
+    "IconKey": "skill_taishan_yading",
+    "Description": "势大力沉的重击！造成150%伤害。【战斗技能】",
+    "EffectType": "HeavyStrike",
+    "EffectValue1": 0.5,
+    "EffectValue2": 0.0
+  },
+  {
+    "SkillID": 4007,
+    "SkillName": "回天之术",
+    "IconKey": "skill_huitian_zhishu",
+    "Description": "起死回生之能。战斗中每3回合恢复10%生命。【战斗技能】",
+    "EffectType": "Heal",
+    "EffectValue1": 0.1,
+    "EffectValue2": 3.0
+  },
+  {
+    "SkillID": 4008,
+    "SkillName": "龙腾虎跃",
+    "IconKey": "skill_longteng_huyue",
+    "Description": "龙腾虎跃，气势如虹。攻击力和速度同时提升。【战斗技能】",
+    "EffectType": "AttackSpeedBoost",
+    "EffectValue1": 0.3,
+    "EffectValue2": 0.2
+  },
+  {
+    "SkillID": 5001,
+    "SkillName": "仁心妙手",
+    "IconKey": "skill_renxin_miaoshou",
+    "Description": "医者仁心，妙手回春。每回合20%概率治疗血量最低的队友，恢复量为自身攻击力的30%。【辅助技能】",
+    "EffectType": "TeamHeal",
+    "EffectValue1": 0.3,
+    "EffectValue2": 0.2
+  },
+  {
+    "SkillID": 5002,
+    "SkillName": "神农百草",
+    "IconKey": "skill_shennong_baicao",
+    "Description": "神农尝百草，济世救人。每回合15%概率为全队恢复生命，恢复量为自身攻击力的15%。【辅助技能】",
+    "EffectType": "AoEHeal",
+    "EffectValue1": 0.15,
+    "EffectValue2": 0.15
+  },
+  {
+    "SkillID": 5003,
+    "SkillName": "甘露法雨",
+    "IconKey": "skill_ganlu_fayu",
+    "Description": "甘露法雨降，生机盎然。战斗开始时为全队施加持续回复效果，每回合恢复5%最大血量，持续3回合。【辅助技能】",
+    "EffectType": "RegenBuff",
+    "EffectValue1": 0.05,
+    "EffectValue2": 3.0
+  }
+]

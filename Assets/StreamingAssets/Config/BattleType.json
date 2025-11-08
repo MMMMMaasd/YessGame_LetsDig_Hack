@@ -1,0 +1,42 @@
+[
+  {
+    "TypeID": 1,
+    "InternalName": "Attack",
+    "DisplayName": "裂金系",
+    "Description": "攻击型宝物，爆发力强",
+    "IconKey": "battletype_attack",
+    "Color": "FF5B5B"
+  },
+  {
+    "TypeID": 2,
+    "InternalName": "Defense",
+    "DisplayName": "固金系",
+    "Description": "防御型宝物，坚韧持久",
+    "IconKey": "battletype_defense",
+    "Color": "5B9BFF"
+  },
+  {
+    "TypeID": 3,
+    "InternalName": "Support",
+    "DisplayName": "聚金系",
+    "Description": "辅助型宝物，治疗支援",
+    "IconKey": "battletype_support",
+    "Color": "5BFF7D"
+  },
+  {
+    "TypeID": 4,
+    "InternalName": "Balanced",
+    "DisplayName": "化金系",
+    "Description": "全能型宝物，均衡发展",
+    "IconKey": "battletype_balanced",
+    "Color": "FFB85B"
+  },
+  {
+    "TypeID": 5,
+    "InternalName": "Agile",
+    "DisplayName": "幻金系",
+    "Description": "灵动型宝物，速度灵活",
+    "IconKey": "battletype_agile",
+    "Color": "C85BFF"
+  }
+]

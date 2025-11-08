@@ -1,0 +1,216 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8737781959764684767
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8737781959764684766}
+  - component: {fileID: 8737781959764684321}
+  m_Layer: 5
+  m_Name: DigManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &8737781959764684766
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8737781959764684767}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &8737781959764684321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8737781959764684767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 054f0f3dd58ea41538ac5ae60af550ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Player:
+    PlayerID: qejkfnqkejvnqjkenvqkj
+    TutorialCompleted: 1
+    Gold: 10000
+    Ingots: 0
+    Merit: 0
+    PlayerIconPath: player_default
+    AdventureProgress: 1
+    CurrentRankID: 1
+    MeritPoints: 0
+    LastSalaryClaimDate: 
+    UnlockedLandIDs: []
+    SerializableLandExperiences: []
+    SerializablePlayerItems: []
+    ItemSystemInitialized: 0
+    SelectedGodIndex: 0
+    Stamina: 10
+    IsProbabilityPopupOpen: 0
+    LastDailyResetDate: 
+    TodayDigLandCount: 0
+    TodayTreasureCount: 0
+    TodayWatchAdCount: 0
+    TodayLevelClearCount: 0
+    TodayGuildActivity: 0
+    GuildJoinDate: 
+    GuildJoinDigLandCount: 0
+    GuildJoinTreasureCount: 0
+    GuildJoinWatchAdCount: 0
+    GuildJoinLevelClearCount: 0
+    Inventory: []
+    Showcases:
+    - TreasureID: 
+      AbsoluteShape: []
+      IsInLand: 0
+      IsInInventory: 0
+      IsDug: 0
+      Level: 1
+      Exp: 0
+      Quality: 5
+      Star: 1
+      MaxLevel: 100
+    - TreasureID: 
+      AbsoluteShape: []
+      IsInLand: 0
+      IsInInventory: 0
+      IsDug: 0
+      Level: 1
+      Exp: 0
+      Quality: 5
+      Star: 1
+      MaxLevel: 100
+    - TreasureID: 
+      AbsoluteShape: []
+      IsInLand: 0
+      IsInInventory: 0
+      IsDug: 0
+      Level: 1
+      Exp: 0
+      Quality: 5
+      Star: 1
+      MaxLevel: 100
+    - TreasureID: 
+      AbsoluteShape: []
+      IsInLand: 0
+      IsInInventory: 0
+      IsDug: 0
+      Level: 1
+      Exp: 0
+      Quality: 5
+      Star: 1
+      MaxLevel: 100
+    - TreasureID: 
+      AbsoluteShape: []
+      IsInLand: 0
+      IsInInventory: 0
+      IsDug: 0
+      Level: 1
+      Exp: 0
+      Quality: 5
+      Star: 1
+      MaxLevel: 100
+    - TreasureID: 
+      AbsoluteShape: []
+      IsInLand: 0
+      IsInInventory: 0
+      IsDug: 0
+      Level: 1
+      Exp: 0
+      Quality: 5
+      Star: 1
+      MaxLevel: 100
+    - TreasureID: 
+      AbsoluteShape: []
+      IsInLand: 0
+      IsInInventory: 0
+      IsDug: 0
+      Level: 1
+      Exp: 0
+      Quality: 5
+      Star: 1
+      MaxLevel: 100
+    - TreasureID: 
+      AbsoluteShape: []
+      IsInLand: 0
+      IsInInventory: 0
+      IsDug: 0
+      Level: 1
+      Exp: 0
+      Quality: 5
+      Star: 1
+      MaxLevel: 100
+    - TreasureID: 
+      AbsoluteShape: []
+      IsInLand: 0
+      IsInInventory: 0
+      IsDug: 0
+      Level: 1
+      Exp: 0
+      Quality: 5
+      Star: 1
+      MaxLevel: 100
+    - TreasureID: 
+      AbsoluteShape: []
+      IsInLand: 0
+      IsInInventory: 0
+      IsDug: 0
+      Level: 1
+      Exp: 0
+      Quality: 5
+      Star: 1
+      MaxLevel: 100
+    ShowcaseStatus: 00000000000000000000000000000000000000000000000000000000000000000000000000000000
+    UnlockedShowcasePanels: 2
+    ShowcasePanelUnlockCost: 1000
+    TreasurePositions: []
+    OwnedPickaxeIDs: 01000000
+    PickaxeSlots: ffffffffffffffffffffffffffffffff01000000ffffffffffffffffffffffffffffffff
+    PickaxeInstanceSlots: 000000000000000000000000000000000000000000000000000000000000000000000000
+    OwnedEquipIDs: 01000000
+    Helmet: 1
+    Clothes: -1
+    Shoes: -1
+    Necklace: -1
+    Wristband: -1
+    Belt: -1
+    Ring: -1
+    Jewelry: -1
+    Cape: -1
+    OwnedYardDecorIDs: 010000006500000066000000670000006b000000
+    Roof: 1
+    Wall: 102
+    Well: 101
+    Altar: 103
+    Gate: 107
+    VisitorBonus: 0
+    PlayerOwnedLandCount: []
+    CurrentLuckValue: 0
+    LuckBonusThresholds:
+    - threshold: 10
+      bonus: 0.05
+    - threshold: 20
+      bonus: 0.1
+    TreasureBowlGold: 0
+    TreasureBowlCapacity: 100
+  CurrentLandGradeID: 

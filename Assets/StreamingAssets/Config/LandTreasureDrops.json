@@ -1,0 +1,1136 @@
+[
+  {
+    "ID": 1,
+    "LandID": "Land_1_1_HYTK",
+    "TreasureID": "T_tongqian",
+    "Probability": 0.06
+  },
+  {
+    "ID": 2,
+    "LandID": "Land_1_1_HYTK",
+    "TreasureID": "T_SilverBracelet",
+    "Probability": 0.048
+  },
+  {
+    "ID": 3,
+    "LandID": "Land_1_1_HYTK",
+    "TreasureID": "T_CyanJadeRing",
+    "Probability": 0.0432
+  },
+  {
+    "ID": 4,
+    "LandID": "Land_1_1_HYTK",
+    "TreasureID": "T_JadeFanPendant",
+    "Probability": 0.036
+  },
+  {
+    "ID": 5,
+    "LandID": "Land_1_1_HYTK",
+    "TreasureID": "T_BoneScepter",
+    "Probability": 0.024
+  },
+  {
+    "ID": 6,
+    "LandID": "Land_1_1_HYTK",
+    "TreasureID": "T_AncientCoinChain",
+    "Probability": 0.0192
+  },
+  {
+    "ID": 7,
+    "LandID": "Land_1_1_HYTK",
+    "TreasureID": "T_SilverClawBlades",
+    "Probability": 0.0096
+  },
+  {
+    "ID": 8,
+    "LandID": "Land_1_2_SSBY",
+    "TreasureID": "T_BoneScepter",
+    "Probability": 0.024
+  },
+  {
+    "ID": 9,
+    "LandID": "Land_1_2_SSBY",
+    "TreasureID": "T_EmeraldNecklace",
+    "Probability": 0.012
+  },
+  {
+    "ID": 10,
+    "LandID": "Land_1_2_SSBY",
+    "TreasureID": "T_SilverMoonSword",
+    "Probability": 0.048
+  },
+  {
+    "ID": 11,
+    "LandID": "Land_1_2_SSBY",
+    "TreasureID": "T_ShadowBlade",
+    "Probability": 0.0432
+  },
+  {
+    "ID": 12,
+    "LandID": "Land_1_2_SSBY",
+    "TreasureID": "T_FullMoonOrb",
+    "Probability": 0.0408
+  },
+  {
+    "ID": 13,
+    "LandID": "Land_1_2_SSBY",
+    "TreasureID": "T_GoldenStaff",
+    "Probability": 0.036
+  },
+  {
+    "ID": 14,
+    "LandID": "Land_1_2_SSBY",
+    "TreasureID": "T_DiamondTalisman",
+    "Probability": 0.024
+  },
+  {
+    "ID": 15,
+    "LandID": "Land_1_2_SSBY",
+    "TreasureID": "T_BronzeWarBlade",
+    "Probability": 0.012
+  },
+  {
+    "ID": 16,
+    "LandID": "Land_1_3_FQKD",
+    "TreasureID": "T_GoldenStaff",
+    "Probability": 0.012
+  },
+  {
+    "ID": 17,
+    "LandID": "Land_1_3_FQKD",
+    "TreasureID": "T_DiamondTalisman",
+    "Probability": 0.036
+  },
+  {
+    "ID": 18,
+    "LandID": "Land_1_3_FQKD",
+    "TreasureID": "T_BronzeWarBlade",
+    "Probability": 0.0432
+  },
+  {
+    "ID": 19,
+    "LandID": "Land_1_3_FQKD",
+    "TreasureID": "T_ConchPearl",
+    "Probability": 0.0408
+  },
+  {
+    "ID": 20,
+    "LandID": "Land_1_3_FQKD",
+    "TreasureID": "T_RedWoodenChest",
+    "Probability": 0.036
+  },
+  {
+    "ID": 21,
+    "LandID": "Land_1_3_FQKD",
+    "TreasureID": "T_IceCrystalGem",
+    "Probability": 0.048
+  },
+  {
+    "ID": 22,
+    "LandID": "Land_1_3_FQKD",
+    "TreasureID": "T_DarkNightTwinBlades",
+    "Probability": 0.024
+  },
+  {
+    "ID": 23,
+    "LandID": "Land_2_1_FZFX",
+    "TreasureID": "T_ConchPearl",
+    "Probability": 0.01
+  },
+  {
+    "ID": 24,
+    "LandID": "Land_2_1_FZFX",
+    "TreasureID": "T_IceCrystalGem",
+    "Probability": 0.04
+  },
+  {
+    "ID": 25,
+    "LandID": "Land_2_1_FZFX",
+    "TreasureID": "T_DarkNightTwinBlades",
+    "Probability": 0.036
+  },
+  {
+    "ID": 26,
+    "LandID": "Land_2_1_FZFX",
+    "TreasureID": "T_SacredWoodStaff",
+    "Probability": 0.034
+  },
+  {
+    "ID": 27,
+    "LandID": "Land_2_1_FZFX",
+    "TreasureID": "T_GoldSteelChest",
+    "Probability": 0.03
+  },
+  {
+    "ID": 28,
+    "LandID": "Land_2_1_FZFX",
+    "TreasureID": "T_CrimsonCommandFlag",
+    "Probability": 0.03
+  },
+  {
+    "ID": 29,
+    "LandID": "Land_2_1_FZFX",
+    "TreasureID": "T_JadeDivineSword",
+    "Probability": 0.02
+  },
+  {
+    "ID": 30,
+    "LandID": "Land_2_2_FYGL",
+    "TreasureID": "T_GoldSteelChest",
+    "Probability": 0.01
+  },
+  {
+    "ID": 31,
+    "LandID": "Land_2_2_FYGL",
+    "TreasureID": "T_JadeDivineSword",
+    "Probability": 0.036
+  },
+  {
+    "ID": 32,
+    "LandID": "Land_2_2_FYGL",
+    "TreasureID": "T_GoldenScepter",
+    "Probability": 0.034
+  },
+  {
+    "ID": 33,
+    "LandID": "Land_2_2_FYGL",
+    "TreasureID": "T_SoulSuppressingHammer",
+    "Probability": 0.032
+  },
+  {
+    "ID": 34,
+    "LandID": "Land_2_2_FYGL",
+    "TreasureID": "T_DragonScrollGold",
+    "Probability": 0.03
+  },
+  {
+    "ID": 35,
+    "LandID": "Land_2_2_FYGL",
+    "TreasureID": "T_PhoenixFeatherSword",
+    "Probability": 0.03
+  },
+  {
+    "ID": 36,
+    "LandID": "Land_2_2_FYGL",
+    "TreasureID": "T_FrostDivineHalberd",
+    "Probability": 0.028
+  },
+  {
+    "ID": 37,
+    "LandID": "Land_2_3_YGFX",
+    "TreasureID": "T_DragonScrollGold",
+    "Probability": 0.01
+  },
+  {
+    "ID": 38,
+    "LandID": "Land_2_3_YGFX",
+    "TreasureID": "T_SilverAxeHalberd",
+    "Probability": 0.03
+  },
+  {
+    "ID": 39,
+    "LandID": "Land_2_3_YGFX",
+    "TreasureID": "T_LotusTalisman",
+    "Probability": 0.03
+  },
+  {
+    "ID": 40,
+    "LandID": "Land_2_3_YGFX",
+    "TreasureID": "T_AzureEdgeSword",
+    "Probability": 0.03
+  },
+  {
+    "ID": 41,
+    "LandID": "Land_2_3_YGFX",
+    "TreasureID": "T_JadeBoneStaff",
+    "Probability": 0.034
+  },
+  {
+    "ID": 42,
+    "LandID": "Land_2_3_YGFX",
+    "TreasureID": "T_CinnabarTreasureBox",
+    "Probability": 0.036
+  },
+  {
+    "ID": 43,
+    "LandID": "Land_2_3_YGFX",
+    "TreasureID": "T_MysticalIceTablet",
+    "Probability": 0.03
+  },
+  {
+    "ID": 44,
+    "LandID": "Land_3_1_QSXK",
+    "TreasureID": "T_AzureEdgeSword",
+    "Probability": 0.006
+  },
+  {
+    "ID": 45,
+    "LandID": "Land_3_1_QSXK",
+    "TreasureID": "T_BoneCarvedBox",
+    "Probability": 0.028
+  },
+  {
+    "ID": 46,
+    "LandID": "Land_3_1_QSXK",
+    "TreasureID": "T_AmethystGem",
+    "Probability": 0.026
+  },
+  {
+    "ID": 47,
+    "LandID": "Land_3_1_QSXK",
+    "TreasureID": "T_MandarinDuckRings",
+    "Probability": 0.026
+  },
+  {
+    "ID": 48,
+    "LandID": "Land_3_1_QSXK",
+    "TreasureID": "T_JadeFortuneBag",
+    "Probability": 0.026
+  },
+  {
+    "ID": 49,
+    "LandID": "Land_3_1_QSXK",
+    "TreasureID": "T_ThunderRing",
+    "Probability": 0.026
+  },
+  {
+    "ID": 50,
+    "LandID": "Land_3_1_QSXK",
+    "TreasureID": "T_VermilionBirdStaff",
+    "Probability": 0.03
+  },
+  {
+    "ID": 51,
+    "LandID": "Land_3_1_QSXK",
+    "TreasureID": "T_DragonSoulScimitar",
+    "Probability": 0.032
+  },
+  {
+    "ID": 52,
+    "LandID": "Land_3_2_QCZF",
+    "TreasureID": "T_ThunderRing",
+    "Probability": 0.006
+  },
+  {
+    "ID": 53,
+    "LandID": "Land_3_2_QCZF",
+    "TreasureID": "T_SupremeTrident",
+    "Probability": 0.026
+  },
+  {
+    "ID": 54,
+    "LandID": "Land_3_2_QCZF",
+    "TreasureID": "T_JadeSpiritOrb",
+    "Probability": 0.026
+  },
+  {
+    "ID": 55,
+    "LandID": "Land_3_2_QCZF",
+    "TreasureID": "T_SoulDevouringBlade",
+    "Probability": 0.026
+  },
+  {
+    "ID": 56,
+    "LandID": "Land_3_2_QCZF",
+    "TreasureID": "T_AzureDragonSword",
+    "Probability": 0.026
+  },
+  {
+    "ID": 57,
+    "LandID": "Land_3_2_QCZF",
+    "TreasureID": "T_StarAltar",
+    "Probability": 0.03
+  },
+  {
+    "ID": 58,
+    "LandID": "Land_3_2_QCZF",
+    "TreasureID": "T_AzureSeaScale",
+    "Probability": 0.03
+  },
+  {
+    "ID": 59,
+    "LandID": "Land_3_2_QCZF",
+    "TreasureID": "T_PurpleFlameStone",
+    "Probability": 0.03
+  },
+  {
+    "ID": 60,
+    "LandID": "Land_3_3_TZTJ",
+    "TreasureID": "T_SoulDevouringBlade",
+    "Probability": 0.006
+  },
+  {
+    "ID": 61,
+    "LandID": "Land_3_3_TZTJ",
+    "TreasureID": "T_JadeFlute",
+    "Probability": 0.02
+  },
+  {
+    "ID": 62,
+    "LandID": "Land_3_3_TZTJ",
+    "TreasureID": "T_JadeDragon",
+    "Probability": 0.02
+  },
+  {
+    "ID": 63,
+    "LandID": "Land_3_3_TZTJ",
+    "TreasureID": "T_PurpleGourd",
+    "Probability": 0.02
+  },
+  {
+    "ID": 64,
+    "LandID": "Land_3_3_TZTJ",
+    "TreasureID": "T_FrostPipa",
+    "Probability": 0.02
+  },
+  {
+    "ID": 65,
+    "LandID": "Land_3_3_TZTJ",
+    "TreasureID": "T_PurpleThunderMace",
+    "Probability": 0.034
+  },
+  {
+    "ID": 66,
+    "LandID": "Land_3_3_TZTJ",
+    "TreasureID": "T_BlazingTripleHalberd",
+    "Probability": 0.034
+  },
+  {
+    "ID": 67,
+    "LandID": "Land_3_3_TZTJ",
+    "TreasureID": "T_BronzeDivineCauldron",
+    "Probability": 0.046
+  },
+  {
+    "ID": 68,
+    "LandID": "Land_4_1_ZQML",
+    "TreasureID": "T_FrostPipa",
+    "Probability": 0.004
+  },
+  {
+    "ID": 69,
+    "LandID": "Land_4_1_ZQML",
+    "TreasureID": "T_XuanwuCauldron",
+    "Probability": 0.02
+  },
+  {
+    "ID": 70,
+    "LandID": "Land_4_1_ZQML",
+    "TreasureID": "T_JadeFan",
+    "Probability": 0.02
+  },
+  {
+    "ID": 71,
+    "LandID": "Land_4_1_ZQML",
+    "TreasureID": "T_PhoenixHairpin",
+    "Probability": 0.02
+  },
+  {
+    "ID": 72,
+    "LandID": "Land_4_1_ZQML",
+    "TreasureID": "T_BronzeDivineCauldron",
+    "Probability": 0.026
+  },
+  {
+    "ID": 73,
+    "LandID": "Land_4_1_ZQML",
+    "TreasureID": "T_GoldenDragonSeal",
+    "Probability": 0.036
+  },
+  {
+    "ID": 74,
+    "LandID": "Land_4_1_ZQML",
+    "TreasureID": "T_GoldenSacredBox",
+    "Probability": 0.034
+  },
+  {
+    "ID": 75,
+    "LandID": "Land_4_1_ZQML",
+    "TreasureID": "T_DragonSword",
+    "Probability": 0.04
+  },
+  {
+    "ID": 76,
+    "LandID": "Land_4_2_XJTY",
+    "TreasureID": "T_PhoenixHairpin",
+    "Probability": 0.004
+  },
+  {
+    "ID": 77,
+    "LandID": "Land_4_2_XJTY",
+    "TreasureID": "T_XuanwuCauldron",
+    "Probability": 0.016
+  },
+  {
+    "ID": 78,
+    "LandID": "Land_4_2_XJTY",
+    "TreasureID": "T_JadeFan",
+    "Probability": 0.016
+  },
+  {
+    "ID": 79,
+    "LandID": "Land_4_2_XJTY",
+    "TreasureID": "T_GoldenDragonSeal",
+    "Probability": 0.02
+  },
+  {
+    "ID": 80,
+    "LandID": "Land_4_2_XJTY",
+    "TreasureID": "T_GoldenSacredBox",
+    "Probability": 0.02
+  },
+  {
+    "ID": 81,
+    "LandID": "Land_4_2_XJTY",
+    "TreasureID": "T_DragonSword",
+    "Probability": 0.034
+  },
+  {
+    "ID": 82,
+    "LandID": "Land_4_2_XJTY",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.044
+  },
+  {
+    "ID": 83,
+    "LandID": "Land_4_2_XJTY",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.046
+  },
+  {
+    "ID": 84,
+    "LandID": "Land_4_3_YWTT",
+    "TreasureID": "T_JadeFan",
+    "Probability": 0.004
+  },
+  {
+    "ID": 85,
+    "LandID": "Land_4_3_YWTT",
+    "TreasureID": "T_DragonSword",
+    "Probability": 0.016
+  },
+  {
+    "ID": 86,
+    "LandID": "Land_4_3_YWTT",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.03
+  },
+  {
+    "ID": 87,
+    "LandID": "Land_4_3_YWTT",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.03
+  },
+  {
+    "ID": 88,
+    "LandID": "Land_4_3_YWTT",
+    "TreasureID": "T_MagicBrush",
+    "Probability": 0.04
+  },
+  {
+    "ID": 89,
+    "LandID": "Land_4_3_YWTT",
+    "TreasureID": "T_PhoenixMirror",
+    "Probability": 0.04
+  },
+  {
+    "ID": 90,
+    "LandID": "Land_4_3_YWTT",
+    "TreasureID": "T_ChuanguoYuxi",
+    "Probability": 0.04
+  },
+  {
+    "ID": 91,
+    "LandID": "Land_5_1_LLCJ",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.01
+  },
+  {
+    "ID": 92,
+    "LandID": "Land_5_1_LLCJ",
+    "TreasureID": "T_VermilionBirdStaff",
+    "Probability": 0.02
+  },
+  {
+    "ID": 93,
+    "LandID": "Land_5_1_LLCJ",
+    "TreasureID": "T_DragonSoulScimitar",
+    "Probability": 0.02
+  },
+  {
+    "ID": 94,
+    "LandID": "Land_5_1_LLCJ",
+    "TreasureID": "T_StarAltar",
+    "Probability": 0.02
+  },
+  {
+    "ID": 95,
+    "LandID": "Land_5_1_LLCJ",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.04
+  },
+  {
+    "ID": 96,
+    "LandID": "Land_5_1_LLCJ",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.046
+  },
+  {
+    "ID": 97,
+    "LandID": "Land_5_1_LLCJ",
+    "TreasureID": "T_MagicBrush",
+    "Probability": 0.044
+  },
+  {
+    "ID": 98,
+    "LandID": "Land_5_2_LLHL",
+    "TreasureID": "T_StarAltar",
+    "Probability": 0.01
+  },
+  {
+    "ID": 99,
+    "LandID": "Land_5_2_LLHL",
+    "TreasureID": "T_AzureSeaScale",
+    "Probability": 0.016
+  },
+  {
+    "ID": 100,
+    "LandID": "Land_5_2_LLHL",
+    "TreasureID": "T_PurpleFlameStone",
+    "Probability": 0.016
+  },
+  {
+    "ID": 101,
+    "LandID": "Land_5_2_LLHL",
+    "TreasureID": "T_PurpleThunderMace",
+    "Probability": 0.02
+  },
+  {
+    "ID": 102,
+    "LandID": "Land_5_2_LLHL",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.036
+  },
+  {
+    "ID": 103,
+    "LandID": "Land_5_2_LLHL",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.036
+  },
+  {
+    "ID": 104,
+    "LandID": "Land_5_2_LLHL",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.036
+  },
+  {
+    "ID": 105,
+    "LandID": "Land_5_2_LLHL",
+    "TreasureID": "T_QingLongYanYueDao",
+    "Probability": 0.03
+  },
+  {
+    "ID": 106,
+    "LandID": "Land_5_3_SJTY",
+    "TreasureID": "T_PurpleThunderMace",
+    "Probability": 0.01
+  },
+  {
+    "ID": 107,
+    "LandID": "Land_5_3_SJTY",
+    "TreasureID": "T_BlazingTripleHalberd",
+    "Probability": 0.016
+  },
+  {
+    "ID": 108,
+    "LandID": "Land_5_3_SJTY",
+    "TreasureID": "T_BronzeDivineCauldron",
+    "Probability": 0.016
+  },
+  {
+    "ID": 109,
+    "LandID": "Land_5_3_SJTY",
+    "TreasureID": "T_GoldenDragonSeal",
+    "Probability": 0.016
+  },
+  {
+    "ID": 110,
+    "LandID": "Land_5_3_SJTY",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.03
+  },
+  {
+    "ID": 111,
+    "LandID": "Land_5_3_SJTY",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.03
+  },
+  {
+    "ID": 112,
+    "LandID": "Land_5_3_SJTY",
+    "TreasureID": "T_MagicBrush",
+    "Probability": 0.032
+  },
+  {
+    "ID": 113,
+    "LandID": "Land_5_3_SJTY",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.026
+  },
+  {
+    "ID": 114,
+    "LandID": "Land_5_3_SJTY",
+    "TreasureID": "T_QingLongYanYueDao",
+    "Probability": 0.024
+  },
+  {
+    "ID": 115,
+    "LandID": "Land_6_1_BYQM",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.056
+  },
+  {
+    "ID": 116,
+    "LandID": "Land_6_1_BYQM",
+    "TreasureID": "T_QingLongYanYueDao",
+    "Probability": 0.05
+  },
+  {
+    "ID": 117,
+    "LandID": "Land_6_1_BYQM",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.033
+  },
+  {
+    "ID": 118,
+    "LandID": "Land_6_1_BYQM",
+    "TreasureID": "T_VermilionBirdStaff",
+    "Probability": 0.022
+  },
+  {
+    "ID": 119,
+    "LandID": "Land_6_1_BYQM",
+    "TreasureID": "T_DragonSoulScimitar",
+    "Probability": 0.019
+  },
+  {
+    "ID": 120,
+    "LandID": "Land_6_1_BYQM",
+    "TreasureID": "T_StarAltar",
+    "Probability": 0.014
+  },
+  {
+    "ID": 121,
+    "LandID": "Land_6_1_BYQM",
+    "TreasureID": "T_AzureSeaScale",
+    "Probability": 0.006
+  },
+  {
+    "ID": 122,
+    "LandID": "Land_6_2_LJYD",
+    "TreasureID": "T_QingLongYanYueDao",
+    "Probability": 0.056
+  },
+  {
+    "ID": 123,
+    "LandID": "Land_6_2_LJYD",
+    "TreasureID": "T_PhoenixMirror",
+    "Probability": 0.05
+  },
+  {
+    "ID": 124,
+    "LandID": "Land_6_2_LJYD",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.033
+  },
+  {
+    "ID": 125,
+    "LandID": "Land_6_2_LJYD",
+    "TreasureID": "T_BlazingTripleHalberd",
+    "Probability": 0.022
+  },
+  {
+    "ID": 126,
+    "LandID": "Land_6_2_LJYD",
+    "TreasureID": "T_PurpleThunderMace",
+    "Probability": 0.019
+  },
+  {
+    "ID": 127,
+    "LandID": "Land_6_2_LJYD",
+    "TreasureID": "T_PurpleFlameStone",
+    "Probability": 0.014
+  },
+  {
+    "ID": 128,
+    "LandID": "Land_6_2_LJYD",
+    "TreasureID": "T_AzureSeaScale",
+    "Probability": 0.006
+  },
+  {
+    "ID": 129,
+    "LandID": "Land_6_3_YBCT",
+    "TreasureID": "T_PhoenixMirror",
+    "Probability": 0.056
+  },
+  {
+    "ID": 130,
+    "LandID": "Land_6_3_YBCT",
+    "TreasureID": "T_ChuanguoYuxi",
+    "Probability": 0.05
+  },
+  {
+    "ID": 131,
+    "LandID": "Land_6_3_YBCT",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.033
+  },
+  {
+    "ID": 132,
+    "LandID": "Land_6_3_YBCT",
+    "TreasureID": "T_BronzeDivineCauldron",
+    "Probability": 0.022
+  },
+  {
+    "ID": 133,
+    "LandID": "Land_6_3_YBCT",
+    "TreasureID": "T_GoldenDragonSeal",
+    "Probability": 0.019
+  },
+  {
+    "ID": 134,
+    "LandID": "Land_6_3_YBCT",
+    "TreasureID": "T_GoldenSacredBox",
+    "Probability": 0.014
+  },
+  {
+    "ID": 135,
+    "LandID": "Land_6_3_YBCT",
+    "TreasureID": "T_DragonSword",
+    "Probability": 0.006
+  },
+  {
+    "ID": 136,
+    "LandID": "Land_7_1_XTGS",
+    "TreasureID": "T_ChuanguoYuxi",
+    "Probability": 0.05
+  },
+  {
+    "ID": 137,
+    "LandID": "Land_7_1_XTGS",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.045
+  },
+  {
+    "ID": 138,
+    "LandID": "Land_7_1_XTGS",
+    "TreasureID": "T_MagicBrush",
+    "Probability": 0.03
+  },
+  {
+    "ID": 139,
+    "LandID": "Land_7_1_XTGS",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.025
+  },
+  {
+    "ID": 140,
+    "LandID": "Land_7_1_XTGS",
+    "TreasureID": "T_StarAltar",
+    "Probability": 0.017
+  },
+  {
+    "ID": 141,
+    "LandID": "Land_7_1_XTGS",
+    "TreasureID": "T_VermilionBirdStaff",
+    "Probability": 0.013
+  },
+  {
+    "ID": 142,
+    "LandID": "Land_7_2_LWTJ",
+    "TreasureID": "T_MagicBrush",
+    "Probability": 0.055
+  },
+  {
+    "ID": 143,
+    "LandID": "Land_7_2_LWTJ",
+    "TreasureID": "T_QingLongYanYueDao",
+    "Probability": 0.045
+  },
+  {
+    "ID": 144,
+    "LandID": "Land_7_2_LWTJ",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.03
+  },
+  {
+    "ID": 145,
+    "LandID": "Land_7_2_LWTJ",
+    "TreasureID": "T_DragonSoulScimitar",
+    "Probability": 0.02
+  },
+  {
+    "ID": 146,
+    "LandID": "Land_7_2_LWTJ",
+    "TreasureID": "T_BlazingTripleHalberd",
+    "Probability": 0.017
+  },
+  {
+    "ID": 147,
+    "LandID": "Land_7_2_LWTJ",
+    "TreasureID": "T_PurpleThunderMace",
+    "Probability": 0.013
+  },
+  {
+    "ID": 148,
+    "LandID": "Land_7_3_XYJT",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.055
+  },
+  {
+    "ID": 149,
+    "LandID": "Land_7_3_XYJT",
+    "TreasureID": "T_PhoenixMirror",
+    "Probability": 0.045
+  },
+  {
+    "ID": 150,
+    "LandID": "Land_7_3_XYJT",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.03
+  },
+  {
+    "ID": 151,
+    "LandID": "Land_7_3_XYJT",
+    "TreasureID": "T_PurpleFlameStone",
+    "Probability": 0.02
+  },
+  {
+    "ID": 152,
+    "LandID": "Land_7_3_XYJT",
+    "TreasureID": "T_AzureSeaScale",
+    "Probability": 0.017
+  },
+  {
+    "ID": 153,
+    "LandID": "Land_7_3_XYJT",
+    "TreasureID": "T_BronzeDivineCauldron",
+    "Probability": 0.013
+  },
+  {
+    "ID": 154,
+    "LandID": "Land_8_1_YXWY",
+    "TreasureID": "T_QingLongYanYueDao",
+    "Probability": 0.062
+  },
+  {
+    "ID": 155,
+    "LandID": "Land_8_1_YXWY",
+    "TreasureID": "T_MagicBrush",
+    "Probability": 0.05
+  },
+  {
+    "ID": 156,
+    "LandID": "Land_8_1_YXWY",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.03
+  },
+  {
+    "ID": 157,
+    "LandID": "Land_8_1_YXWY",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.025
+  },
+  {
+    "ID": 158,
+    "LandID": "Land_8_1_YXWY",
+    "TreasureID": "T_GoldenDragonSeal",
+    "Probability": 0.013
+  },
+  {
+    "ID": 159,
+    "LandID": "Land_8_2_NGCL",
+    "TreasureID": "T_PhoenixMirror",
+    "Probability": 0.062
+  },
+  {
+    "ID": 160,
+    "LandID": "Land_8_2_NGCL",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.05
+  },
+  {
+    "ID": 161,
+    "LandID": "Land_8_2_NGCL",
+    "TreasureID": "T_MagicBrush",
+    "Probability": 0.03
+  },
+  {
+    "ID": 162,
+    "LandID": "Land_8_2_NGCL",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.025
+  },
+  {
+    "ID": 163,
+    "LandID": "Land_8_2_NGCL",
+    "TreasureID": "T_GoldenSacredBox",
+    "Probability": 0.013
+  },
+  {
+    "ID": 164,
+    "LandID": "Land_8_3_XBDQ",
+    "TreasureID": "T_ChuanguoYuxi",
+    "Probability": 0.062
+  },
+  {
+    "ID": 165,
+    "LandID": "Land_8_3_XBDQ",
+    "TreasureID": "T_QingLongYanYueDao",
+    "Probability": 0.05
+  },
+  {
+    "ID": 166,
+    "LandID": "Land_8_3_XBDQ",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.03
+  },
+  {
+    "ID": 167,
+    "LandID": "Land_8_3_XBDQ",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.025
+  },
+  {
+    "ID": 168,
+    "LandID": "Land_8_3_XBDQ",
+    "TreasureID": "T_DragonSword",
+    "Probability": 0.013
+  },
+  {
+    "ID": 169,
+    "LandID": "Land_9_1_TJMD",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.07
+  },
+  {
+    "ID": 170,
+    "LandID": "Land_9_1_TJMD",
+    "TreasureID": "T_MagicBrush",
+    "Probability": 0.055
+  },
+  {
+    "ID": 171,
+    "LandID": "Land_9_1_TJMD",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.03
+  },
+  {
+    "ID": 172,
+    "LandID": "Land_9_1_TJMD",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.025
+  },
+  {
+    "ID": 173,
+    "LandID": "Land_9_2_JXSC",
+    "TreasureID": "T_QingLongYanYueDao",
+    "Probability": 0.07
+  },
+  {
+    "ID": 174,
+    "LandID": "Land_9_2_JXSC",
+    "TreasureID": "T_PhoenixMirror",
+    "Probability": 0.055
+  },
+  {
+    "ID": 175,
+    "LandID": "Land_9_2_JXSC",
+    "TreasureID": "T_GoldenSword",
+    "Probability": 0.03
+  },
+  {
+    "ID": 176,
+    "LandID": "Land_9_2_JXSC",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.025
+  },
+  {
+    "ID": 177,
+    "LandID": "Land_9_3_LLDG",
+    "TreasureID": "T_ChuanguoYuxi",
+    "Probability": 0.07
+  },
+  {
+    "ID": 178,
+    "LandID": "Land_9_3_LLDG",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.055
+  },
+  {
+    "ID": 179,
+    "LandID": "Land_9_3_LLDG",
+    "TreasureID": "T_MagicBrush",
+    "Probability": 0.03
+  },
+  {
+    "ID": 180,
+    "LandID": "Land_9_3_LLDG",
+    "TreasureID": "T_GoldStarAltar",
+    "Probability": 0.025
+  },
+  {
+    "ID": 181,
+    "LandID": "Land_10_1_DXBK",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.075
+  },
+  {
+    "ID": 182,
+    "LandID": "Land_10_1_DXBK",
+    "TreasureID": "T_QingLongYanYueDao",
+    "Probability": 0.06
+  },
+  {
+    "ID": 183,
+    "LandID": "Land_10_1_DXBK",
+    "TreasureID": "T_MagicBrush",
+    "Probability": 0.045
+  },
+  {
+    "ID": 184,
+    "LandID": "Land_10_2_SJDG",
+    "TreasureID": "T_QingLongYanYueDao",
+    "Probability": 0.075
+  },
+  {
+    "ID": 185,
+    "LandID": "Land_10_2_SJDG",
+    "TreasureID": "T_PhoenixMirror",
+    "Probability": 0.06
+  },
+  {
+    "ID": 186,
+    "LandID": "Land_10_2_SJDG",
+    "TreasureID": "T_ChuanguoYuxi",
+    "Probability": 0.045
+  },
+  {
+    "ID": 187,
+    "LandID": "Land_10_3_HLMK",
+    "TreasureID": "T_ChuanguoYuxi",
+    "Probability": 0.075
+  },
+  {
+    "ID": 188,
+    "LandID": "Land_10_3_HLMK",
+    "TreasureID": "T_FangTianHuaJi",
+    "Probability": 0.06
+  },
+  {
+    "ID": 189,
+    "LandID": "Land_10_3_HLMK",
+    "TreasureID": "T_PhoenixMirror",
+    "Probability": 0.045
+  }
+]

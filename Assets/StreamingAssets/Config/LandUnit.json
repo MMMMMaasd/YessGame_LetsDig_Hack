@@ -1,0 +1,62 @@
+[
+  {
+    "ID": 1,
+    "UnitID": "unit_dirt",
+    "UnitName": "土块",
+    "LayerCount": 1,
+    "LayerSpritePaths": "unit_dirt_layer1",
+    "IsDiggable": true,
+    "DigCost": 1,
+    "Description": "地块单元 - 土块"
+  },
+  {
+    "ID": 2,
+    "UnitID": "unit_rock",
+    "UnitName": "石块",
+    "LayerCount": 2,
+    "LayerSpritePaths": "unit_rock_layer1;unit_rock_layer2",
+    "IsDiggable": true,
+    "DigCost": 1,
+    "Description": "地块单元 - 石块"
+  },
+  {
+    "ID": 3,
+    "UnitID": "unit_fire",
+    "UnitName": "火块",
+    "LayerCount": 3,
+    "LayerSpritePaths": "unit_fire_layer1;unit_fire_layer2;unit_fire_layer3",
+    "IsDiggable": true,
+    "DigCost": 1,
+    "Description": "h"
+  },
+  {
+    "ID": 4,
+    "UnitID": "unit_rockpink",
+    "UnitName": "粉石块",
+    "LayerCount": 4,
+    "LayerSpritePaths": "unit_rockpink_layer1;unit_rockpink_layer2;unit_rockpink_layer3;unit_rockpink_layer4",
+    "IsDiggable": true,
+    "DigCost": 1,
+    "Description": "地块单元描述"
+  },
+  {
+    "ID": 5,
+    "UnitID": "unit_hardrock",
+    "UnitName": "硬石块",
+    "LayerCount": 5,
+    "LayerSpritePaths": "unit_hardrock_layer1;unit_hardrock_layer2;unit_hardrock_layer3;unit_hardrock_layer4;unit_hardrock_layer5",
+    "IsDiggable": true,
+    "DigCost": 1,
+    "Description": "地块单元描述"
+  },
+  {
+    "ID": 6,
+    "UnitID": "unit_obsidian",
+    "UnitName": "黑曜石",
+    "LayerCount": 6,
+    "LayerSpritePaths": null,
+    "IsDiggable": true,
+    "DigCost": 1,
+    "Description": "地块单元描述"
+  }
+]

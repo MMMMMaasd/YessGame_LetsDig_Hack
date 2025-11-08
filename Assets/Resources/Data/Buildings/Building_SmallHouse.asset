@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 171beda8fe0d441cf8b0adac5ccbf042, type: 3}
+  m_Name: Building_SmallHouse
+  m_EditorClassIdentifier: 
+  buildingID: 1
+  buildingName: SmallHouse
+  description: "\u7B80\u5355\u7684\u5C0F\u5C4B\u5EFA\u7B51"
+  width: 2
+  height: 2
+  prefab: {fileID: 9078180366804451384, guid: 27cb865ecb4a541cea01db44e90247d6, type: 3}
+  visualPrefab: {fileID: 0}
+  rarity: 0
+  value: 100
+  visitorBonus: 5
+  buildCost: 500
+  requiredItemID: 0
+  requiredItemCount: 0
+  icon: {fileID: 21300000, guid: ade47430c9f9d9f4fb36f86d3acd81f0, type: 3}

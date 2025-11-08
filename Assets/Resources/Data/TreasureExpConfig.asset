@@ -1,0 +1,403 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03596b61b3493425d81fd215728074ce, type: 3}
+  m_Name: TreasureExpConfig
+  m_EditorClassIdentifier: 
+  rarityExpConfigs:
+  - rarity: 0
+    expLevelConfigs:
+    - startLevel: 2
+      endLevel: 5
+      expPerLevel: 200
+      stageName: "\u521D\u671F\u9636\u6BB5"
+    - startLevel: 6
+      endLevel: 10
+      expPerLevel: 300
+      stageName: "\u6210\u957F\u9636\u6BB5"
+    - startLevel: 11
+      endLevel: 15
+      expPerLevel: 500
+      stageName: "\u8FDB\u9636\u9636\u6BB5"
+    - startLevel: 16
+      endLevel: 20
+      expPerLevel: 800
+      stageName: "\u9AD8\u7EA7\u9636\u6BB5"
+    - startLevel: 21
+      endLevel: 25
+      expPerLevel: 1200
+      stageName: "\u4E13\u5BB6\u9636\u6BB5"
+    - startLevel: 26
+      endLevel: 30
+      expPerLevel: 1800
+      stageName: "\u5927\u5E08\u9636\u6BB5"
+    - startLevel: 31
+      endLevel: 35
+      expPerLevel: 2500
+      stageName: "\u5B97\u5E08\u9636\u6BB5"
+    - startLevel: 36
+      endLevel: 40
+      expPerLevel: 3500
+      stageName: "\u4F20\u5947\u9636\u6BB5"
+    - startLevel: 41
+      endLevel: 45
+      expPerLevel: 5000
+      stageName: "\u795E\u8BDD\u9636\u6BB5"
+    - startLevel: 46
+      endLevel: 50
+      expPerLevel: 7000
+      stageName: "\u4F20\u8BF4\u9636\u6BB5"
+    defaultExpPerLevel: 200
+  - rarity: 1
+    expLevelConfigs:
+    - startLevel: 2
+      endLevel: 5
+      expPerLevel: 200
+      stageName: "\u521D\u671F\u9636\u6BB5"
+    - startLevel: 6
+      endLevel: 10
+      expPerLevel: 300
+      stageName: "\u6210\u957F\u9636\u6BB5"
+    - startLevel: 11
+      endLevel: 15
+      expPerLevel: 500
+      stageName: "\u8FDB\u9636\u9636\u6BB5"
+    - startLevel: 16
+      endLevel: 20
+      expPerLevel: 800
+      stageName: "\u9AD8\u7EA7\u9636\u6BB5"
+    - startLevel: 21
+      endLevel: 25
+      expPerLevel: 1200
+      stageName: "\u4E13\u5BB6\u9636\u6BB5"
+    - startLevel: 26
+      endLevel: 30
+      expPerLevel: 1800
+      stageName: "\u5927\u5E08\u9636\u6BB5"
+    - startLevel: 31
+      endLevel: 35
+      expPerLevel: 2500
+      stageName: "\u5B97\u5E08\u9636\u6BB5"
+    - startLevel: 36
+      endLevel: 40
+      expPerLevel: 3500
+      stageName: "\u4F20\u5947\u9636\u6BB5"
+    - startLevel: 41
+      endLevel: 45
+      expPerLevel: 5000
+      stageName: "\u795E\u8BDD\u9636\u6BB5"
+    - startLevel: 46
+      endLevel: 50
+      expPerLevel: 7000
+      stageName: "\u4F20\u8BF4\u9636\u6BB5"
+    defaultExpPerLevel: 200
+  - rarity: 2
+    expLevelConfigs:
+    - startLevel: 2
+      endLevel: 5
+      expPerLevel: 200
+      stageName: "\u521D\u671F\u9636\u6BB5"
+    - startLevel: 6
+      endLevel: 10
+      expPerLevel: 300
+      stageName: "\u6210\u957F\u9636\u6BB5"
+    - startLevel: 11
+      endLevel: 15
+      expPerLevel: 500
+      stageName: "\u8FDB\u9636\u9636\u6BB5"
+    - startLevel: 16
+      endLevel: 20
+      expPerLevel: 800
+      stageName: "\u9AD8\u7EA7\u9636\u6BB5"
+    - startLevel: 21
+      endLevel: 25
+      expPerLevel: 1200
+      stageName: "\u4E13\u5BB6\u9636\u6BB5"
+    - startLevel: 26
+      endLevel: 30
+      expPerLevel: 1800
+      stageName: "\u5927\u5E08\u9636\u6BB5"
+    - startLevel: 31
+      endLevel: 35
+      expPerLevel: 2500
+      stageName: "\u5B97\u5E08\u9636\u6BB5"
+    - startLevel: 36
+      endLevel: 40
+      expPerLevel: 3500
+      stageName: "\u4F20\u5947\u9636\u6BB5"
+    - startLevel: 41
+      endLevel: 45
+      expPerLevel: 5000
+      stageName: "\u795E\u8BDD\u9636\u6BB5"
+    - startLevel: 46
+      endLevel: 50
+      expPerLevel: 7000
+      stageName: "\u4F20\u8BF4\u9636\u6BB5"
+    defaultExpPerLevel: 200
+  - rarity: 3
+    expLevelConfigs:
+    - startLevel: 2
+      endLevel: 5
+      expPerLevel: 200
+      stageName: "\u521D\u671F\u9636\u6BB5"
+    - startLevel: 6
+      endLevel: 10
+      expPerLevel: 300
+      stageName: "\u6210\u957F\u9636\u6BB5"
+    - startLevel: 11
+      endLevel: 15
+      expPerLevel: 500
+      stageName: "\u8FDB\u9636\u9636\u6BB5"
+    - startLevel: 16
+      endLevel: 20
+      expPerLevel: 800
+      stageName: "\u9AD8\u7EA7\u9636\u6BB5"
+    - startLevel: 21
+      endLevel: 25
+      expPerLevel: 1200
+      stageName: "\u4E13\u5BB6\u9636\u6BB5"
+    - startLevel: 26
+      endLevel: 30
+      expPerLevel: 1800
+      stageName: "\u5927\u5E08\u9636\u6BB5"
+    - startLevel: 31
+      endLevel: 35
+      expPerLevel: 2500
+      stageName: "\u5B97\u5E08\u9636\u6BB5"
+    - startLevel: 36
+      endLevel: 40
+      expPerLevel: 3500
+      stageName: "\u4F20\u5947\u9636\u6BB5"
+    - startLevel: 41
+      endLevel: 45
+      expPerLevel: 5000
+      stageName: "\u795E\u8BDD\u9636\u6BB5"
+    - startLevel: 46
+      endLevel: 50
+      expPerLevel: 7000
+      stageName: "\u4F20\u8BF4\u9636\u6BB5"
+    defaultExpPerLevel: 200
+  - rarity: 4
+    expLevelConfigs:
+    - startLevel: 2
+      endLevel: 5
+      expPerLevel: 200
+      stageName: "\u521D\u671F\u9636\u6BB5"
+    - startLevel: 6
+      endLevel: 10
+      expPerLevel: 300
+      stageName: "\u6210\u957F\u9636\u6BB5"
+    - startLevel: 11
+      endLevel: 15
+      expPerLevel: 500
+      stageName: "\u8FDB\u9636\u9636\u6BB5"
+    - startLevel: 16
+      endLevel: 20
+      expPerLevel: 800
+      stageName: "\u9AD8\u7EA7\u9636\u6BB5"
+    - startLevel: 21
+      endLevel: 25
+      expPerLevel: 1200
+      stageName: "\u4E13\u5BB6\u9636\u6BB5"
+    - startLevel: 26
+      endLevel: 30
+      expPerLevel: 1800
+      stageName: "\u5927\u5E08\u9636\u6BB5"
+    - startLevel: 31
+      endLevel: 35
+      expPerLevel: 2500
+      stageName: "\u5B97\u5E08\u9636\u6BB5"
+    - startLevel: 36
+      endLevel: 40
+      expPerLevel: 3500
+      stageName: "\u4F20\u5947\u9636\u6BB5"
+    - startLevel: 41
+      endLevel: 45
+      expPerLevel: 5000
+      stageName: "\u795E\u8BDD\u9636\u6BB5"
+    - startLevel: 46
+      endLevel: 50
+      expPerLevel: 7000
+      stageName: "\u4F20\u8BF4\u9636\u6BB5"
+    defaultExpPerLevel: 200
+  - rarity: 5
+    expLevelConfigs:
+    - startLevel: 2
+      endLevel: 5
+      expPerLevel: 200
+      stageName: "\u521D\u671F\u9636\u6BB5"
+    - startLevel: 6
+      endLevel: 10
+      expPerLevel: 300
+      stageName: "\u6210\u957F\u9636\u6BB5"
+    - startLevel: 11
+      endLevel: 15
+      expPerLevel: 500
+      stageName: "\u8FDB\u9636\u9636\u6BB5"
+    - startLevel: 16
+      endLevel: 20
+      expPerLevel: 800
+      stageName: "\u9AD8\u7EA7\u9636\u6BB5"
+    - startLevel: 21
+      endLevel: 25
+      expPerLevel: 1200
+      stageName: "\u4E13\u5BB6\u9636\u6BB5"
+    - startLevel: 26
+      endLevel: 30
+      expPerLevel: 1800
+      stageName: "\u5927\u5E08\u9636\u6BB5"
+    - startLevel: 31
+      endLevel: 35
+      expPerLevel: 2500
+      stageName: "\u5B97\u5E08\u9636\u6BB5"
+    - startLevel: 36
+      endLevel: 40
+      expPerLevel: 3500
+      stageName: "\u4F20\u5947\u9636\u6BB5"
+    - startLevel: 41
+      endLevel: 45
+      expPerLevel: 5000
+      stageName: "\u795E\u8BDD\u9636\u6BB5"
+    - startLevel: 46
+      endLevel: 50
+      expPerLevel: 7000
+      stageName: "\u4F20\u8BF4\u9636\u6BB5"
+    defaultExpPerLevel: 200
+  - rarity: 6
+    expLevelConfigs:
+    - startLevel: 2
+      endLevel: 5
+      expPerLevel: 200
+      stageName: "\u521D\u671F\u9636\u6BB5"
+    - startLevel: 6
+      endLevel: 10
+      expPerLevel: 300
+      stageName: "\u6210\u957F\u9636\u6BB5"
+    - startLevel: 11
+      endLevel: 15
+      expPerLevel: 500
+      stageName: "\u8FDB\u9636\u9636\u6BB5"
+    - startLevel: 16
+      endLevel: 20
+      expPerLevel: 800
+      stageName: "\u9AD8\u7EA7\u9636\u6BB5"
+    - startLevel: 21
+      endLevel: 25
+      expPerLevel: 1200
+      stageName: "\u4E13\u5BB6\u9636\u6BB5"
+    - startLevel: 26
+      endLevel: 30
+      expPerLevel: 1800
+      stageName: "\u5927\u5E08\u9636\u6BB5"
+    - startLevel: 31
+      endLevel: 35
+      expPerLevel: 2500
+      stageName: "\u5B97\u5E08\u9636\u6BB5"
+    - startLevel: 36
+      endLevel: 40
+      expPerLevel: 3500
+      stageName: "\u4F20\u5947\u9636\u6BB5"
+    - startLevel: 41
+      endLevel: 45
+      expPerLevel: 5000
+      stageName: "\u795E\u8BDD\u9636\u6BB5"
+    - startLevel: 46
+      endLevel: 50
+      expPerLevel: 7000
+      stageName: "\u4F20\u8BF4\u9636\u6BB5"
+    defaultExpPerLevel: 200
+  - rarity: 7
+    expLevelConfigs:
+    - startLevel: 2
+      endLevel: 5
+      expPerLevel: 200
+      stageName: "\u521D\u671F\u9636\u6BB5"
+    - startLevel: 6
+      endLevel: 10
+      expPerLevel: 300
+      stageName: "\u6210\u957F\u9636\u6BB5"
+    - startLevel: 11
+      endLevel: 15
+      expPerLevel: 500
+      stageName: "\u8FDB\u9636\u9636\u6BB5"
+    - startLevel: 16
+      endLevel: 20
+      expPerLevel: 800
+      stageName: "\u9AD8\u7EA7\u9636\u6BB5"
+    - startLevel: 21
+      endLevel: 25
+      expPerLevel: 1200
+      stageName: "\u4E13\u5BB6\u9636\u6BB5"
+    - startLevel: 26
+      endLevel: 30
+      expPerLevel: 1800
+      stageName: "\u5927\u5E08\u9636\u6BB5"
+    - startLevel: 31
+      endLevel: 35
+      expPerLevel: 2500
+      stageName: "\u5B97\u5E08\u9636\u6BB5"
+    - startLevel: 36
+      endLevel: 40
+      expPerLevel: 3500
+      stageName: "\u4F20\u5947\u9636\u6BB5"
+    - startLevel: 41
+      endLevel: 45
+      expPerLevel: 5000
+      stageName: "\u795E\u8BDD\u9636\u6BB5"
+    - startLevel: 46
+      endLevel: 50
+      expPerLevel: 7000
+      stageName: "\u4F20\u8BF4\u9636\u6BB5"
+    defaultExpPerLevel: 200
+  - rarity: 8
+    expLevelConfigs:
+    - startLevel: 2
+      endLevel: 5
+      expPerLevel: 200
+      stageName: "\u521D\u671F\u9636\u6BB5"
+    - startLevel: 6
+      endLevel: 10
+      expPerLevel: 300
+      stageName: "\u6210\u957F\u9636\u6BB5"
+    - startLevel: 11
+      endLevel: 15
+      expPerLevel: 500
+      stageName: "\u8FDB\u9636\u9636\u6BB5"
+    - startLevel: 16
+      endLevel: 20
+      expPerLevel: 800
+      stageName: "\u9AD8\u7EA7\u9636\u6BB5"
+    - startLevel: 21
+      endLevel: 25
+      expPerLevel: 1200
+      stageName: "\u4E13\u5BB6\u9636\u6BB5"
+    - startLevel: 26
+      endLevel: 30
+      expPerLevel: 1800
+      stageName: "\u5927\u5E08\u9636\u6BB5"
+    - startLevel: 31
+      endLevel: 35
+      expPerLevel: 2500
+      stageName: "\u5B97\u5E08\u9636\u6BB5"
+    - startLevel: 36
+      endLevel: 40
+      expPerLevel: 3500
+      stageName: "\u4F20\u5947\u9636\u6BB5"
+    - startLevel: 41
+      endLevel: 45
+      expPerLevel: 5000
+      stageName: "\u795E\u8BDD\u9636\u6BB5"
+    - startLevel: 46
+      endLevel: 50
+      expPerLevel: 7000
+      stageName: "\u4F20\u8BF4\u9636\u6BB5"
+    defaultExpPerLevel: 200
+  globalDefaultExpPerLevel: 200

@@ -1,0 +1,102 @@
+[
+  {
+    "ID": 1,
+    "Name": "Gold",
+    "DisplayName": "金币",
+    "Description": "游戏内基础货币",
+    "MaxValue": 999999999,
+    "InitialValue": 30000000,
+    "IconPath": "Icons/gold",
+    "Type": "Currency"
+  },
+  {
+    "ID": 2,
+    "Name": "Diamond",
+    "DisplayName": "钻石",
+    "Description": "高级货币",
+    "MaxValue": 999999,
+    "InitialValue": 0,
+    "IconPath": "Icons/diamond",
+    "Type": "Currency"
+  },
+  {
+    "ID": 3,
+    "Name": "Energy",
+    "DisplayName": "体力",
+    "Description": "挖掘所需的体力值",
+    "MaxValue": 100,
+    "InitialValue": 50,
+    "IconPath": "Icons/energy",
+    "Type": "Energy"
+  },
+  {
+    "ID": 4,
+    "Name": "Wood",
+    "DisplayName": "木材",
+    "Description": "建筑材料",
+    "MaxValue": 99999,
+    "InitialValue": 100,
+    "IconPath": "Icons/wood",
+    "Type": "Material"
+  },
+  {
+    "ID": 5,
+    "Name": "Stone",
+    "DisplayName": "石头",
+    "Description": "建筑材料",
+    "MaxValue": 99999,
+    "InitialValue": 50,
+    "IconPath": "Icons/stone",
+    "Type": "Material"
+  },
+  {
+    "ID": 6,
+    "Name": "Iron",
+    "DisplayName": "铁矿",
+    "Description": "高级建筑材料",
+    "MaxValue": 9999,
+    "InitialValue": 10,
+    "IconPath": "Icons/iron",
+    "Type": "Material"
+  },
+  {
+    "ID": 7,
+    "Name": "Exp",
+    "DisplayName": "经验值",
+    "Description": "玩家经验",
+    "MaxValue": 999999999,
+    "InitialValue": 0,
+    "IconPath": "Icons/exp",
+    "Type": "Experience"
+  },
+  {
+    "ID": 8,
+    "Name": "LuckValue",
+    "DisplayName": "幸运值",
+    "Description": "影响掉落概率",
+    "MaxValue": 1000,
+    "InitialValue": 100,
+    "IconPath": "Icons/luck",
+    "Type": "Special"
+  },
+  {
+    "ID": 9,
+    "Name": "VipPoints",
+    "DisplayName": "VIP积分",
+    "Description": "VIP系统积分",
+    "MaxValue": 999999,
+    "InitialValue": 0,
+    "IconPath": "Icons/vip",
+    "Type": "Special"
+  },
+  {
+    "ID": 10,
+    "Name": "Food",
+    "DisplayName": "食物",
+    "Description": "恢复体力的消耗品",
+    "MaxValue": 999,
+    "InitialValue": 0,
+    "IconPath": "Icons/food",
+    "Type": "Consumable"
+  }
+]

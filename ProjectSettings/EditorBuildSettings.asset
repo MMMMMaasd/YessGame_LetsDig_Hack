@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: "Assets/Scenes/\u4E3B\u754C\u9762.unity"
+    guid: 79d8e5d7a789645a0915823120f14b97
+  - enabled: 1
+    path: "Assets/Scenes/\u5730\u5757\u8D2D\u4E70.unity"
+    guid: 9dc10f8c5aa254cef8f42fe6b60607ec
+  - enabled: 1
+    path: "Assets/Scenes/\u5730\u5757\u6316\u6398\u754C\u9762.unity"
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: "Assets/Scenes/\u9504\u5934\u88C5\u914D.unity"
+    guid: b5986dc261b144ce9911aaf79a07c854
+  - enabled: 1
+    path: "Assets/Scenes/\u88C5\u626E\u88C5\u914D.unity"
+    guid: e8afc61065aca4bbc867b8954292cc7b
+  - enabled: 1
+    path: "Assets/Scenes/\u9662\u5B50\u754C\u9762.unity"
+    guid: b086abf2e77084d9aa63eb8bd726c06c
+  - enabled: 1
+    path: "Assets/Scenes/\u80CC\u5305\u754C\u9762.unity"
+    guid: acf30dbd3b6a04cfa94b0e9eb06c2387
+  - enabled: 1
+    path: "Assets/Scenes/\u5C55\u89C8\u754C\u9762.unity"
+    guid: b724123d6586d3540a7fb5b1441eb67d
+  - enabled: 1
+    path: "Assets/Scenes/\u62DC\u795E\u754C\u9762.unity"
+    guid: d4770ec72df364c1b8571c145e4a91ac
+  - enabled: 1
+    path: "Assets/Scenes/\u5546\u5E97\u754C\u9762.unity"
+    guid: 824f779d2152f482c9b07fff65f80bfc
+  - enabled: 1
+    path: "Assets/Scenes/\u571F\u5730\u795E\u754C\u9762.unity"
+    guid: 0903d66590f134da6a66950911c7e5d7
+  - enabled: 1
+    path: "Assets/Scenes/\u5192\u9669\u754C\u9762.unity"
+    guid: 6289a50b0590f485abe58aa6c7362cfc
+  - enabled: 1
+    path: "Assets/Scenes/\u5B98\u7235\u754C\u9762.unity"
+    guid: 5e63aaedf5da645efb0014bec40d1993
+  - enabled: 1
+    path: "Assets/Scenes/\u5B9D\u7269\u754C\u9762.unity"
+    guid: ddb20bf35dd1f425f9cf554cef1d6bc6
+  - enabled: 1
+    path: "Assets/Scenes/\u5B9D\u7269\u8BE6\u60C5\u754C\u9762.unity"
+    guid: 57361ddcdec3e45b9b47f04347126255
+  - enabled: 1
+    path: "Assets/Scenes/\u62DC\u8D22\u795E\u754C\u9762.unity"
+    guid: d6ab5f7fbdf774afa9d99e7fd1f29102
+  - enabled: 1
+    path: "Assets/Scenes/\u516C\u4F1A\u754C\u9762_\u672A\u52A0\u5165.unity"
+    guid: 474e792e707fb47139f62460ffa19242
+  - enabled: 1
+    path: "Assets/Scenes/\u516C\u4F1A\u5927\u5385\u754C\u9762.unity"
+    guid: 53b87213ffb654b38ad709be41beb1f4
+  - enabled: 1
+    path: "Assets/Scenes/\u516C\u4F1A\u754C\u9762_\u5DF2\u52A0\u5165.unity"
+    guid: a1bddfe6cac59439e9809f8c70464877
+  - enabled: 1
+    path: "Assets/Scenes/\u516C\u4F1A\u5EFA\u8BBE\u754C\u9762.unity"
+    guid: 64e50297787a2422daf3d9bbc0cb78ee
+  - enabled: 1
+    path: "Assets/Scenes/\u5B9D\u7269\u5347\u7EA7\u754C\u9762.unity"
+    guid: a3d00bb6111557f4f8318849320d55cf
+  - enabled: 1
+    path: "Assets/Scenes/\u85CF\u5C71\u6316\u5B9D\u754C\u9762.unity"
+    guid: 6aea4aa9ef31d42ad904ed780b907369
+  - enabled: 1
+    path: "Assets/Scenes/\u8363\u8A89\u5BA4\u754C\u9762.unity"
+    guid: 30d453b66cec84530a1fcb7b90f6fcbf
+  - enabled: 1
+    path: "Assets/Scenes/\u6218\u6597\u754C\u9762.unity"
+    guid: 92954a55182f04d8eab6de7398c78cad
+  - enabled: 1
+    path: "Assets/Scenes/\u5893\u5C40\u754C\u9762.unity"
+    guid: 81527cf004f434aeb94a6c3206135941
+  - enabled: 1
+    path: "Assets/Scenes/\u51DD\u7EC3\u754C\u9762.unity"
+    guid: c01e9bfcc4f424e708425fce7705b37f
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 575632b332af24b6cb5b2d16dcda3d5d, type: 2}

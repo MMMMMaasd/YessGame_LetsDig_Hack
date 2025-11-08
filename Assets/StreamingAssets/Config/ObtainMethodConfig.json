@@ -1,0 +1,308 @@
+[
+  {
+    "ObtainMethodName": "商店购买",
+    "TargetUI": "商店界面",
+    "Description": "在商店中购买",
+    "Priority": 1,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "稀有活动",
+    "TargetUI": null,
+    "Description": "参与限时活动获得",
+    "Priority": 2,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "高级地块",
+    "TargetUI": "地块购买",
+    "Description": "开启高级地块获得",
+    "Priority": 3,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "地块挖掘",
+    "TargetUI": "地块购买",
+    "Description": "挖掘地块获得",
+    "Priority": 4,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "土地神兑换",
+    "TargetUI": "土地神界面",
+    "Description": "在土地神处兑换",
+    "Priority": 5,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "拜神抽取",
+    "TargetUI": "拜财神界面",
+    "Description": "在拜神系统中抽取",
+    "Priority": 6,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "挖地获取",
+    "TargetUI": "地块购买",
+    "Description": "挖掘地块时获得",
+    "Priority": 7,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "神秘商店",
+    "TargetUI": "商店界面",
+    "Description": "神秘商店中购买",
+    "Priority": 8,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "高级挖宝",
+    "TargetUI": "地块购买",
+    "Description": "高级挖宝有概率获得",
+    "Priority": 9,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "活动奖励",
+    "TargetUI": null,
+    "Description": "参与限时活动获得",
+    "Priority": 10,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "自动挖掘",
+    "TargetUI": "地块购买",
+    "Description": "通过自动挖掘功能获得",
+    "Priority": 11,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "批量开启",
+    "TargetUI": "地块购买",
+    "Description": "批量开启地块获得",
+    "Priority": 12,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "升星失败返还",
+    "TargetUI": "宝物界面",
+    "Description": "升星失败返还部分材料",
+    "Priority": 13,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "暂时无法获取",
+    "TargetUI": null,
+    "Description": "暂时无法通过常规途径获得",
+    "Priority": 99,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "使用地契",
+    "TargetUI": "地块购买",
+    "Description": "使用地契购买地块",
+    "Priority": 14,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 1
+  },
+  {
+    "ObtainMethodName": "升官获取",
+    "TargetUI": "官爵界面",
+    "Description": "升级官爵时获得",
+    "Priority": 15,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "冒险探索",
+    "TargetUI": "冒险界面",
+    "Description": "通过冒险探索获得",
+    "Priority": 16,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "背包使用",
+    "TargetUI": "背包界面",
+    "Description": "在背包中使用道具获得",
+    "Priority": 17,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "公会活动",
+    "TargetUI": "公会界面_已加入",
+    "Description": "参与公会活动获得",
+    "Priority": 18,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "院子装饰",
+    "TargetUI": "院子界面",
+    "Description": "在院子中装饰获得",
+    "Priority": 19,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "测试获得",
+    "TargetUI": null,
+    "Description": "仅用于测试",
+    "Priority": 20,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ObtainMethodName": "背包合成锄头图纸",
+    "TargetUI": null,
+    "Description": "收集锄头图纸残页合成",
+    "Priority": 21,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 21
+  },
+  {
+    "ObtainMethodName": "背包合成炫灵魂珠",
+    "TargetUI": null,
+    "Description": "收集炫灵魂珠碎片合成",
+    "Priority": 22,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 12
+  },
+  {
+    "ObtainMethodName": "背包合成碧海青鳞",
+    "TargetUI": null,
+    "Description": "收集碧海青鳞碎片合成",
+    "Priority": 23,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 29
+  },
+  {
+    "ObtainMethodName": "背包合成如意金箍棒",
+    "TargetUI": null,
+    "Description": "收集如意金箍棒碎片合成",
+    "Priority": 24,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 32
+  },
+  {
+    "ObtainMethodName": "背包合成庚金弯刀",
+    "TargetUI": null,
+    "Description": "收集庚金弯刀碎片合成",
+    "Priority": 25,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 33
+  },
+  {
+    "ObtainMethodName": "背包合成焰灵魂珠",
+    "TargetUI": null,
+    "Description": "收集焰灵魂珠碎片合成",
+    "Priority": 26,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 34
+  },
+  {
+    "ObtainMethodName": "背包合成紫焰灵石",
+    "TargetUI": null,
+    "Description": "收集紫焰灵石碎片合成",
+    "Priority": 27,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 35
+  },
+  {
+    "ObtainMethodName": "背包合成紫雷双生锏",
+    "TargetUI": null,
+    "Description": "收集紫雷双生锏碎片合成",
+    "Priority": 28,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 36
+  },
+  {
+    "ObtainMethodName": "背包合成红玉三叉戟",
+    "TargetUI": null,
+    "Description": "收集红玉三叉戟碎片合成",
+    "Priority": 29,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 37
+  },
+  {
+    "ObtainMethodName": "背包合成金兽焚香匣",
+    "TargetUI": null,
+    "Description": "收集金兽焚香匣碎片合成",
+    "Priority": 30,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 38
+  },
+  {
+    "ObtainMethodName": "背包合成金龙玉印",
+    "TargetUI": null,
+    "Description": "收集金龙玉印碎片合成",
+    "Priority": 31,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 39
+  },
+  {
+    "ObtainMethodName": "背包合成黄金宝匣",
+    "TargetUI": null,
+    "Description": "收集黄金宝匣碎片合成",
+    "Priority": 32,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 40
+  },
+  {
+    "ObtainMethodName": "背包合成龙纹古剑",
+    "TargetUI": null,
+    "Description": "收集龙纹古剑碎片合成",
+    "Priority": 33,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 41
+  }
+]

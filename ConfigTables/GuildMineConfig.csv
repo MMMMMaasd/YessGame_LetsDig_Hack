@@ -1,0 +1,12 @@
+ID,ConfigName,ConfigValue,Description
+1,MineWidth,20,矿山地块宽度
+2,MineHeight,20,矿山地块高度
+3,MineLayers,5,矿山总层数
+4,MaxStamina,30,玩家每日挖矿体力上限
+5,StaminaPerHour,0,废弃-改为每日重置
+6,StaminaCostPerDig,1,每次挖掘消耗体力
+7,RefreshHour,0,每日刷新时间（小时，0-23）
+8,MineExpPerDig,10,每次挖掘获得的挖矿经验
+9,ContributionPerDig,5,每次挖掘获得的贡献点
+10,ContributionPerTreasure,50,每挖出一个宝物获得的贡献点
+

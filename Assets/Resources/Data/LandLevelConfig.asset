@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e58e2739eb264b42921d3dfe71b5c04, type: 3}
+  m_Name: LandLevelConfig
+  m_EditorClassIdentifier: 
+  levelDataList:
+  - level: 1
+    requiredExp: 0
+    displayName: 1级地块
+    treasureDropRateBonus: 0
+    highQualityTreasureBonus: 0
+    itemDropRateBonus: 0
+    rarityUpgradeChance: 0
+  - level: 2
+    requiredExp: 50
+    displayName: 2级地块
+    treasureDropRateBonus: 0.05
+    highQualityTreasureBonus: 0.02
+    itemDropRateBonus: 0.03
+    rarityUpgradeChance: 0.01
+  - level: 3
+    requiredExp: 200
+    displayName: 3级地块
+    treasureDropRateBonus: 0.1
+    highQualityTreasureBonus: 0.04
+    itemDropRateBonus: 0.06
+    rarityUpgradeChance: 0.02
+  - level: 4
+    requiredExp: 450
+    displayName: 4级地块
+    treasureDropRateBonus: 0.15
+    highQualityTreasureBonus: 0.06
+    itemDropRateBonus: 0.09
+    rarityUpgradeChance: 0.03
+  - level: 5
+    requiredExp: 800
+    displayName: 5级地块
+    treasureDropRateBonus: 0.2
+    highQualityTreasureBonus: 0.08
+    itemDropRateBonus: 0.12
+    rarityUpgradeChance: 0.04
+  - level: 6
+    requiredExp: 1250
+    displayName: 6级地块
+    treasureDropRateBonus: 0.25
+    highQualityTreasureBonus: 0.1
+    itemDropRateBonus: 0.15
+    rarityUpgradeChance: 0.05
+  - level: 7
+    requiredExp: 1800
+    displayName: 7级地块
+    treasureDropRateBonus: 0.3
+    highQualityTreasureBonus: 0.12
+    itemDropRateBonus: 0.18
+    rarityUpgradeChance: 0.06
+  - level: 8
+    requiredExp: 2450
+    displayName: 8级地块
+    treasureDropRateBonus: 0.35
+    highQualityTreasureBonus: 0.14
+    itemDropRateBonus: 0.21
+    rarityUpgradeChance: 0.07
+  - level: 9
+    requiredExp: 3200
+    displayName: 9级地块
+    treasureDropRateBonus: 0.4
+    highQualityTreasureBonus: 0.16
+    itemDropRateBonus: 0.24
+    rarityUpgradeChance: 0.08
+  - level: 10
+    requiredExp: 4050
+    displayName: 10级地块
+    treasureDropRateBonus: 0.45
+    highQualityTreasureBonus: 0.18
+    itemDropRateBonus: 0.27
+    rarityUpgradeChance: 0.09
+  baseExpPerDig: 1
+  maxLevel: 10

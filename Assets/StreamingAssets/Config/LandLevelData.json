@@ -1,0 +1,3042 @@
+[
+  {
+    "ID": 1,
+    "LandID": "Land_1_1_HYTK",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 2,
+    "LandID": "Land_1_1_HYTK",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 3,
+    "LandID": "Land_1_1_HYTK",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 4,
+    "LandID": "Land_1_1_HYTK",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 5,
+    "LandID": "Land_1_1_HYTK",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 6,
+    "LandID": "Land_1_1_HYTK",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 7,
+    "LandID": "Land_1_1_HYTK",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 8,
+    "LandID": "Land_1_1_HYTK",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 9,
+    "LandID": "Land_1_1_HYTK",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 10,
+    "LandID": "Land_1_1_HYTK",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 11,
+    "LandID": "Land_1_2_SSBY",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 12,
+    "LandID": "Land_1_2_SSBY",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 13,
+    "LandID": "Land_1_2_SSBY",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 14,
+    "LandID": "Land_1_2_SSBY",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 15,
+    "LandID": "Land_1_2_SSBY",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 16,
+    "LandID": "Land_1_2_SSBY",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 17,
+    "LandID": "Land_1_2_SSBY",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 18,
+    "LandID": "Land_1_2_SSBY",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 19,
+    "LandID": "Land_1_2_SSBY",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 20,
+    "LandID": "Land_1_2_SSBY",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 21,
+    "LandID": "Land_1_3_FQKD",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 22,
+    "LandID": "Land_1_3_FQKD",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 23,
+    "LandID": "Land_1_3_FQKD",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 24,
+    "LandID": "Land_1_3_FQKD",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 25,
+    "LandID": "Land_1_3_FQKD",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 26,
+    "LandID": "Land_1_3_FQKD",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 27,
+    "LandID": "Land_1_3_FQKD",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 28,
+    "LandID": "Land_1_3_FQKD",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 29,
+    "LandID": "Land_1_3_FQKD",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 30,
+    "LandID": "Land_1_3_FQKD",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 31,
+    "LandID": "Land_1_4_CYDB",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 32,
+    "LandID": "Land_1_4_CYDB",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 33,
+    "LandID": "Land_1_4_CYDB",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 34,
+    "LandID": "Land_1_4_CYDB",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 35,
+    "LandID": "Land_1_4_CYDB",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 36,
+    "LandID": "Land_1_4_CYDB",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 37,
+    "LandID": "Land_1_4_CYDB",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 38,
+    "LandID": "Land_1_4_CYDB",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 39,
+    "LandID": "Land_1_4_CYDB",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 40,
+    "LandID": "Land_1_4_CYDB",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 41,
+    "LandID": "Land_1_5_JZDJ",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 42,
+    "LandID": "Land_1_5_JZDJ",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 43,
+    "LandID": "Land_1_5_JZDJ",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 44,
+    "LandID": "Land_1_5_JZDJ",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 45,
+    "LandID": "Land_1_5_JZDJ",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 46,
+    "LandID": "Land_1_5_JZDJ",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 47,
+    "LandID": "Land_1_5_JZDJ",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 48,
+    "LandID": "Land_1_5_JZDJ",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 49,
+    "LandID": "Land_1_5_JZDJ",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 50,
+    "LandID": "Land_1_5_JZDJ",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 51,
+    "LandID": "Land_2_1_FZFX",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 52,
+    "LandID": "Land_2_1_FZFX",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 53,
+    "LandID": "Land_2_1_FZFX",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 54,
+    "LandID": "Land_2_1_FZFX",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 55,
+    "LandID": "Land_2_1_FZFX",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 56,
+    "LandID": "Land_2_1_FZFX",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 57,
+    "LandID": "Land_2_1_FZFX",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 58,
+    "LandID": "Land_2_1_FZFX",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 59,
+    "LandID": "Land_2_1_FZFX",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 60,
+    "LandID": "Land_2_1_FZFX",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 61,
+    "LandID": "Land_2_2_FYGL",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 62,
+    "LandID": "Land_2_2_FYGL",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 63,
+    "LandID": "Land_2_2_FYGL",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 64,
+    "LandID": "Land_2_2_FYGL",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 65,
+    "LandID": "Land_2_2_FYGL",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 66,
+    "LandID": "Land_2_2_FYGL",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 67,
+    "LandID": "Land_2_2_FYGL",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 68,
+    "LandID": "Land_2_2_FYGL",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 69,
+    "LandID": "Land_2_2_FYGL",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 70,
+    "LandID": "Land_2_2_FYGL",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 71,
+    "LandID": "Land_2_3_YGFX",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 72,
+    "LandID": "Land_2_3_YGFX",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 73,
+    "LandID": "Land_2_3_YGFX",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 74,
+    "LandID": "Land_2_3_YGFX",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 75,
+    "LandID": "Land_2_3_YGFX",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 76,
+    "LandID": "Land_2_3_YGFX",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 77,
+    "LandID": "Land_2_3_YGFX",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 78,
+    "LandID": "Land_2_3_YGFX",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 79,
+    "LandID": "Land_2_3_YGFX",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 80,
+    "LandID": "Land_2_3_YGFX",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 81,
+    "LandID": "Land_2_4_LYTJ",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 82,
+    "LandID": "Land_2_4_LYTJ",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 83,
+    "LandID": "Land_2_4_LYTJ",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 84,
+    "LandID": "Land_2_4_LYTJ",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 85,
+    "LandID": "Land_2_4_LYTJ",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 86,
+    "LandID": "Land_2_4_LYTJ",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 87,
+    "LandID": "Land_2_4_LYTJ",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 88,
+    "LandID": "Land_2_4_LYTJ",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 89,
+    "LandID": "Land_2_4_LYTJ",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 90,
+    "LandID": "Land_2_4_LYTJ",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 91,
+    "LandID": "Land_2_5_YXCS",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 92,
+    "LandID": "Land_2_5_YXCS",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 93,
+    "LandID": "Land_2_5_YXCS",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 94,
+    "LandID": "Land_2_5_YXCS",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 95,
+    "LandID": "Land_2_5_YXCS",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 96,
+    "LandID": "Land_2_5_YXCS",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 97,
+    "LandID": "Land_2_5_YXCS",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 98,
+    "LandID": "Land_2_5_YXCS",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 99,
+    "LandID": "Land_2_5_YXCS",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 100,
+    "LandID": "Land_2_5_YXCS",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 101,
+    "LandID": "Land_3_1_QSXK",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 102,
+    "LandID": "Land_3_1_QSXK",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 103,
+    "LandID": "Land_3_1_QSXK",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 104,
+    "LandID": "Land_3_1_QSXK",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 105,
+    "LandID": "Land_3_1_QSXK",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 106,
+    "LandID": "Land_3_1_QSXK",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 107,
+    "LandID": "Land_3_1_QSXK",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 108,
+    "LandID": "Land_3_1_QSXK",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 109,
+    "LandID": "Land_3_1_QSXK",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 110,
+    "LandID": "Land_3_1_QSXK",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 111,
+    "LandID": "Land_3_2_QCZF",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 112,
+    "LandID": "Land_3_2_QCZF",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 113,
+    "LandID": "Land_3_2_QCZF",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 114,
+    "LandID": "Land_3_2_QCZF",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 115,
+    "LandID": "Land_3_2_QCZF",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 116,
+    "LandID": "Land_3_2_QCZF",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 117,
+    "LandID": "Land_3_2_QCZF",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 118,
+    "LandID": "Land_3_2_QCZF",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 119,
+    "LandID": "Land_3_2_QCZF",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 120,
+    "LandID": "Land_3_2_QCZF",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 121,
+    "LandID": "Land_3_3_TZTJ",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 122,
+    "LandID": "Land_3_3_TZTJ",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 123,
+    "LandID": "Land_3_3_TZTJ",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 124,
+    "LandID": "Land_3_3_TZTJ",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 125,
+    "LandID": "Land_3_3_TZTJ",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 126,
+    "LandID": "Land_3_3_TZTJ",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 127,
+    "LandID": "Land_3_3_TZTJ",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 128,
+    "LandID": "Land_3_3_TZTJ",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 129,
+    "LandID": "Land_3_3_TZTJ",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 130,
+    "LandID": "Land_3_3_TZTJ",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 131,
+    "LandID": "Land_3_4_QTDJ",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 132,
+    "LandID": "Land_3_4_QTDJ",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 133,
+    "LandID": "Land_3_4_QTDJ",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 134,
+    "LandID": "Land_3_4_QTDJ",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 135,
+    "LandID": "Land_3_4_QTDJ",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 136,
+    "LandID": "Land_3_4_QTDJ",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 137,
+    "LandID": "Land_3_4_QTDJ",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 138,
+    "LandID": "Land_3_4_QTDJ",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 139,
+    "LandID": "Land_3_4_QTDJ",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 140,
+    "LandID": "Land_3_4_QTDJ",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 141,
+    "LandID": "Land_3_5_TXMK",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 142,
+    "LandID": "Land_3_5_TXMK",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 143,
+    "LandID": "Land_3_5_TXMK",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 144,
+    "LandID": "Land_3_5_TXMK",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 145,
+    "LandID": "Land_3_5_TXMK",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 146,
+    "LandID": "Land_3_5_TXMK",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 147,
+    "LandID": "Land_3_5_TXMK",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 148,
+    "LandID": "Land_3_5_TXMK",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 149,
+    "LandID": "Land_3_5_TXMK",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 150,
+    "LandID": "Land_3_5_TXMK",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 151,
+    "LandID": "Land_4_1_ZQML",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 152,
+    "LandID": "Land_4_1_ZQML",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 153,
+    "LandID": "Land_4_1_ZQML",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 154,
+    "LandID": "Land_4_1_ZQML",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 155,
+    "LandID": "Land_4_1_ZQML",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 156,
+    "LandID": "Land_4_1_ZQML",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 157,
+    "LandID": "Land_4_1_ZQML",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 158,
+    "LandID": "Land_4_1_ZQML",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 159,
+    "LandID": "Land_4_1_ZQML",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 160,
+    "LandID": "Land_4_1_ZQML",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 161,
+    "LandID": "Land_4_2_XJTY",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 162,
+    "LandID": "Land_4_2_XJTY",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 163,
+    "LandID": "Land_4_2_XJTY",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 164,
+    "LandID": "Land_4_2_XJTY",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 165,
+    "LandID": "Land_4_2_XJTY",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 166,
+    "LandID": "Land_4_2_XJTY",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 167,
+    "LandID": "Land_4_2_XJTY",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 168,
+    "LandID": "Land_4_2_XJTY",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 169,
+    "LandID": "Land_4_2_XJTY",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 170,
+    "LandID": "Land_4_2_XJTY",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 171,
+    "LandID": "Land_4_3_YWTT",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 172,
+    "LandID": "Land_4_3_YWTT",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 173,
+    "LandID": "Land_4_3_YWTT",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 174,
+    "LandID": "Land_4_3_YWTT",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 175,
+    "LandID": "Land_4_3_YWTT",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 176,
+    "LandID": "Land_4_3_YWTT",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 177,
+    "LandID": "Land_4_3_YWTT",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 178,
+    "LandID": "Land_4_3_YWTT",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 179,
+    "LandID": "Land_4_3_YWTT",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 180,
+    "LandID": "Land_4_3_YWTT",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 181,
+    "LandID": "Land_4_4_JDDJ",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 182,
+    "LandID": "Land_4_4_JDDJ",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 183,
+    "LandID": "Land_4_4_JDDJ",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 184,
+    "LandID": "Land_4_4_JDDJ",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 185,
+    "LandID": "Land_4_4_JDDJ",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 186,
+    "LandID": "Land_4_4_JDDJ",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 187,
+    "LandID": "Land_4_4_JDDJ",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 188,
+    "LandID": "Land_4_4_JDDJ",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 189,
+    "LandID": "Land_4_4_JDDJ",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 190,
+    "LandID": "Land_4_4_JDDJ",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 191,
+    "LandID": "Land_4_5_YFBG",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 192,
+    "LandID": "Land_4_5_YFBG",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 193,
+    "LandID": "Land_4_5_YFBG",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 194,
+    "LandID": "Land_4_5_YFBG",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 195,
+    "LandID": "Land_4_5_YFBG",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 196,
+    "LandID": "Land_4_5_YFBG",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 197,
+    "LandID": "Land_4_5_YFBG",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 198,
+    "LandID": "Land_4_5_YFBG",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 199,
+    "LandID": "Land_4_5_YFBG",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 200,
+    "LandID": "Land_4_5_YFBG",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 201,
+    "LandID": "Land_5_1_LLCJ",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 202,
+    "LandID": "Land_5_1_LLCJ",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 203,
+    "LandID": "Land_5_1_LLCJ",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 204,
+    "LandID": "Land_5_1_LLCJ",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 205,
+    "LandID": "Land_5_1_LLCJ",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 206,
+    "LandID": "Land_5_1_LLCJ",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 207,
+    "LandID": "Land_5_1_LLCJ",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 208,
+    "LandID": "Land_5_1_LLCJ",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 209,
+    "LandID": "Land_5_1_LLCJ",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 210,
+    "LandID": "Land_5_1_LLCJ",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 211,
+    "LandID": "Land_5_2_LLHL",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 212,
+    "LandID": "Land_5_2_LLHL",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 213,
+    "LandID": "Land_5_2_LLHL",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 214,
+    "LandID": "Land_5_2_LLHL",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 215,
+    "LandID": "Land_5_2_LLHL",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 216,
+    "LandID": "Land_5_2_LLHL",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 217,
+    "LandID": "Land_5_2_LLHL",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 218,
+    "LandID": "Land_5_2_LLHL",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 219,
+    "LandID": "Land_5_2_LLHL",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 220,
+    "LandID": "Land_5_2_LLHL",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 221,
+    "LandID": "Land_5_3_SJTY",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 222,
+    "LandID": "Land_5_3_SJTY",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 223,
+    "LandID": "Land_5_3_SJTY",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 224,
+    "LandID": "Land_5_3_SJTY",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 225,
+    "LandID": "Land_5_3_SJTY",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 226,
+    "LandID": "Land_5_3_SJTY",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 227,
+    "LandID": "Land_5_3_SJTY",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 228,
+    "LandID": "Land_5_3_SJTY",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 229,
+    "LandID": "Land_5_3_SJTY",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 230,
+    "LandID": "Land_5_3_SJTY",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 231,
+    "LandID": "Land_5_4_SJDG",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 232,
+    "LandID": "Land_5_4_SJDG",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 233,
+    "LandID": "Land_5_4_SJDG",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 234,
+    "LandID": "Land_5_4_SJDG",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 235,
+    "LandID": "Land_5_4_SJDG",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 236,
+    "LandID": "Land_5_4_SJDG",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 237,
+    "LandID": "Land_5_4_SJDG",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 238,
+    "LandID": "Land_5_4_SJDG",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 239,
+    "LandID": "Land_5_4_SJDG",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 240,
+    "LandID": "Land_5_4_SJDG",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 241,
+    "LandID": "Land_5_5_WCBK",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 242,
+    "LandID": "Land_5_5_WCBK",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 243,
+    "LandID": "Land_5_5_WCBK",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 244,
+    "LandID": "Land_5_5_WCBK",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 245,
+    "LandID": "Land_5_5_WCBK",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 246,
+    "LandID": "Land_5_5_WCBK",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 247,
+    "LandID": "Land_5_5_WCBK",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 248,
+    "LandID": "Land_5_5_WCBK",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 249,
+    "LandID": "Land_5_5_WCBK",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 250,
+    "LandID": "Land_5_5_WCBK",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 251,
+    "LandID": "Land_6_1_BYQM",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 252,
+    "LandID": "Land_6_1_BYQM",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 253,
+    "LandID": "Land_6_1_BYQM",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 254,
+    "LandID": "Land_6_1_BYQM",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 255,
+    "LandID": "Land_6_1_BYQM",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 256,
+    "LandID": "Land_6_1_BYQM",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 257,
+    "LandID": "Land_6_1_BYQM",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 258,
+    "LandID": "Land_6_1_BYQM",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 259,
+    "LandID": "Land_6_1_BYQM",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 260,
+    "LandID": "Land_6_1_BYQM",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 261,
+    "LandID": "Land_6_2_LJYD",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 262,
+    "LandID": "Land_6_2_LJYD",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 263,
+    "LandID": "Land_6_2_LJYD",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 264,
+    "LandID": "Land_6_2_LJYD",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 265,
+    "LandID": "Land_6_2_LJYD",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 266,
+    "LandID": "Land_6_2_LJYD",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 267,
+    "LandID": "Land_6_2_LJYD",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 268,
+    "LandID": "Land_6_2_LJYD",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 269,
+    "LandID": "Land_6_2_LJYD",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 270,
+    "LandID": "Land_6_2_LJYD",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 271,
+    "LandID": "Land_6_3_YBCT",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 272,
+    "LandID": "Land_6_3_YBCT",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 273,
+    "LandID": "Land_6_3_YBCT",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 274,
+    "LandID": "Land_6_3_YBCT",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 275,
+    "LandID": "Land_6_3_YBCT",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 276,
+    "LandID": "Land_6_3_YBCT",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 277,
+    "LandID": "Land_6_3_YBCT",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 278,
+    "LandID": "Land_6_3_YBCT",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 279,
+    "LandID": "Land_6_3_YBCT",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 280,
+    "LandID": "Land_6_3_YBCT",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 281,
+    "LandID": "Land_6_4_LJDG",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 282,
+    "LandID": "Land_6_4_LJDG",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 283,
+    "LandID": "Land_6_4_LJDG",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 284,
+    "LandID": "Land_6_4_LJDG",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 285,
+    "LandID": "Land_6_4_LJDG",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 286,
+    "LandID": "Land_6_4_LJDG",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 287,
+    "LandID": "Land_6_4_LJDG",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 288,
+    "LandID": "Land_6_4_LJDG",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 289,
+    "LandID": "Land_6_4_LJDG",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 290,
+    "LandID": "Land_6_4_LJDG",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 291,
+    "LandID": "Land_6_5_HLMK",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 292,
+    "LandID": "Land_6_5_HLMK",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 293,
+    "LandID": "Land_6_5_HLMK",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 294,
+    "LandID": "Land_6_5_HLMK",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 295,
+    "LandID": "Land_6_5_HLMK",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 296,
+    "LandID": "Land_6_5_HLMK",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 297,
+    "LandID": "Land_6_5_HLMK",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 298,
+    "LandID": "Land_6_5_HLMK",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 299,
+    "LandID": "Land_6_5_HLMK",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 300,
+    "LandID": "Land_6_5_HLMK",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 301,
+    "LandID": "Land_7_1_XTGS",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 302,
+    "LandID": "Land_7_1_XTGS",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 303,
+    "LandID": "Land_7_1_XTGS",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 304,
+    "LandID": "Land_7_1_XTGS",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 305,
+    "LandID": "Land_7_1_XTGS",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 306,
+    "LandID": "Land_7_1_XTGS",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 307,
+    "LandID": "Land_7_1_XTGS",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 308,
+    "LandID": "Land_7_1_XTGS",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 309,
+    "LandID": "Land_7_1_XTGS",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 310,
+    "LandID": "Land_7_1_XTGS",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 311,
+    "LandID": "Land_7_2_LWTJ",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 312,
+    "LandID": "Land_7_2_LWTJ",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 313,
+    "LandID": "Land_7_2_LWTJ",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 314,
+    "LandID": "Land_7_2_LWTJ",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 315,
+    "LandID": "Land_7_2_LWTJ",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 316,
+    "LandID": "Land_7_2_LWTJ",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 317,
+    "LandID": "Land_7_2_LWTJ",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 318,
+    "LandID": "Land_7_2_LWTJ",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 319,
+    "LandID": "Land_7_2_LWTJ",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 320,
+    "LandID": "Land_7_2_LWTJ",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 321,
+    "LandID": "Land_7_3_XYJT",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 322,
+    "LandID": "Land_7_3_XYJT",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 323,
+    "LandID": "Land_7_3_XYJT",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 324,
+    "LandID": "Land_7_3_XYJT",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 325,
+    "LandID": "Land_7_3_XYJT",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 326,
+    "LandID": "Land_7_3_XYJT",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 327,
+    "LandID": "Land_7_3_XYJT",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 328,
+    "LandID": "Land_7_3_XYJT",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 329,
+    "LandID": "Land_7_3_XYJT",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 330,
+    "LandID": "Land_7_3_XYJT",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 331,
+    "LandID": "Land_7_4_LLDG",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 332,
+    "LandID": "Land_7_4_LLDG",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 333,
+    "LandID": "Land_7_4_LLDG",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 334,
+    "LandID": "Land_7_4_LLDG",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 335,
+    "LandID": "Land_7_4_LLDG",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 336,
+    "LandID": "Land_7_4_LLDG",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 337,
+    "LandID": "Land_7_4_LLDG",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 338,
+    "LandID": "Land_7_4_LLDG",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 339,
+    "LandID": "Land_7_4_LLDG",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 340,
+    "LandID": "Land_7_4_LLDG",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 341,
+    "LandID": "Land_7_5_DXBK",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 342,
+    "LandID": "Land_7_5_DXBK",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 343,
+    "LandID": "Land_7_5_DXBK",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 344,
+    "LandID": "Land_7_5_DXBK",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 345,
+    "LandID": "Land_7_5_DXBK",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 346,
+    "LandID": "Land_7_5_DXBK",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 347,
+    "LandID": "Land_7_5_DXBK",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 348,
+    "LandID": "Land_7_5_DXBK",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 349,
+    "LandID": "Land_7_5_DXBK",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 350,
+    "LandID": "Land_7_5_DXBK",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 351,
+    "LandID": "Land_8_1_YXWY",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 352,
+    "LandID": "Land_8_1_YXWY",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 353,
+    "LandID": "Land_8_1_YXWY",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 354,
+    "LandID": "Land_8_1_YXWY",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 355,
+    "LandID": "Land_8_1_YXWY",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 356,
+    "LandID": "Land_8_1_YXWY",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 357,
+    "LandID": "Land_8_1_YXWY",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 358,
+    "LandID": "Land_8_1_YXWY",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 359,
+    "LandID": "Land_8_1_YXWY",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 360,
+    "LandID": "Land_8_1_YXWY",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 361,
+    "LandID": "Land_8_2_NGCL",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 362,
+    "LandID": "Land_8_2_NGCL",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 363,
+    "LandID": "Land_8_2_NGCL",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 364,
+    "LandID": "Land_8_2_NGCL",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 365,
+    "LandID": "Land_8_2_NGCL",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 366,
+    "LandID": "Land_8_2_NGCL",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 367,
+    "LandID": "Land_8_2_NGCL",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 368,
+    "LandID": "Land_8_2_NGCL",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 369,
+    "LandID": "Land_8_2_NGCL",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 370,
+    "LandID": "Land_8_2_NGCL",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  },
+  {
+    "ID": 371,
+    "LandID": "Land_8_4_TJMD",
+    "Level": 1,
+    "RequiredExp": 0,
+    "DisplayName": "1级地块",
+    "LevelBonus": 0.0
+  },
+  {
+    "ID": 372,
+    "LandID": "Land_8_4_TJMD",
+    "Level": 2,
+    "RequiredExp": 37,
+    "DisplayName": "2级地块",
+    "LevelBonus": 0.0295
+  },
+  {
+    "ID": 373,
+    "LandID": "Land_8_4_TJMD",
+    "Level": 3,
+    "RequiredExp": 45,
+    "DisplayName": "3级地块",
+    "LevelBonus": 0.0503
+  },
+  {
+    "ID": 374,
+    "LandID": "Land_8_4_TJMD",
+    "Level": 4,
+    "RequiredExp": 54,
+    "DisplayName": "4级地块",
+    "LevelBonus": 0.065
+  },
+  {
+    "ID": 375,
+    "LandID": "Land_8_4_TJMD",
+    "Level": 5,
+    "RequiredExp": 66,
+    "DisplayName": "5级地块",
+    "LevelBonus": 0.0753
+  },
+  {
+    "ID": 376,
+    "LandID": "Land_8_4_TJMD",
+    "Level": 6,
+    "RequiredExp": 81,
+    "DisplayName": "6级地块",
+    "LevelBonus": 0.0826
+  },
+  {
+    "ID": 377,
+    "LandID": "Land_8_4_TJMD",
+    "Level": 7,
+    "RequiredExp": 99,
+    "DisplayName": "7级地块",
+    "LevelBonus": 0.0878
+  },
+  {
+    "ID": 378,
+    "LandID": "Land_8_4_TJMD",
+    "Level": 8,
+    "RequiredExp": 121,
+    "DisplayName": "8级地块",
+    "LevelBonus": 0.0914
+  },
+  {
+    "ID": 379,
+    "LandID": "Land_8_4_TJMD",
+    "Level": 9,
+    "RequiredExp": 147,
+    "DisplayName": "9级地块",
+    "LevelBonus": 0.0939
+  },
+  {
+    "ID": 380,
+    "LandID": "Land_8_4_TJMD",
+    "Level": 10,
+    "RequiredExp": 180,
+    "DisplayName": "10级地块",
+    "LevelBonus": 0.0957
+  }
+]

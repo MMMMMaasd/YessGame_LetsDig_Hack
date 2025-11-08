@@ -1,0 +1,281 @@
+[
+  {
+    "Tier": 1,
+    "TreasureID": "T_tongqian",
+    "TreasureName": "开元通宝",
+    "Rarity": "凡品",
+    "RarityWeight": 1.0,
+    "BaseProb": 0.08,
+    "Description": "最常见宝物"
+  },
+  {
+    "Tier": 1,
+    "TreasureID": "T_SilverBracelet",
+    "TreasureName": "木剑",
+    "Rarity": "凡品",
+    "RarityWeight": 1.0,
+    "BaseProb": 0.07,
+    "Description": "常见宝物"
+  },
+  {
+    "Tier": 2,
+    "TreasureID": "T_JadeFanPendant",
+    "TreasureName": "翠玉扇坠",
+    "Rarity": "下品",
+    "RarityWeight": 0.8,
+    "BaseProb": 0.06,
+    "Description": "下品宝物"
+  },
+  {
+    "Tier": 2,
+    "TreasureID": "T_BronzeBell",
+    "TreasureName": "青铜钟",
+    "Rarity": "下品",
+    "RarityWeight": 0.8,
+    "BaseProb": 0.06,
+    "Description": "下品宝物"
+  },
+  {
+    "Tier": 2,
+    "TreasureID": "T_EmeraldNecklace",
+    "TreasureName": "翡翠项链",
+    "Rarity": "中品",
+    "RarityWeight": 0.5,
+    "BaseProb": 0.06,
+    "Description": "中品宝物"
+  },
+  {
+    "Tier": 2,
+    "TreasureID": "T_FullMoonOrb",
+    "TreasureName": "满月宝珠",
+    "Rarity": "中品",
+    "RarityWeight": 0.5,
+    "BaseProb": 0.06,
+    "Description": "中品宝物"
+  },
+  {
+    "Tier": 2,
+    "TreasureID": "T_SacredWoodStaff",
+    "TreasureName": "圣木杖",
+    "Rarity": "上品",
+    "RarityWeight": 0.3,
+    "BaseProb": 0.04,
+    "Description": "上品宝物"
+  },
+  {
+    "Tier": 2,
+    "TreasureID": "T_ThunderRing",
+    "TreasureName": "雷鸣指环",
+    "Rarity": "极品",
+    "RarityWeight": 0.1,
+    "BaseProb": 0.02,
+    "Description": "极品宝物-稀有"
+  },
+  {
+    "Tier": 3,
+    "TreasureID": "T_SilverBracelet",
+    "TreasureName": "木剑",
+    "Rarity": "凡品",
+    "RarityWeight": 1.0,
+    "BaseProb": 0.08,
+    "Description": "常见宝物"
+  },
+  {
+    "Tier": 3,
+    "TreasureID": "T_tongqian",
+    "TreasureName": "开元通宝",
+    "Rarity": "凡品",
+    "RarityWeight": 1.0,
+    "BaseProb": 0.08,
+    "Description": "常见宝物"
+  },
+  {
+    "Tier": 3,
+    "TreasureID": "T_CyanJadeRing",
+    "TreasureName": "青玉戒指",
+    "Rarity": "下品",
+    "RarityWeight": 0.8,
+    "BaseProb": 0.08,
+    "Description": "下品宝物"
+  },
+  {
+    "Tier": 3,
+    "TreasureID": "T_AncientCoinChain",
+    "TreasureName": "古币链",
+    "Rarity": "下品",
+    "RarityWeight": 0.8,
+    "BaseProb": 0.08,
+    "Description": "下品宝物"
+  },
+  {
+    "Tier": 3,
+    "TreasureID": "T_GoldSteelChest",
+    "TreasureName": "精钢宝箱",
+    "Rarity": "中品",
+    "RarityWeight": 0.5,
+    "BaseProb": 0.05,
+    "Description": "中品宝物"
+  },
+  {
+    "Tier": 3,
+    "TreasureID": "T_SoulDevouringBlade",
+    "TreasureName": "噬魂刃",
+    "Rarity": "极品",
+    "RarityWeight": 0.1,
+    "BaseProb": 0.01,
+    "Description": "极品宝物-稀有"
+  },
+  {
+    "Tier": 4,
+    "TreasureID": "T_tongqian",
+    "TreasureName": "开元通宝",
+    "Rarity": "凡品",
+    "RarityWeight": 0.8,
+    "BaseProb": 0.12,
+    "Description": "常见宝物"
+  },
+  {
+    "Tier": 4,
+    "TreasureID": "T_RedWoodenChest",
+    "TreasureName": "赤木宝箱",
+    "Rarity": "下品",
+    "RarityWeight": 1.0,
+    "BaseProb": 0.12,
+    "Description": "下品宝物"
+  },
+  {
+    "Tier": 4,
+    "TreasureID": "T_GoldSteelChest",
+    "TreasureName": "精钢宝箱",
+    "Rarity": "中品",
+    "RarityWeight": 0.8,
+    "BaseProb": 0.1,
+    "Description": "中品宝物"
+  },
+  {
+    "Tier": 4,
+    "TreasureID": "T_JadeDivineSword",
+    "TreasureName": "玉神剑",
+    "Rarity": "中品",
+    "RarityWeight": 0.8,
+    "BaseProb": 0.1,
+    "Description": "中品宝物"
+  },
+  {
+    "Tier": 4,
+    "TreasureID": "T_BoneCarvedBox",
+    "TreasureName": "骨雕盒",
+    "Rarity": "上品",
+    "RarityWeight": 0.4,
+    "BaseProb": 0.06,
+    "Description": "上品宝物"
+  },
+  {
+    "Tier": 4,
+    "TreasureID": "T_StarAltar",
+    "TreasureName": "星辰祭坛",
+    "Rarity": "极品",
+    "RarityWeight": 0.15,
+    "BaseProb": 0.03,
+    "Description": "极品宝物-稀有"
+  },
+  {
+    "Tier": 5,
+    "TreasureID": "T_RedWoodenChest",
+    "TreasureName": "赤木宝箱",
+    "Rarity": "下品",
+    "RarityWeight": 1.0,
+    "BaseProb": 0.12,
+    "Description": "下品宝物"
+  },
+  {
+    "Tier": 5,
+    "TreasureID": "T_AncientCoinChain",
+    "TreasureName": "古币链",
+    "Rarity": "下品",
+    "RarityWeight": 1.0,
+    "BaseProb": 0.12,
+    "Description": "下品宝物"
+  },
+  {
+    "Tier": 5,
+    "TreasureID": "T_DarkNightTwinBlades",
+    "TreasureName": "暗夜双刃",
+    "Rarity": "中品",
+    "RarityWeight": 0.8,
+    "BaseProb": 0.1,
+    "Description": "中品宝物"
+  },
+  {
+    "Tier": 5,
+    "TreasureID": "T_LotusTalisman",
+    "TreasureName": "莲花符",
+    "Rarity": "中品",
+    "RarityWeight": 0.8,
+    "BaseProb": 0.1,
+    "Description": "中品宝物"
+  },
+  {
+    "Tier": 5,
+    "TreasureID": "T_MysticalIceTablet",
+    "TreasureName": "玄冰石碑",
+    "Rarity": "上品",
+    "RarityWeight": 0.5,
+    "BaseProb": 0.08,
+    "Description": "上品宝物"
+  },
+  {
+    "Tier": 6,
+    "TreasureID": "T_ShadowBlade",
+    "TreasureName": "影刃",
+    "Rarity": "中品",
+    "RarityWeight": 1.0,
+    "BaseProb": 0.12,
+    "Description": "中品宝物"
+  },
+  {
+    "Tier": 6,
+    "TreasureID": "T_SoulSuppressingHammer",
+    "TreasureName": "镇魂锤",
+    "Rarity": "中品",
+    "RarityWeight": 1.0,
+    "BaseProb": 0.13,
+    "Description": "中品宝物"
+  },
+  {
+    "Tier": 6,
+    "TreasureID": "T_DragonScrollGold",
+    "TreasureName": "金龙卷轴",
+    "Rarity": "上品",
+    "RarityWeight": 0.8,
+    "BaseProb": 0.13,
+    "Description": "上品宝物"
+  },
+  {
+    "Tier": 6,
+    "TreasureID": "T_MandarinDuckRings",
+    "TreasureName": "鸳鸯环",
+    "Rarity": "上品",
+    "RarityWeight": 0.6,
+    "BaseProb": 0.08,
+    "Description": "上品宝物"
+  },
+  {
+    "Tier": 6,
+    "TreasureID": "T_JadeFortuneBag",
+    "TreasureName": "玉福袋",
+    "Rarity": "极品",
+    "RarityWeight": 0.3,
+    "BaseProb": 0.09,
+    "Description": "极品宝物"
+  },
+  {
+    "Tier": 6,
+    "TreasureID": "T_AzureSeaScale",
+    "TreasureName": "碧海青鳞",
+    "Rarity": "极品",
+    "RarityWeight": 0.08,
+    "BaseProb": 0.005,
+    "Description": "极品宝物-极度稀有"
+  }
+]

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54c8a70dfdb9d4d1c954981da11f30da, type: 3}
+  m_Name: "\u94B0\u94C1\u53CC\u80A1\u5251"
+  m_EditorClassIdentifier: 
+  Treasure_ID: T_SupremeTrident
+  treasureName: "\u94B0\u94C1\u53CC\u80A1\u5251"
+  Shape:
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}
+  - {x: 0, y: 1}
+  PartSprites:
+  - {fileID: 21300000, guid: 465de25655bbeb344ae1ab5aaef5146c, type: 3}
+  - {fileID: 21300000, guid: 597e2ddb7e0dbdb4e933d89742281859, type: 3}
+  - {fileID: 21300000, guid: b0647663ba9d64e46bbd7ae346877bb8, type: 3}
+  FullSprite: {fileID: 21300000, guid: 9c5897186e1457b43819741175da5801, type: 3}
+  IsInLand: 0
+  IsInInventory: 0
+  PassiveIncome: 35
+  Rarity: 3
+  Level: 1
+  Description: 
+  BaseValue: 495

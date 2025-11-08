@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2867b941e3d13ff4fb911656b0e62569, type: 3}
+  m_Name: "Land_3_1_QSXK_\u9752\u77F3\u5DF7\u53E3"
+  m_EditorClassIdentifier: 
+  landName: "\u9752\u77F3\u5DF7\u53E3"
+  landID: Land_3_1_QSXK
+  landIcon: {fileID: 0}
+  landBackground: {fileID: 0}
+  rows: 10
+  cols: 10
+  landUnitGridCells: []
+  price: 5000
+  _ingotPrice: 50000
+  minObjectCount: 22
+  maxObjectCount: 22
+  treasureDrops:
+  - treasureID: T_JadeDivineSword
+    treasure: {fileID: 0}
+    probability: 0.075
+  - treasureID: T_GoldenScepter
+    treasure: {fileID: 0}
+    probability: 0.07
+  - treasureID: T_SoulSuppressingHammer
+    treasure: {fileID: 0}
+    probability: 0.065
+  - treasureID: T_DragonScrollGold
+    treasure: {fileID: 0}
+    probability: 0.062
+  - treasureID: T_PhoenixFeatherSword
+    treasure: {fileID: 0}
+    probability: 0.058
+  - treasureID: T_FrostDivineHalberd
+    treasure: {fileID: 0}
+    probability: 0.055
+  - treasureID: T_JadeBoneStaff
+    treasure: {fileID: 0}
+    probability: 0.052
+  - treasureID: T_CinnabarTreasureBox
+    treasure: {fileID: 0}
+    probability: 0.048
+  - treasureID: T_VermilionBirdStaff
+    treasure: {fileID: 0}
+    probability: 0.045
+  - treasureID: T_DragonSoulScimitar
+    treasure: {fileID: 0}
+    probability: 0.042
+  - treasureID: T_StarAltar
+    treasure: {fileID: 0}
+    probability: 0.038
+  - treasureID: T_AzureSeaScale
+    treasure: {fileID: 0}
+    probability: 0.032
+  - treasureID: T_FangTianHuaJi
+    treasure: {fileID: 0}
+    probability: 0.03
+  - treasureID: T_PurpleFlameStone
+    treasure: {fileID: 0}
+    probability: 0.025
+  - treasureID: T_GoldenDragonSeal
+    treasure: {fileID: 0}
+    probability: 0.02
+  - treasureID: T_DragonSword
+    treasure: {fileID: 0}
+    probability: 0.013
+  itemDrops:
+  - itemID: 1
+    probability: 0.030484
+    itemName: 
+    itemRarity: 
+  - itemID: 14
+    probability: 0.034839
+    itemName: 
+    itemRarity: 
+  - itemID: 13
+    probability: 0.030484
+    itemName: 
+    itemRarity: 
+  - itemID: 15
+    probability: 0.030484
+    itemName: 
+    itemRarity: 
+  - itemID: 26
+    probability: 0.026129
+    itemName: 
+    itemRarity: 
+  - itemID: 27
+    probability: 0.026129
+    itemName: 
+    itemRarity: 
+  - itemID: 21
+    probability: 0.021774
+    itemName: 
+    itemRarity: 
+  - itemID: 43
+    probability: 0.021774
+    itemName: 
+    itemRarity: 
+  - itemID: 16
+    probability: 0.026129
+    itemName: 
+    itemRarity: 
+  - itemID: 32
+    probability: 0.021774
+    itemName: 
+    itemRarity: 
+  description: "\u9752\u77F3\u94FA\u5C31\u7684\u5DF7\u9053\u901A\u5411\u8D22\u5BCC\u4E4B\u8DEF"
+  useCustomLevelConfig: 0
+  baseExpPerDig: 3
+  maxLevel: 10
+  levelDataList: []

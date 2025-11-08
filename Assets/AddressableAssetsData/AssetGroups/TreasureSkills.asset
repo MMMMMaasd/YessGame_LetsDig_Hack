@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: TreasureSkills
+  m_EditorClassIdentifier: 
+  m_GroupName: TreasureSkills
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 776fbc0138ce94894868baa6a06d0862
+  m_SerializeEntries:
+  - m_GUID: 18d71968ee8bf4678a43d2c31f1a8cfb
+    m_Address: skill_bingzhou_langqi
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 39cf39cd7ac9741d1828f95f5991c596
+    m_Address: skill_fangtian_shenwei
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: fc6858f9946e140c0ae74b825c32b1df
+    m_Address: skill_hulao_zhan
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 30c23b3fffdc741c29afa8fc4e13617a
+    m_Address: skill_tianxia_wushuang
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 1c8cadfb13c364a7883466b4253bb24c
+    m_Address: skill_yuanmen_sheji
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cee42f24a2372490599724ab9344d0c8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 9ff1885fa6e3e458fbd18963ae1b3811, type: 2}
+    - {fileID: 11400000, guid: c5c7a67fae8924d7a99fb6299ba8714f, type: 2}

@@ -1,0 +1,1073 @@
+[
+  {
+    "Category": "Growth",
+    "ParamKey": "g_price",
+    "ParamValue": 0.28,
+    "Description": "地块价格增长率",
+    "Formula": "Price(n) = P0 * (1+g_price)^(n-1) * chapterMultiplier[c]"
+  },
+  {
+    "Category": "Growth",
+    "ParamKey": "g_exp",
+    "ParamValue": 0.22,
+    "Description": "地块经验增长率",
+    "Formula": "RequiredExp(L) = E0 * (1+g_exp)^(L-1)"
+  },
+  {
+    "Category": "Growth",
+    "ParamKey": "g_enemy",
+    "ParamValue": 0.35,
+    "Description": "敌方身价增长率",
+    "Formula": "EnemyNetWorth(k) = W0 * (1+g_enemy)^(k-1) * chapterMultiplier[c]"
+  },
+  {
+    "Category": "Growth",
+    "ParamKey": "g_merit",
+    "ParamValue": 0.42,
+    "Description": "官爵功德增长率",
+    "Formula": "Merit(r) = M0 * (1+g_merit)^(r-1)"
+  },
+  {
+    "Category": "Growth",
+    "ParamKey": "g_base",
+    "ParamValue": 0.55,
+    "Description": "宝物基础身价增长率",
+    "Formula": "BaseValue(r) = B0 * (1+g_base)^rankIndex(r)"
+  },
+  {
+    "Category": "Base",
+    "ParamKey": "P0",
+    "ParamValue": 0.0,
+    "Description": "地块基础价格（首个免费）",
+    "Formula": null
+  },
+  {
+    "Category": "Base",
+    "ParamKey": "E0",
+    "ParamValue": 30.0,
+    "Description": "地块经验基础值",
+    "Formula": null
+  },
+  {
+    "Category": "Base",
+    "ParamKey": "W0",
+    "ParamValue": 100.0,
+    "Description": "副本敌方基础身价",
+    "Formula": null
+  },
+  {
+    "Category": "Base",
+    "ParamKey": "M0",
+    "ParamValue": 800.0,
+    "Description": "官爵基础功德需求",
+    "Formula": null
+  },
+  {
+    "Category": "Base",
+    "ParamKey": "B0",
+    "ParamValue": 50.0,
+    "Description": "宝物基础身价",
+    "Formula": null
+  },
+  {
+    "Category": "Curve",
+    "ParamKey": "alpha",
+    "ParamValue": 1.35,
+    "Description": "地块经验曲线强度",
+    "Formula": null
+  },
+  {
+    "Category": "Curve",
+    "ParamKey": "gamma",
+    "ParamValue": 1.25,
+    "Description": "宝物等级增量曲线强度",
+    "Formula": null
+  },
+  {
+    "Category": "Curve",
+    "ParamKey": "k",
+    "ParamValue": 0.35,
+    "Description": "地块等级加成平滑系数",
+    "Formula": null
+  },
+  {
+    "Category": "Curve",
+    "ParamKey": "b_max",
+    "ParamValue": 0.1,
+    "Description": "地块等级最大加成",
+    "Formula": null
+  },
+  {
+    "Category": "Coefficient",
+    "ParamKey": "kQualityValue",
+    "ParamValue": 0.65,
+    "Description": "品质价值定价系数",
+    "Formula": null
+  },
+  {
+    "Category": "Coefficient",
+    "ParamKey": "kStamina",
+    "ParamValue": 0.75,
+    "Description": "体力价值定价系数",
+    "Formula": null
+  },
+  {
+    "Category": "Coefficient",
+    "ParamKey": "rho",
+    "ParamValue": 0.15,
+    "Description": "宝物收益转化率",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T1",
+    "ParamValue": 0.15,
+    "Description": "1档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T2",
+    "ParamValue": 0.25,
+    "Description": "2档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T3",
+    "ParamValue": 0.35,
+    "Description": "3档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T4",
+    "ParamValue": 0.45,
+    "Description": "4档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T5",
+    "ParamValue": 0.52,
+    "Description": "5档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Share",
+    "ParamKey": "treasureShare_T6",
+    "ParamValue": 0.56,
+    "Description": "6档地块宝物目标份额",
+    "Formula": null
+  },
+  {
+    "Category": "Chapter",
+    "ParamKey": "chapterMultiplier_1",
+    "ParamValue": 1.0,
+    "Description": "第1章倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Chapter",
+    "ParamKey": "chapterMultiplier_2",
+    "ParamValue": 1.8,
+    "Description": "第2章倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Chapter",
+    "ParamKey": "chapterMultiplier_3",
+    "ParamValue": 3.5,
+    "Description": "第3章倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Chapter",
+    "ParamKey": "chapterMultiplier_4",
+    "ParamValue": 7.0,
+    "Description": "第4章倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Chapter",
+    "ParamKey": "chapterMultiplier_5",
+    "ParamValue": 15.0,
+    "Description": "第5章倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T1",
+    "ParamValue": 1.0,
+    "Description": "1档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T1",
+    "ParamValue": 2.0,
+    "Description": "1档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T2",
+    "ParamValue": 1.0,
+    "Description": "2档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T2",
+    "ParamValue": 2.0,
+    "Description": "2档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T3",
+    "ParamValue": 1.0,
+    "Description": "3档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T3",
+    "ParamValue": 3.0,
+    "Description": "3档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T4",
+    "ParamValue": 2.0,
+    "Description": "4档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T4",
+    "ParamValue": 3.0,
+    "Description": "4档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T5",
+    "ParamValue": 2.0,
+    "Description": "5档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T5",
+    "ParamValue": 4.0,
+    "Description": "5档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "minObjectCount_T6",
+    "ParamValue": 2.0,
+    "Description": "6档地块最小对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Object",
+    "ParamKey": "maxObjectCount_T6",
+    "ParamValue": 4.0,
+    "Description": "6档地块最大对象数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "dailyPlayTime_min",
+    "ParamValue": 20.0,
+    "Description": "目标最小日游戏时长(分钟)",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "firstPassRate",
+    "ParamValue": 0.65,
+    "Description": "目标首次通过率",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "rankUpDays_early",
+    "ParamValue": 2.0,
+    "Description": "前期升官目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "rankUpDays_mid",
+    "ParamValue": 4.0,
+    "Description": "中期升官目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "rankUpDays_late",
+    "ParamValue": 7.0,
+    "Description": "后期升官目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "landBuyDays_early",
+    "ParamValue": 1.0,
+    "Description": "前期买地目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "landBuyDays_mid",
+    "ParamValue": 2.0,
+    "Description": "中期买地目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Target",
+    "ParamKey": "landBuyDays_late",
+    "ParamValue": 3.0,
+    "Description": "后期买地目标天数",
+    "Formula": null
+  },
+  {
+    "Category": "Economy",
+    "ParamKey": "inflationControl",
+    "ParamValue": 0.95,
+    "Description": "通胀控制系数（产出=消耗*系数）",
+    "Formula": null
+  },
+  {
+    "Category": "Event",
+    "ParamKey": "eventDropMultiplier",
+    "ParamValue": 1.0,
+    "Description": "活动掉落倍率",
+    "Formula": null
+  },
+  {
+    "Category": "Event",
+    "ParamKey": "boxRateMultiplier",
+    "ParamValue": 1.0,
+    "Description": "宝箱概率倍率",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "rarity_凡品",
+    "ParamValue": 1.0,
+    "Description": "凡品稀有度升级成本系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "rarity_下品",
+    "ParamValue": 1.5,
+    "Description": "下品稀有度升级成本系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "rarity_中品",
+    "ParamValue": 2.0,
+    "Description": "中品稀有度升级成本系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "rarity_上品",
+    "ParamValue": 3.0,
+    "Description": "上品稀有度升级成本系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "rarity_极品",
+    "ParamValue": 4.5,
+    "Description": "极品稀有度升级成本系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "rarity_仙品",
+    "ParamValue": 6.5,
+    "Description": "仙品稀有度升级成本系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "rarity_完美",
+    "ParamValue": 9.0,
+    "Description": "完美稀有度升级成本系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "rarity_先天",
+    "ParamValue": 13.0,
+    "Description": "先天稀有度升级成本系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "rarity_至宝",
+    "ParamValue": 19.0,
+    "Description": "至宝稀有度升级成本系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level1_10_base",
+    "ParamValue": 1.0,
+    "Description": "1-10级基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level1_10_rate",
+    "ParamValue": 0.2,
+    "Description": "1-10级线性增长率",
+    "Formula": "cost = base + (level-1) * rate"
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level11_50_base",
+    "ParamValue": 2.0,
+    "Description": "11-50级基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level11_50_exp",
+    "ParamValue": 1.05,
+    "Description": "11-50级指数",
+    "Formula": "cost = base + (level-10)^exp"
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level51_100_base",
+    "ParamValue": 50.0,
+    "Description": "51-100级基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level51_100_exp",
+    "ParamValue": 1.08,
+    "Description": "51-100级指数",
+    "Formula": "cost = base + (level-50)^exp"
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level101_200_base",
+    "ParamValue": 150.0,
+    "Description": "101-200级基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level101_200_exp",
+    "ParamValue": 1.12,
+    "Description": "101-200级指数",
+    "Formula": "cost = base + (level-100)^exp"
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level201_300_base",
+    "ParamValue": 800.0,
+    "Description": "201-300级基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level201_300_exp",
+    "ParamValue": 1.15,
+    "Description": "201-300级指数",
+    "Formula": "cost = base + (level-200)^exp"
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level301_500_base",
+    "ParamValue": 5000.0,
+    "Description": "301-500级基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureUpgrade",
+    "ParamKey": "level301_500_exp",
+    "ParamValue": 1.18,
+    "Description": "301-500级指数",
+    "Formula": "cost = base + (level-300)^exp"
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt100_dew",
+    "ParamValue": 10.0,
+    "Description": "100级突破凝心露基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt100_pearl",
+    "ParamValue": 0.0,
+    "Description": "100级突破翠心珠基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt150_dew",
+    "ParamValue": 20.0,
+    "Description": "150级突破凝心露基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt150_pearl",
+    "ParamValue": 0.0,
+    "Description": "150级突破翠心珠基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt200_dew",
+    "ParamValue": 35.0,
+    "Description": "200级突破凝心露基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt200_pearl",
+    "ParamValue": 0.0,
+    "Description": "200级突破翠心珠基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt250_dew",
+    "ParamValue": 60.0,
+    "Description": "250级突破凝心露基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt250_pearl",
+    "ParamValue": 10.0,
+    "Description": "250级突破翠心珠基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt300_dew",
+    "ParamValue": 100.0,
+    "Description": "300级突破凝心露基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt300_pearl",
+    "ParamValue": 20.0,
+    "Description": "300级突破翠心珠基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt350_dew",
+    "ParamValue": 160.0,
+    "Description": "350级突破凝心露基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt350_pearl",
+    "ParamValue": 35.0,
+    "Description": "350级突破翠心珠基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt400_dew",
+    "ParamValue": 250.0,
+    "Description": "400级突破凝心露基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt400_pearl",
+    "ParamValue": 60.0,
+    "Description": "400级突破翠心珠基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt450_dew",
+    "ParamValue": 380.0,
+    "Description": "450级突破凝心露基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureBreakthrough",
+    "ParamKey": "bt450_pearl",
+    "ParamValue": 100.0,
+    "Description": "450级突破翠心珠基础成本",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueFormula_levelWeight",
+    "ParamValue": 1.0,
+    "Description": "价值公式-等级权重",
+    "Formula": "Value = Level * Quality * Star * RarityMultiplier"
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueFormula_qualityWeight",
+    "ParamValue": 1.0,
+    "Description": "价值公式-品质权重",
+    "Formula": "简化公式，品质权重为1"
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueFormula_starWeight",
+    "ParamValue": 1.0,
+    "Description": "价值公式-星级权重",
+    "Formula": "简化公式，星级权重为1"
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueRarity_凡品",
+    "ParamValue": 1.0,
+    "Description": "凡品价值系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueRarity_下品",
+    "ParamValue": 1.2,
+    "Description": "下品价值系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueRarity_中品",
+    "ParamValue": 1.5,
+    "Description": "中品价值系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueRarity_上品",
+    "ParamValue": 2.0,
+    "Description": "上品价值系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueRarity_极品",
+    "ParamValue": 3.0,
+    "Description": "极品价值系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueRarity_仙品",
+    "ParamValue": 5.0,
+    "Description": "仙品价值系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueRarity_完美",
+    "ParamValue": 8.0,
+    "Description": "完美价值系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueRarity_先天",
+    "ParamValue": 12.0,
+    "Description": "先天价值系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "valueRarity_至宝",
+    "ParamValue": 20.0,
+    "Description": "至宝价值系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureValue",
+    "ParamKey": "baseValueWeight",
+    "ParamValue": 0.1,
+    "Description": "BaseValue在身价中的权重系数",
+    "Formula": "最终身价会加上 BaseValue × 等级 × 此系数"
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeBase",
+    "ParamValue": 1.0,
+    "Description": "金币产出基础系数",
+    "Formula": "每访客金币 = BaseIncome × (1 + 等级×等级系数 + 品质×品质系数) × 稀有度系数"
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeLevelCoeff",
+    "ParamValue": 0.005,
+    "Description": "金币产出-等级系数",
+    "Formula": "缓慢增长，默认0.005"
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeQualityCoeff",
+    "ParamValue": 0.003,
+    "Description": "金币产出-品质系数",
+    "Formula": "缓慢增长，默认0.003"
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeRarity_凡品",
+    "ParamValue": 1.0,
+    "Description": "金币产出-凡品系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeRarity_下品",
+    "ParamValue": 1.1,
+    "Description": "金币产出-下品系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeRarity_中品",
+    "ParamValue": 1.2,
+    "Description": "金币产出-中品系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeRarity_上品",
+    "ParamValue": 1.4,
+    "Description": "金币产出-上品系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeRarity_极品",
+    "ParamValue": 1.7,
+    "Description": "金币产出-极品系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeRarity_仙品",
+    "ParamValue": 2.2,
+    "Description": "金币产出-仙品系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeRarity_完美",
+    "ParamValue": 3.0,
+    "Description": "金币产出-完美系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeRarity_先天",
+    "ParamValue": 4.5,
+    "Description": "金币产出-先天系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeRarity_至宝",
+    "ParamValue": 7.0,
+    "Description": "金币产出-至宝系数",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureIncome",
+    "ParamKey": "incomeStarCoeff",
+    "ParamValue": 0.15,
+    "Description": "金币产出的星级系数（星级影响最大！）",
+    "Formula": null
+  },
+  {
+    "Category": "QualitySystem",
+    "ParamKey": "essenceMultiplier_凡品",
+    "ParamValue": 1.0,
+    "Description": "淬灵髓液效率-凡品",
+    "Formula": "每个淬灵髓液增加的品质点数"
+  },
+  {
+    "Category": "QualitySystem",
+    "ParamKey": "essenceMultiplier_下品",
+    "ParamValue": 1.2,
+    "Description": "淬灵髓液效率-下品",
+    "Formula": null
+  },
+  {
+    "Category": "QualitySystem",
+    "ParamKey": "essenceMultiplier_中品",
+    "ParamValue": 1.5,
+    "Description": "淬灵髓液效率-中品",
+    "Formula": null
+  },
+  {
+    "Category": "QualitySystem",
+    "ParamKey": "essenceMultiplier_上品",
+    "ParamValue": 2.0,
+    "Description": "淬灵髓液效率-上品",
+    "Formula": null
+  },
+  {
+    "Category": "QualitySystem",
+    "ParamKey": "essenceMultiplier_极品",
+    "ParamValue": 2.5,
+    "Description": "淬灵髓液效率-极品",
+    "Formula": null
+  },
+  {
+    "Category": "QualitySystem",
+    "ParamKey": "essenceMultiplier_仙品",
+    "ParamValue": 3.5,
+    "Description": "淬灵髓液效率-仙品",
+    "Formula": null
+  },
+  {
+    "Category": "QualitySystem",
+    "ParamKey": "essenceMultiplier_完美",
+    "ParamValue": 5.0,
+    "Description": "淬灵髓液效率-完美",
+    "Formula": null
+  },
+  {
+    "Category": "QualitySystem",
+    "ParamKey": "essenceMultiplier_先天",
+    "ParamValue": 7.0,
+    "Description": "淬灵髓液效率-先天",
+    "Formula": null
+  },
+  {
+    "Category": "QualitySystem",
+    "ParamKey": "essenceMultiplier_至宝",
+    "ParamValue": 10.0,
+    "Description": "淬灵髓液效率-至宝",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_凡品_itemID",
+    "ParamValue": 51.0,
+    "Description": "凡品→下品升阶道具ID（照心铜镜）",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_凡品_cost",
+    "ParamValue": 20.0,
+    "Description": "凡品→下品需要照心铜镜数量",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_下品_itemID",
+    "ParamValue": 51.0,
+    "Description": "下品→中品升阶道具ID（照心铜镜）",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_下品_cost",
+    "ParamValue": 40.0,
+    "Description": "下品→中品需要照心铜镜数量",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_中品_itemID",
+    "ParamValue": 51.0,
+    "Description": "中品→上品升阶道具ID（照心铜镜）",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_中品_cost",
+    "ParamValue": 100.0,
+    "Description": "中品→上品需要照心铜镜数量",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_上品_itemID",
+    "ParamValue": 51.0,
+    "Description": "上品→极品升阶道具ID（照心铜镜）",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_上品_cost",
+    "ParamValue": 20.0,
+    "Description": "上品→极品需要照心铜镜数量",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_极品_itemID",
+    "ParamValue": 52.0,
+    "Description": "极品→仙品升阶道具ID（明心银镜）",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_极品_cost",
+    "ParamValue": 40.0,
+    "Description": "极品→仙品需要明心银镜数量",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_仙品_itemID",
+    "ParamValue": 53.0,
+    "Description": "仙品→完美升阶道具ID（透心金镜）",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_仙品_cost",
+    "ParamValue": 80.0,
+    "Description": "仙品→完美需要透心金镜数量",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_完美_itemID",
+    "ParamValue": 54.0,
+    "Description": "完美→先天升阶道具ID（净心玉镜）",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_完美_cost",
+    "ParamValue": 150.0,
+    "Description": "完美→先天需要净心玉镜数量",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_先天_itemID",
+    "ParamValue": 55.0,
+    "Description": "先天→至宝升阶道具ID（悟心天镜）",
+    "Formula": null
+  },
+  {
+    "Category": "TreasureRankUp",
+    "ParamKey": "rankUp_先天_cost",
+    "ParamValue": 200.0,
+    "Description": "先天→至宝需要悟心天镜数量",
+    "Formula": null
+  },
+  {
+    "Category": "AutoDig",
+    "ParamKey": "dominationThreshold",
+    "ParamValue": 80.0,
+    "Description": "统治阈值（完成度百分比）",
+    "Formula": "玩家完成度>=此值才能将地块加入自动挖掘"
+  },
+  {
+    "Category": "AutoDig",
+    "ParamKey": "simulationClicks",
+    "ParamValue": 12.0,
+    "Description": "统治模拟挖掘次数",
+    "Formula": "模拟玩家有12次挖掘机会"
+  },
+  {
+    "Category": "AutoDig",
+    "ParamKey": "coverageEfficiency",
+    "ParamValue": 0.75,
+    "Description": "覆盖效率系数",
+    "Formula": "考虑边界、重叠、实际操作等因素的综合效率"
+  },
+  {
+    "Category": "AutoDig",
+    "ParamKey": "rankGapForDomination",
+    "ParamValue": 2.0,
+    "Description": "统治判断官爵差距",
+    "Formula": "玩家官爵-地块官爵>=此值即统治（例如：官爵3可统治官爵1地块）"
+  },
+  {
+    "Category": "BatchDig",
+    "ParamKey": "batchDigMaxCount",
+    "ParamValue": 0.0,
+    "Description": "一键开启单次最大数量",
+    "Formula": "单次批量开启的最大地块数量（0或负数=不限制）"
+  },
+  {
+    "Category": "GoldSystem",
+    "ParamKey": "goldToEssenceCost",
+    "ParamValue": 100.0,
+    "Description": "金币兑换淬心髓液单价",
+    "Formula": "凝练系统：100金币=1个下品淬心髓液"
+  },
+  {
+    "Category": "GoldSystem",
+    "ParamKey": "goldToLandDeedCost",
+    "ParamValue": 1500.0,
+    "Description": "金币兑换地契单价",
+    "Formula": "土地神系统：1500金币=1个地契"
+  },
+  {
+    "Category": "GoldSystem",
+    "ParamKey": "essenceItemID",
+    "ParamValue": 43.0,
+    "Description": "淬心髓液物品ID",
+    "Formula": "下品淬心髓液的ItemID"
+  },
+  {
+    "Category": "GoldSystem",
+    "ParamKey": "landDeedItemID",
+    "ParamValue": 1.0,
+    "Description": "地契物品ID",
+    "Formula": "地契的ItemID"
+  },
+  {
+    "Category": "YardVisitor",
+    "ParamKey": "baseMaxVisitors",
+    "ParamValue": 5.0,
+    "Description": "基础访客上限",
+    "Formula": "MaxVisitors = base + floor(attraction / perVisitorAttraction)"
+  },
+  {
+    "Category": "YardVisitor",
+    "ParamKey": "attractionPerVisitor",
+    "ParamValue": 2.0,
+    "Description": "每增加1访客需要的吸引力（改为2，提升更快）",
+    "Formula": "每2吸引力+1访客上限"
+  },
+  {
+    "Category": "YardVisitor",
+    "ParamKey": "baseSpawnInterval",
+    "ParamValue": 5.0,
+    "Description": "Spawn基础间隔(秒)",
+    "Formula": "SpawnInterval = max(min, base * (1 - attr * coeff))"
+  },
+  {
+    "Category": "YardVisitor",
+    "ParamKey": "minSpawnInterval",
+    "ParamValue": 1.0,
+    "Description": "Spawn最小间隔(秒)",
+    "Formula": null
+  },
+  {
+    "Category": "YardVisitor",
+    "ParamKey": "attractionIntervalCoeff",
+    "ParamValue": 0.002,
+    "Description": "吸引力对Spawn间隔的影响系数",
+    "Formula": "每点吸引力减少0.2%间隔"
+  }
+]

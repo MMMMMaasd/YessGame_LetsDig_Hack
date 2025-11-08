@@ -1,0 +1,178 @@
+[
+  {
+    "ID": 1,
+    "RarityName": "凡品",
+    "RarityType": "Treasure",
+    "Coefficient": -2,
+    "ColorHex": "#CCCCCC",
+    "Description": "宝物-凡品稀有度系数"
+  },
+  {
+    "ID": 2,
+    "RarityName": "下品",
+    "RarityType": "Treasure",
+    "Coefficient": -1,
+    "ColorHex": "#FFFFFF",
+    "Description": "宝物-下品稀有度系数"
+  },
+  {
+    "ID": 3,
+    "RarityName": "中品",
+    "RarityType": "Treasure",
+    "Coefficient": 0,
+    "ColorHex": "#00FF00",
+    "Description": "宝物-中品稀有度系数"
+  },
+  {
+    "ID": 4,
+    "RarityName": "上品",
+    "RarityType": "Treasure",
+    "Coefficient": 1,
+    "ColorHex": "#0099FF",
+    "Description": "宝物-上品稀有度系数"
+  },
+  {
+    "ID": 5,
+    "RarityName": "极品",
+    "RarityType": "Treasure",
+    "Coefficient": 2,
+    "ColorHex": "#AA00FF",
+    "Description": "宝物-极品稀有度系数"
+  },
+  {
+    "ID": 6,
+    "RarityName": "仙品",
+    "RarityType": "Treasure",
+    "Coefficient": 3,
+    "ColorHex": "#FF00FF",
+    "Description": "宝物-仙品稀有度系数"
+  },
+  {
+    "ID": 7,
+    "RarityName": "完美",
+    "RarityType": "Treasure",
+    "Coefficient": 4,
+    "ColorHex": "#FFD700",
+    "Description": "宝物-完美稀有度系数"
+  },
+  {
+    "ID": 8,
+    "RarityName": "先天",
+    "RarityType": "Treasure",
+    "Coefficient": 5,
+    "ColorHex": "#FF6600",
+    "Description": "宝物-先天稀有度系数"
+  },
+  {
+    "ID": 9,
+    "RarityName": "至宝",
+    "RarityType": "Treasure",
+    "Coefficient": 6,
+    "ColorHex": "#FF0000",
+    "Description": "宝物-至宝稀有度系数"
+  },
+  {
+    "ID": 10,
+    "RarityName": "Common",
+    "RarityType": "Item",
+    "Coefficient": -4,
+    "ColorHex": "#CCCCCC",
+    "Description": "物品-普通稀有度系数"
+  },
+  {
+    "ID": 11,
+    "RarityName": "Rare",
+    "RarityType": "Item",
+    "Coefficient": -3,
+    "ColorHex": "#00FF00",
+    "Description": "物品-稀有稀有度系数"
+  },
+  {
+    "ID": 12,
+    "RarityName": "Epic",
+    "RarityType": "Item",
+    "Coefficient": -2,
+    "ColorHex": "#AA00FF",
+    "Description": "物品-史诗稀有度系数"
+  },
+  {
+    "ID": 13,
+    "RarityName": "Legendary",
+    "RarityType": "Item",
+    "Coefficient": 1,
+    "ColorHex": "#FFD700",
+    "Description": "物品-传说稀有度系数"
+  },
+  {
+    "ID": 14,
+    "RarityName": "Mythic",
+    "RarityType": "Item",
+    "Coefficient": 2,
+    "ColorHex": "#FF0000",
+    "Description": "物品-无双稀有度系数"
+  },
+  {
+    "ID": 15,
+    "RarityName": "凡品",
+    "RarityType": "Land",
+    "Coefficient": -2,
+    "ColorHex": "#8B7355",
+    "Description": "地块-凡品稀有度（初章土地）"
+  },
+  {
+    "ID": 16,
+    "RarityName": "下品",
+    "RarityType": "Land",
+    "Coefficient": -1,
+    "ColorHex": "#A0A0A0",
+    "Description": "地块-下品稀有度（石墟之地）"
+  },
+  {
+    "ID": 17,
+    "RarityName": "中品",
+    "RarityType": "Land",
+    "Coefficient": 0,
+    "ColorHex": "#B8860B",
+    "Description": "地块-中品稀有度（铜器之地）"
+  },
+  {
+    "ID": 18,
+    "RarityName": "上品",
+    "RarityType": "Land",
+    "Coefficient": 1,
+    "ColorHex": "#C0C0C0",
+    "Description": "地块-上品稀有度（银阁之地）"
+  },
+  {
+    "ID": 19,
+    "RarityName": "极品",
+    "RarityType": "Land",
+    "Coefficient": 2,
+    "ColorHex": "#FFD700",
+    "Description": "地块-极品稀有度（黄金之地）"
+  },
+  {
+    "ID": 20,
+    "RarityName": "仙品",
+    "RarityType": "Land",
+    "Coefficient": 3,
+    "ColorHex": "#00CED1",
+    "Description": "地块-仙品稀有度（琉璃之地）"
+  },
+  {
+    "ID": 21,
+    "RarityName": "完美",
+    "RarityType": "Land",
+    "Coefficient": 4,
+    "ColorHex": "#9370DB",
+    "Description": "地块-完美稀有度（龙纹之地）"
+  },
+  {
+    "ID": 22,
+    "RarityName": "先天",
+    "RarityType": "Land",
+    "Coefficient": 5,
+    "ColorHex": "#FF69B4",
+    "Description": "地块-先天稀有度（仙境之地）"
+  }
+]

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a3e5fb91e16103409a76de94b96d0aa, type: 3}
+  m_Name: LandUnit_4_Rockpink
+  m_EditorClassIdentifier: 
+  unitName: "\u7C89\u77F3\u5757"
+  unitID: unit_rockpink
+  unitIcon: {fileID: 21300000, guid: 26f34ee6295b8ab489751f8f9bb3ff09, type: 3}
+  layerCount: 4
+  layerSprites:
+  - {fileID: 21300000, guid: af5cdb0d386091b4db6c4d3544845af5, type: 3}
+  - {fileID: 21300000, guid: 75e62f948a36c4048b5642316f9fa7c9, type: 3}
+  - {fileID: 21300000, guid: 26f34ee6295b8ab489751f8f9bb3ff09, type: 3}
+  - {fileID: 21300000, guid: 26f34ee6295b8ab489751f8f9bb3ff09, type: 3}
+  isDiggable: 1
+  digCost: 1
+  tintColor: {r: 1, g: 1, b: 1, a: 1}
+  useCustomScale: 0
+  customScale: {x: 1, y: 1, z: 1}
+  description: "\u5730\u5757\u5355\u5143\u63CF\u8FF0"

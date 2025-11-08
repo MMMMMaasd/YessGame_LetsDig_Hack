@@ -1,0 +1,100 @@
+[
+  {
+    "ID": 1,
+    "RarityName": "凡品",
+    "RarityType": "Treasure",
+    "Coefficient": -2,
+    "Description": "宝物-凡品稀有度系数"
+  },
+  {
+    "ID": 2,
+    "RarityName": "下品",
+    "RarityType": "Treasure",
+    "Coefficient": -1,
+    "Description": "宝物-下品稀有度系数"
+  },
+  {
+    "ID": 3,
+    "RarityName": "中品",
+    "RarityType": "Treasure",
+    "Coefficient": 0,
+    "Description": "宝物-中品稀有度系数"
+  },
+  {
+    "ID": 4,
+    "RarityName": "上品",
+    "RarityType": "Treasure",
+    "Coefficient": 1,
+    "Description": "宝物-上品稀有度系数"
+  },
+  {
+    "ID": 5,
+    "RarityName": "极品",
+    "RarityType": "Treasure",
+    "Coefficient": 2,
+    "Description": "宝物-极品稀有度系数"
+  },
+  {
+    "ID": 6,
+    "RarityName": "仙品",
+    "RarityType": "Treasure",
+    "Coefficient": 3,
+    "Description": "宝物-仙品稀有度系数"
+  },
+  {
+    "ID": 7,
+    "RarityName": "完美",
+    "RarityType": "Treasure",
+    "Coefficient": 4,
+    "Description": "宝物-完美稀有度系数"
+  },
+  {
+    "ID": 8,
+    "RarityName": "先天",
+    "RarityType": "Treasure",
+    "Coefficient": 5,
+    "Description": "宝物-先天稀有度系数"
+  },
+  {
+    "ID": 9,
+    "RarityName": "至宝",
+    "RarityType": "Treasure",
+    "Coefficient": 6,
+    "Description": "宝物-至宝稀有度系数"
+  },
+  {
+    "ID": 10,
+    "RarityName": "Common",
+    "RarityType": "Item",
+    "Coefficient": -4,
+    "Description": "物品-普通稀有度系数"
+  },
+  {
+    "ID": 11,
+    "RarityName": "Rare",
+    "RarityType": "Item",
+    "Coefficient": -3,
+    "Description": "物品-稀有稀有度系数"
+  },
+  {
+    "ID": 12,
+    "RarityName": "Epic",
+    "RarityType": "Item",
+    "Coefficient": -2,
+    "Description": "物品-史诗稀有度系数"
+  },
+  {
+    "ID": 13,
+    "RarityName": "Legendary",
+    "RarityType": "Item",
+    "Coefficient": 1,
+    "Description": "物品-传说稀有度系数"
+  },
+  {
+    "ID": 14,
+    "RarityName": "Mythic",
+    "RarityType": "Item",
+    "Coefficient": 2,
+    "Description": "物品-无双稀有度系数"
+  }
+]

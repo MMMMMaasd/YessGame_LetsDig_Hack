@@ -1,0 +1,222 @@
+[
+  {
+    "ID": 6001,
+    "Name": "FirstDig",
+    "DisplayName": "初次挖掘",
+    "Description": "进行第一次挖掘",
+    "Type": "Tutorial",
+    "TargetType": "Dig",
+    "TargetID": 0,
+    "TargetAmount": 1,
+    "RewardGold": 100,
+    "RewardDiamond": 0,
+    "RewardItems": [
+      {
+        "ItemID": 3,
+        "Amount": 10
+      }
+    ],
+    "UnlockLevel": 1,
+    "PrerequisiteQuest": 0,
+    "IsRepeatable": false,
+    "CooldownHours": 0
+  },
+  {
+    "ID": 6002,
+    "Name": "Collect100Gold",
+    "DisplayName": "收集100金币",
+    "Description": "收集100枚金币",
+    "Type": "Daily",
+    "TargetType": "CollectResource",
+    "TargetID": 1,
+    "TargetAmount": 100,
+    "RewardGold": 50,
+    "RewardDiamond": 1,
+    "RewardItems": [
+      {
+        "ItemID": 4,
+        "Amount": 5
+      }
+    ],
+    "UnlockLevel": 2,
+    "PrerequisiteQuest": 6001,
+    "IsRepeatable": true,
+    "CooldownHours": 24
+  },
+  {
+    "ID": 6003,
+    "Name": "BuildFirstMine",
+    "DisplayName": "建造第一个金矿",
+    "Description": "建造你的第一个金矿",
+    "Type": "Tutorial",
+    "TargetType": "BuildBuilding",
+    "TargetID": 1001,
+    "TargetAmount": 1,
+    "RewardGold": 200,
+    "RewardDiamond": 0,
+    "RewardItems": [
+      {
+        "ItemID": 7,
+        "Amount": 50
+      }
+    ],
+    "UnlockLevel": 1,
+    "PrerequisiteQuest": 6001,
+    "IsRepeatable": false,
+    "CooldownHours": 0
+  },
+  {
+    "ID": 6004,
+    "Name": "UpgradeBuilding",
+    "DisplayName": "升级建筑",
+    "Description": "将任意建筑升级到2级",
+    "Type": "Daily",
+    "TargetType": "UpgradeBuilding",
+    "TargetID": 0,
+    "TargetAmount": 1,
+    "RewardGold": 300,
+    "RewardDiamond": 2,
+    "RewardItems": [
+      {
+        "ItemID": 5,
+        "Amount": 10
+      }
+    ],
+    "UnlockLevel": 3,
+    "PrerequisiteQuest": 6003,
+    "IsRepeatable": true,
+    "CooldownHours": 24
+  },
+  {
+    "ID": 6005,
+    "Name": "EquipPickaxe",
+    "DisplayName": "装备镐子",
+    "Description": "装备一把铁镐",
+    "Type": "Tutorial",
+    "TargetType": "EquipItem",
+    "TargetID": 10002,
+    "TargetAmount": 1,
+    "RewardGold": 500,
+    "RewardDiamond": 0,
+    "RewardItems": [
+      {
+        "ItemID": 6,
+        "Amount": 5
+      }
+    ],
+    "UnlockLevel": 5,
+    "PrerequisiteQuest": 6002,
+    "IsRepeatable": false,
+    "CooldownHours": 0
+  },
+  {
+    "ID": 6006,
+    "Name": "Dig10Times",
+    "DisplayName": "挖掘10次",
+    "Description": "进行10次挖掘",
+    "Type": "Daily",
+    "TargetType": "Dig",
+    "TargetID": 0,
+    "TargetAmount": 10,
+    "RewardGold": 200,
+    "RewardDiamond": 1,
+    "RewardItems": [
+      {
+        "ItemID": 40002,
+        "Amount": 3
+      }
+    ],
+    "UnlockLevel": 3,
+    "PrerequisiteQuest": 6001,
+    "IsRepeatable": true,
+    "CooldownHours": 24
+  },
+  {
+    "ID": 6007,
+    "Name": "ReachLevel5",
+    "DisplayName": "达到5级",
+    "Description": "将玩家等级提升到5级",
+    "Type": "Achievement",
+    "TargetType": "ReachLevel",
+    "TargetID": 5,
+    "TargetAmount": 1,
+    "RewardGold": 1000,
+    "RewardDiamond": 5,
+    "RewardItems": [
+      {
+        "ItemID": 30001,
+        "Amount": 1
+      }
+    ],
+    "UnlockLevel": 1,
+    "PrerequisiteQuest": 6005,
+    "IsRepeatable": false,
+    "CooldownHours": 0
+  },
+  {
+    "ID": 6008,
+    "Name": "CollectAllResources",
+    "DisplayName": "收集所有资源",
+    "Description": "收集所有类型的基础资源各10个",
+    "Type": "Weekly",
+    "TargetType": "CollectMultipleResources",
+    "TargetID": 0,
+    "TargetAmount": 0,
+    "RewardGold": 800,
+    "RewardDiamond": 10,
+    "RewardItems": [
+      {
+        "ItemID": 30002,
+        "Amount": 1
+      }
+    ],
+    "UnlockLevel": 8,
+    "PrerequisiteQuest": 6007,
+    "IsRepeatable": true,
+    "CooldownHours": 168
+  },
+  {
+    "ID": 6009,
+    "Name": "MasterBuilder",
+    "DisplayName": "建筑大师",
+    "Description": "拥有5个不同类型的建筑",
+    "Type": "Achievement",
+    "TargetType": "OwnBuildings",
+    "TargetID": 0,
+    "TargetAmount": 5,
+    "RewardGold": 2000,
+    "RewardDiamond": 15,
+    "RewardItems": [
+      {
+        "ItemID": 20004,
+        "Amount": 1
+      }
+    ],
+    "UnlockLevel": 10,
+    "PrerequisiteQuest": 6008,
+    "IsRepeatable": false,
+    "CooldownHours": 0
+  },
+  {
+    "ID": 6010,
+    "Name": "TreasureHunter",
+    "DisplayName": "宝藏猎人",
+    "Description": "挖出50件装备",
+    "Type": "Achievement",
+    "TargetType": "DigEquipment",
+    "TargetID": 0,
+    "TargetAmount": 50,
+    "RewardGold": 5000,
+    "RewardDiamond": 25,
+    "RewardItems": [
+      {
+        "ItemID": 10004,
+        "Amount": 1
+      }
+    ],
+    "UnlockLevel": 15,
+    "PrerequisiteQuest": 6009,
+    "IsRepeatable": false,
+    "CooldownHours": 0
+  }
+]

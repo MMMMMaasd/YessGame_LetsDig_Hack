@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Audio_SFX
+  m_EditorClassIdentifier: 
+  m_GroupName: Audio_SFX
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 6492332dc9a9f410287a0c6ebcd48413
+  m_SerializeEntries:
+  - m_GUID: b7c2e638fb316d544befcb7ec9c1439a
+    m_Address: BlockBreak
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a6f60631a9d44c242ab2c3657faa0d8d
+    m_Address: UI_ButtonClick
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 8182cd3e083cfcd48b5349fbf5179c65
+    m_Address: GP_Click_Money
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 399d8cda2767ea6428142710ea6c947a
+    m_Address: GP_FindTreasureFull
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 8ae1a75fbbb1d1c4f80b40e114f43ace
+    m_Address: GP_FindTreasurePart
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 6266f31067b5ff549ab999caabd1258f
+    m_Address: ItemDiscovery
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cee42f24a2372490599724ab9344d0c8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 7b2ac0f3d295f4c358f1aea397e53178, type: 2}
+    - {fileID: 11400000, guid: 29000f9093aed45069a1dbfa2629fe68, type: 2}

@@ -1,0 +1,16 @@
+ID,ItemName,ItemID,ItemType,Amount,CostType,CostContribution,LimitType,LimitCount,IconPath,Description
+1,锄头图纸,20,Item,1,Contribution,2000,Daily,1,pickaxe_blueprint_icon,珍贵的锄头图纸
+2,锄头图纸残页,21,Item,3,Contribution,600,Daily,5,pickaxe_fragment_icon,锄头图纸碎片
+3,上品淬灵髓液,16,Item,2,Contribution,1400,Daily,3,spirit_essence_high_icon,高级宝物强化材料
+4,中品淬灵髓液,15,Item,3,Contribution,800,Daily,5,spirit_essence_mid_icon,中级宝物强化材料
+5,下品淬灵髓液,13,Item,5,Contribution,600,Daily,10,spirit_essence_low_icon,初级宝物强化材料
+6,碧海青鳞碎片,29,Item,1,Contribution,2500,Monthly,2,bihaiqlnglin_fragment_icon,极品宝物碎片
+7,极品碎片宝箱,30,Item,1,Contribution,3000,Monthly,1,mythic_fragment_box_icon,随机极品碎片
+8,大功德簿,22,Item,1,Contribution,1000,Daily,5,merit_book_large_icon,升官经验
+9,翠心珠,25,Item,1,Contribution,1800,Monthly,3,emerald_heart_pearl_icon,宝物突破材料
+10,中体力丹,27,Item,2,Contribution,1200,Daily,5,medium_stamina_pill_icon,体力恢复
+11,精炼宝石,28,Item,3,MineContribution,800,Daily,10,refined_gem_icon,矿工专属宝石
+12,矿工之铲,31,Item,1,MineContribution,2500,Daily,2,miner_shovel_icon,提高挖掘效率
+13,大体力丹,26,Item,2,MineContribution,1500,Daily,5,large_stamina_pill_icon,快速恢复体力
+14,深渊宝箱,32,Item,1,MineContribution,3500,Monthly,1,abyss_chest_icon,深渊矿藏宝箱
+15,淬火精华,33,Item,5,MineContribution,600,Daily,15,tempering_essence_icon,锻造必备材料

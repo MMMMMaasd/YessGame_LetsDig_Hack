@@ -1,0 +1,23 @@
+[
+  {
+    "ID": 1,
+    "LandID": "Land_1_1_HYTK",
+    "Rows": 5,
+    "Cols": 5,
+    "GridLayout": "unit_dirt,unit_dirt,unit_dirt,unit_dirt,unit_dirt;unit_rock,unit_dirt,unit_dirt,unit_dirt,unit_dirt;unit_dirt,unit_dirt,unit_dirt,unit_dirt,unit_dirt;unit_dirt,unit_dirt,unit_dirt,unit_dirt,unit_dirt;unit_dirt,unit_dirt,unit_dirt,unit_dirt,unit_dirt"
+  },
+  {
+    "ID": 2,
+    "LandID": "Land_1_2_SSBY",
+    "Rows": 5,
+    "Cols": 5,
+    "GridLayout": "unit_dirt,unit_rock,unit_dirt,unit_dirt,unit_dirt;unit_dirt,unit_dirt,unit_dirt,unit_rock,unit_dirt;unit_rock,unit_dirt,unit_dirt,unit_dirt,unit_dirt;unit_dirt,unit_dirt,unit_dirt,unit_dirt,unit_rock;unit_dirt,unit_dirt,unit_dirt,unit_rock,unit_dirt"
+  },
+  {
+    "ID": 3,
+    "LandID": "Land_1_3_FQKD",
+    "Rows": 5,
+    "Cols": 5,
+    "GridLayout": "unit_dirt,unit_dirt,unit_rock,unit_dirt,unit_dirt;unit_dirt,unit_rock,unit_rock,unit_rock,unit_dirt;unit_rock,unit_rock,unit_rock,unit_rock,unit_rock;unit_dirt,unit_rock,unit_rock,unit_rock,unit_dirt;unit_dirt,unit_dirt,unit_rock,unit_dirt,unit_dirt"
+  }
+]

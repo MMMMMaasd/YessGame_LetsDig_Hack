@@ -1,0 +1,42 @@
+[
+  {
+    "Layer": 1,
+    "Width": 20,
+    "Height": 20,
+    "UnitHardness": 1,
+    "DefaultUnitID": "unit_dirt",
+    "Description": "第一层-松软土壤"
+  },
+  {
+    "Layer": 2,
+    "Width": 20,
+    "Height": 20,
+    "UnitHardness": 2,
+    "DefaultUnitID": "unit_rock",
+    "Description": "第二层-普通土壤"
+  },
+  {
+    "Layer": 3,
+    "Width": 20,
+    "Height": 20,
+    "UnitHardness": 3,
+    "DefaultUnitID": "unit_fire",
+    "Description": "第三层-紧实土壤"
+  },
+  {
+    "Layer": 4,
+    "Width": 20,
+    "Height": 20,
+    "UnitHardness": 4,
+    "DefaultUnitID": "unit_rockpink",
+    "Description": "第四层-坚硬岩石"
+  },
+  {
+    "Layer": 5,
+    "Width": 20,
+    "Height": 20,
+    "UnitHardness": 5,
+    "DefaultUnitID": "unit_hardrock",
+    "Description": "第五层-硬质岩石"
+  }
+]

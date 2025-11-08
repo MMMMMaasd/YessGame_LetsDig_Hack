@@ -1,0 +1,3299 @@
+[
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 第1章：新手村 - 后院废墟",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计理念：让新手立即体验\"挖到宝物\"的快感",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 地块1-1：后院土块（免费，新手第一个地块）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计：前3次必出宝物，立即建立正反馈！",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "1",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "1001",
+    "Probability": 0.12,
+    "说明": "开元通宝（凡品宝物）"
+  },
+  {
+    "ID": "2",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "1002",
+    "Probability": 0.12,
+    "说明": "木剑（凡品宝物）"
+  },
+  {
+    "ID": "3",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "1003",
+    "Probability": 0.12,
+    "说明": "木质宝盒（凡品宝物）"
+  },
+  {
+    "ID": "4",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "1004",
+    "Probability": 0.1,
+    "说明": "枯损翼羽（凡品宝物）"
+  },
+  {
+    "ID": "5",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "1005",
+    "Probability": 0.1,
+    "说明": "碎骨配饰（凡品宝物）"
+  },
+  {
+    "ID": "6",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "1006",
+    "Probability": 0.08,
+    "说明": "败木发髻（凡品宝物）"
+  },
+  {
+    "ID": "7",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "1007",
+    "Probability": 0.06,
+    "说明": "龟壳（凡品宝物，4格大件）"
+  },
+  {
+    "ID": "8",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "1008",
+    "Probability": 0.05,
+    "说明": "六贯古钱（下品宝物！）"
+  },
+  {
+    "ID": "9",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "43",
+    "Probability": 0.1,
+    "说明": "下品淬心髓液（升级材料）"
+  },
+  {
+    "ID": "10",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "26",
+    "Probability": 0.08,
+    "说明": "小体力丹（继续挖！）"
+  },
+  {
+    "ID": "11",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "14",
+    "Probability": 0.05,
+    "说明": "功德簿（升官用）"
+  },
+  {
+    "ID": "12",
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": "21",
+    "Probability": 0.02,
+    "说明": "锄头图纸残页（稀有）"
+  },
+  {
+    "ID": "# 地块1-2：碎石边垣（1元宝）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计：引导付费，奖励更好",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "13",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "1001",
+    "Probability": 0.08,
+    "说明": "开元通宝"
+  },
+  {
+    "ID": "14",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "1002",
+    "Probability": 0.08,
+    "说明": "木剑"
+  },
+  {
+    "ID": "15",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "1003",
+    "Probability": 0.08,
+    "说明": "木质宝盒"
+  },
+  {
+    "ID": "16",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "1006",
+    "Probability": 0.08,
+    "说明": "败木发髻"
+  },
+  {
+    "ID": "17",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "1007",
+    "Probability": 0.06,
+    "说明": "龟壳"
+  },
+  {
+    "ID": "18",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "1008",
+    "Probability": 0.1,
+    "说明": "六贯古钱（下品）"
+  },
+  {
+    "ID": "19",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "1009",
+    "Probability": 0.1,
+    "说明": "兽牙（下品）"
+  },
+  {
+    "ID": "20",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "1010",
+    "Probability": 0.08,
+    "说明": "厚土剑（下品）"
+  },
+  {
+    "ID": "21",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "1012",
+    "Probability": 0.04,
+    "说明": "珍珠（下品，辅助型宝物）"
+  },
+  {
+    "ID": "22",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "43",
+    "Probability": 0.12,
+    "说明": "下品淬心髓液"
+  },
+  {
+    "ID": "23",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "26",
+    "Probability": 0.1,
+    "说明": "小体力丹"
+  },
+  {
+    "ID": "24",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "14",
+    "Probability": 0.06,
+    "说明": "功德簿"
+  },
+  {
+    "ID": "25",
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": "21",
+    "Probability": 0.02,
+    "说明": "锄头图纸残页"
+  },
+  {
+    "ID": "# 地块1-3：覆墙空地（2元宝）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计：更高概率出下品宝物",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "26",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "1008",
+    "Probability": 0.14,
+    "说明": "六贯古钱"
+  },
+  {
+    "ID": "27",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "1009",
+    "Probability": 0.14,
+    "说明": "兽牙"
+  },
+  {
+    "ID": "28",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "1010",
+    "Probability": 0.12,
+    "说明": "厚土剑"
+  },
+  {
+    "ID": "29",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "1011",
+    "Probability": 0.1,
+    "说明": "暗影利刃（下品）"
+  },
+  {
+    "ID": "30",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "1012",
+    "Probability": 0.06,
+    "说明": "珍珠（辅助）"
+  },
+  {
+    "ID": "31",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "1013",
+    "Probability": 0.06,
+    "说明": "白玉发髻（下品）"
+  },
+  {
+    "ID": "32",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "1014",
+    "Probability": 0.04,
+    "说明": "碎石阵（下品，4格）"
+  },
+  {
+    "ID": "33",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "1015",
+    "Probability": 0.04,
+    "说明": "精铁匕首（下品）"
+  },
+  {
+    "ID": "34",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "43",
+    "Probability": 0.14,
+    "说明": "下品淬心髓液"
+  },
+  {
+    "ID": "35",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "26",
+    "Probability": 0.08,
+    "说明": "小体力丹"
+  },
+  {
+    "ID": "36",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "27",
+    "Probability": 0.02,
+    "说明": "中体力丹（稀有！）"
+  },
+  {
+    "ID": "37",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "14",
+    "Probability": 0.04,
+    "说明": "功德簿"
+  },
+  {
+    "ID": "38",
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": "21",
+    "Probability": 0.02,
+    "说明": "锄头图纸残页"
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 第2章：废弃庭院 - 粉墙玉阁",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计理念：大量下品宝物，开始出现中品宝物",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 地块2-1：粉砖废墟（5元宝）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "39",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "1008",
+    "Probability": 0.1,
+    "说明": "六贯古钱"
+  },
+  {
+    "ID": "40",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "1009",
+    "Probability": 0.1,
+    "说明": "兽牙"
+  },
+  {
+    "ID": "41",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "1010",
+    "Probability": 0.1,
+    "说明": "厚土剑"
+  },
+  {
+    "ID": "42",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "1011",
+    "Probability": 0.08,
+    "说明": "暗影利刃"
+  },
+  {
+    "ID": "43",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "1013",
+    "Probability": 0.08,
+    "说明": "白玉发髻"
+  },
+  {
+    "ID": "44",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "1015",
+    "Probability": 0.08,
+    "说明": "精铁匕首"
+  },
+  {
+    "ID": "45",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "1016",
+    "Probability": 0.06,
+    "说明": "贝壳（下品，防御型）"
+  },
+  {
+    "ID": "46",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "1017",
+    "Probability": 0.06,
+    "说明": "赤木宝箱（下品）"
+  },
+  {
+    "ID": "47",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "1018",
+    "Probability": 0.04,
+    "说明": "冰晶宝石（中品！）"
+  },
+  {
+    "ID": "48",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "43",
+    "Probability": 0.12,
+    "说明": "下品淬心髓液"
+  },
+  {
+    "ID": "49",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "44",
+    "Probability": 0.04,
+    "说明": "中品淬心髓液"
+  },
+  {
+    "ID": "50",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "26",
+    "Probability": 0.06,
+    "说明": "小体力丹"
+  },
+  {
+    "ID": "51",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "27",
+    "Probability": 0.04,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "52",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "22",
+    "Probability": 0.02,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "53",
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": "21",
+    "Probability": 0.02,
+    "说明": "锄头图纸残页"
+  },
+  {
+    "ID": "# 地块2-2：粉玉阁楼（6元宝）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "54",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "1010",
+    "Probability": 0.08,
+    "说明": "厚土剑"
+  },
+  {
+    "ID": "55",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "1011",
+    "Probability": 0.08,
+    "说明": "暗影利刃"
+  },
+  {
+    "ID": "56",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "1013",
+    "Probability": 0.08,
+    "说明": "白玉发髻"
+  },
+  {
+    "ID": "57",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "1015",
+    "Probability": 0.08,
+    "说明": "精铁匕首"
+  },
+  {
+    "ID": "58",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "1016",
+    "Probability": 0.08,
+    "说明": "贝壳"
+  },
+  {
+    "ID": "59",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "1017",
+    "Probability": 0.08,
+    "说明": "赤木宝箱"
+  },
+  {
+    "ID": "60",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "1018",
+    "Probability": 0.06,
+    "说明": "冰晶宝石（中品）"
+  },
+  {
+    "ID": "61",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "1020",
+    "Probability": 0.06,
+    "说明": "玉木发髻（中品）"
+  },
+  {
+    "ID": "62",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "1021",
+    "Probability": 0.04,
+    "说明": "精木宝箱（中品）"
+  },
+  {
+    "ID": "63",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "43",
+    "Probability": 0.1,
+    "说明": "下品淬心髓液"
+  },
+  {
+    "ID": "64",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "44",
+    "Probability": 0.06,
+    "说明": "中品淬心髓液"
+  },
+  {
+    "ID": "65",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "26",
+    "Probability": 0.06,
+    "说明": "小体力丹"
+  },
+  {
+    "ID": "66",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "27",
+    "Probability": 0.06,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "67",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "22",
+    "Probability": 0.04,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "68",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "18",
+    "Probability": 0.02,
+    "说明": "淬灵宝箱（随机道具）"
+  },
+  {
+    "ID": "69",
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": "21",
+    "Probability": 0.02,
+    "说明": "锄头图纸残页"
+  },
+  {
+    "ID": "# 地块2-3：玉阁废墟（8元宝）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "70",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "1018",
+    "Probability": 0.08,
+    "说明": "冰晶宝石"
+  },
+  {
+    "ID": "71",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "1019",
+    "Probability": 0.06,
+    "说明": "玄铁双刃（中品，4格）"
+  },
+  {
+    "ID": "72",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "1020",
+    "Probability": 0.08,
+    "说明": "玉木发髻"
+  },
+  {
+    "ID": "73",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "1021",
+    "Probability": 0.08,
+    "说明": "精木宝箱"
+  },
+  {
+    "ID": "74",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "1022",
+    "Probability": 0.08,
+    "说明": "纸箓护符（中品）"
+  },
+  {
+    "ID": "75",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "1023",
+    "Probability": 0.08,
+    "说明": "翠玉钢匕（中品）"
+  },
+  {
+    "ID": "76",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "1024",
+    "Probability": 0.06,
+    "说明": "金铜发髻（中品）"
+  },
+  {
+    "ID": "77",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "1025",
+    "Probability": 0.06,
+    "说明": "铁铜铃（中品）"
+  },
+  {
+    "ID": "78",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "1026",
+    "Probability": 0.04,
+    "说明": "铜兽带钩（中品）"
+  },
+  {
+    "ID": "79",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "44",
+    "Probability": 0.12,
+    "说明": "中品淬心髓液"
+  },
+  {
+    "ID": "80",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "26",
+    "Probability": 0.04,
+    "说明": "小体力丹"
+  },
+  {
+    "ID": "81",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "27",
+    "Probability": 0.08,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "82",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "83",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "84",
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": "21",
+    "Probability": 0.04,
+    "说明": "锄头图纸残页"
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 第3章：青铜遗迹 - 青石巷坊",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计理念：中品宝物为主，开始出现上品宝物",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 地块3-1：青石巷口（25000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "85",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "1020",
+    "Probability": 0.08,
+    "说明": "玉木发髻"
+  },
+  {
+    "ID": "86",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "1021",
+    "Probability": 0.08,
+    "说明": "精木宝箱"
+  },
+  {
+    "ID": "87",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "1022",
+    "Probability": 0.08,
+    "说明": "纸箓护符"
+  },
+  {
+    "ID": "88",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "1023",
+    "Probability": 0.08,
+    "说明": "翠玉钢匕"
+  },
+  {
+    "ID": "89",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "1024",
+    "Probability": 0.08,
+    "说明": "金铜发髻"
+  },
+  {
+    "ID": "90",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "1025",
+    "Probability": 0.08,
+    "说明": "铁铜铃"
+  },
+  {
+    "ID": "91",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "1026",
+    "Probability": 0.06,
+    "说明": "铜兽带钩"
+  },
+  {
+    "ID": "92",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "1027",
+    "Probability": 0.06,
+    "说明": "银斧战戟（中品，攻击型）"
+  },
+  {
+    "ID": "93",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "1028",
+    "Probability": 0.04,
+    "说明": "青莲护符（中品）"
+  },
+  {
+    "ID": "94",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "1029",
+    "Probability": 0.04,
+    "说明": "青锋铜剑（中品，攻击型）"
+  },
+  {
+    "ID": "95",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "44",
+    "Probability": 0.12,
+    "说明": "中品淬心髓液"
+  },
+  {
+    "ID": "96",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "27",
+    "Probability": 0.08,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "97",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "22",
+    "Probability": 0.08,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "98",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "18",
+    "Probability": 0.02,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "99",
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": "21",
+    "Probability": 0.02,
+    "说明": "锄头图纸残页"
+  },
+  {
+    "ID": "# 地块3-2：青瓷作坊（30000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "100",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "1022",
+    "Probability": 0.08,
+    "说明": "纸箓护符"
+  },
+  {
+    "ID": "101",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "1023",
+    "Probability": 0.08,
+    "说明": "翠玉钢匕"
+  },
+  {
+    "ID": "102",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "1024",
+    "Probability": 0.08,
+    "说明": "金铜发髻"
+  },
+  {
+    "ID": "103",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "1025",
+    "Probability": 0.08,
+    "说明": "铁铜铃"
+  },
+  {
+    "ID": "104",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "1026",
+    "Probability": 0.08,
+    "说明": "铜兽带钩"
+  },
+  {
+    "ID": "105",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "1027",
+    "Probability": 0.06,
+    "说明": "银斧战戟"
+  },
+  {
+    "ID": "106",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "1028",
+    "Probability": 0.06,
+    "说明": "青莲护符"
+  },
+  {
+    "ID": "107",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "1029",
+    "Probability": 0.06,
+    "说明": "青锋铜剑"
+  },
+  {
+    "ID": "108",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "1030",
+    "Probability": 0.04,
+    "说明": "凤羽剑（上品！）"
+  },
+  {
+    "ID": "109",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "1031",
+    "Probability": 0.02,
+    "说明": "寒冰戟（上品，攻击型）"
+  },
+  {
+    "ID": "110",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "44",
+    "Probability": 0.12,
+    "说明": "中品淬心髓液"
+  },
+  {
+    "ID": "111",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "27",
+    "Probability": 0.08,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "112",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "22",
+    "Probability": 0.08,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "113",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "114",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "24",
+    "Probability": 0.02,
+    "说明": "凝心露（突破道具）"
+  },
+  {
+    "ID": "115",
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": "21",
+    "Probability": 0.02,
+    "说明": "锄头图纸残页"
+  },
+  {
+    "ID": "# 地块3-3：铜铸塔基（35000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "116",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "1026",
+    "Probability": 0.06,
+    "说明": "铜兽带钩"
+  },
+  {
+    "ID": "117",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "1027",
+    "Probability": 0.06,
+    "说明": "银斧战戟"
+  },
+  {
+    "ID": "118",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "1028",
+    "Probability": 0.06,
+    "说明": "青莲护符"
+  },
+  {
+    "ID": "119",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "1029",
+    "Probability": 0.06,
+    "说明": "青锋铜剑"
+  },
+  {
+    "ID": "120",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "1030",
+    "Probability": 0.08,
+    "说明": "凤羽剑（上品）"
+  },
+  {
+    "ID": "121",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "1031",
+    "Probability": 0.06,
+    "说明": "寒冰戟（上品）"
+  },
+  {
+    "ID": "122",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "1032",
+    "Probability": 0.06,
+    "说明": "晶玉带钩（上品）"
+  },
+  {
+    "ID": "123",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "1033",
+    "Probability": 0.04,
+    "说明": "朱砂宝盒（上品，4格）"
+  },
+  {
+    "ID": "124",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "1035",
+    "Probability": 0.04,
+    "说明": "秘银宝匣（上品）"
+  },
+  {
+    "ID": "125",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "1036",
+    "Probability": 0.04,
+    "说明": "紫晶宝石（上品）"
+  },
+  {
+    "ID": "126",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "44",
+    "Probability": 0.14,
+    "说明": "中品淬心髓液"
+  },
+  {
+    "ID": "127",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "27",
+    "Probability": 0.1,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "128",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "22",
+    "Probability": 0.1,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "129",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "130",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "24",
+    "Probability": 0.04,
+    "说明": "凝心露"
+  },
+  {
+    "ID": "131",
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": "21",
+    "Probability": 0.02,
+    "说明": "锄头图纸残页"
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 第4章：朱漆官邸 - 金钉秘库",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计理念：上品宝物为主，开始出现极品宝物碎片",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 地块4-1：朱漆门廊（60000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "132",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "1030",
+    "Probability": 0.08,
+    "说明": "凤羽剑"
+  },
+  {
+    "ID": "133",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "1031",
+    "Probability": 0.08,
+    "说明": "寒冰戟"
+  },
+  {
+    "ID": "134",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "1032",
+    "Probability": 0.08,
+    "说明": "晶玉带钩"
+  },
+  {
+    "ID": "135",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "1035",
+    "Probability": 0.08,
+    "说明": "秘银宝匣"
+  },
+  {
+    "ID": "136",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "1036",
+    "Probability": 0.08,
+    "说明": "紫晶宝石"
+  },
+  {
+    "ID": "137",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "1037",
+    "Probability": 0.08,
+    "说明": "紫羽玉佩（上品）"
+  },
+  {
+    "ID": "138",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "1038",
+    "Probability": 0.06,
+    "说明": "翠玉护符（上品）"
+  },
+  {
+    "ID": "139",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "1039",
+    "Probability": 0.06,
+    "说明": "翡润玉佩（上品）"
+  },
+  {
+    "ID": "140",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "1040",
+    "Probability": 0.04,
+    "说明": "钰铁双股剑（上品，3格）"
+  },
+  {
+    "ID": "141",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "1042",
+    "Probability": 0.02,
+    "说明": "黑钰重剑（上品，攻击型）"
+  },
+  {
+    "ID": "142",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "44",
+    "Probability": 0.1,
+    "说明": "中品淬心髓液"
+  },
+  {
+    "ID": "143",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "45",
+    "Probability": 0.04,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "144",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "27",
+    "Probability": 0.08,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "145",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "146",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "147",
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": "24",
+    "Probability": 0.02,
+    "说明": "凝心露"
+  },
+  {
+    "ID": "# 地块4-2：绣锦庭院（70000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "148",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "1032",
+    "Probability": 0.08,
+    "说明": "晶玉带钩"
+  },
+  {
+    "ID": "149",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "1035",
+    "Probability": 0.08,
+    "说明": "秘银宝匣"
+  },
+  {
+    "ID": "150",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "1036",
+    "Probability": 0.08,
+    "说明": "紫晶宝石"
+  },
+  {
+    "ID": "151",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "1037",
+    "Probability": 0.08,
+    "说明": "紫羽玉佩"
+  },
+  {
+    "ID": "152",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "1038",
+    "Probability": 0.08,
+    "说明": "翠玉护符"
+  },
+  {
+    "ID": "153",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "1039",
+    "Probability": 0.08,
+    "说明": "翡润玉佩"
+  },
+  {
+    "ID": "154",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "1040",
+    "Probability": 0.06,
+    "说明": "钰铁双股剑"
+  },
+  {
+    "ID": "155",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "1041",
+    "Probability": 0.04,
+    "说明": "银兽焚香匣（上品，4格）"
+  },
+  {
+    "ID": "156",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "1042",
+    "Probability": 0.04,
+    "说明": "黑钰重剑"
+  },
+  {
+    "ID": "157",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "29",
+    "Probability": 0.02,
+    "说明": "碧海青鳞碎片（极品碎片！）"
+  },
+  {
+    "ID": "158",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "44",
+    "Probability": 0.1,
+    "说明": "中品淬心髓液"
+  },
+  {
+    "ID": "159",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "45",
+    "Probability": 0.06,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "160",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "27",
+    "Probability": 0.08,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "161",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "162",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "163",
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": "24",
+    "Probability": 0.02,
+    "说明": "凝心露"
+  },
+  {
+    "ID": "# 地块4-3：银纹厅堂（80000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "164",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "1036",
+    "Probability": 0.08,
+    "说明": "紫晶宝石"
+  },
+  {
+    "ID": "165",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "1037",
+    "Probability": 0.08,
+    "说明": "紫羽玉佩"
+  },
+  {
+    "ID": "166",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "1038",
+    "Probability": 0.08,
+    "说明": "翠玉护符"
+  },
+  {
+    "ID": "167",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "1039",
+    "Probability": 0.08,
+    "说明": "翡润玉佩"
+  },
+  {
+    "ID": "168",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "1040",
+    "Probability": 0.08,
+    "说明": "钰铁双股剑"
+  },
+  {
+    "ID": "169",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "1041",
+    "Probability": 0.06,
+    "说明": "银兽焚香匣"
+  },
+  {
+    "ID": "170",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "1042",
+    "Probability": 0.06,
+    "说明": "黑钰重剑"
+  },
+  {
+    "ID": "171",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "29",
+    "Probability": 0.04,
+    "说明": "碧海青鳞碎片"
+  },
+  {
+    "ID": "172",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "32",
+    "Probability": 0.02,
+    "说明": "如意金箍棒碎片（极品碎片）"
+  },
+  {
+    "ID": "173",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "33",
+    "Probability": 0.02,
+    "说明": "庚金弯刀碎片（极品碎片）"
+  },
+  {
+    "ID": "174",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "45",
+    "Probability": 0.12,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "175",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "27",
+    "Probability": 0.1,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "176",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "22",
+    "Probability": 0.1,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "177",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "178",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "25",
+    "Probability": 0.02,
+    "说明": "翠心珠（高级突破）"
+  },
+  {
+    "ID": "179",
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": "30",
+    "Probability": 0.02,
+    "说明": "极品碎片宝箱（随机极品碎片！）"
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 第5章：琉璃圣殿 - 王城宝库",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计理念：上品宝物+极品碎片，极低概率直接出极品宝物",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 地块5-1：琉璃城角（150000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "180",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "1038",
+    "Probability": 0.08,
+    "说明": "翠玉护符"
+  },
+  {
+    "ID": "181",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "1039",
+    "Probability": 0.08,
+    "说明": "翡润玉佩"
+  },
+  {
+    "ID": "182",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "1040",
+    "Probability": 0.08,
+    "说明": "钰铁双股剑"
+  },
+  {
+    "ID": "183",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "1041",
+    "Probability": 0.08,
+    "说明": "银兽焚香匣"
+  },
+  {
+    "ID": "184",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "1042",
+    "Probability": 0.08,
+    "说明": "黑钰重剑"
+  },
+  {
+    "ID": "185",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "29",
+    "Probability": 0.06,
+    "说明": "碧海青鳞碎片"
+  },
+  {
+    "ID": "186",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "32",
+    "Probability": 0.04,
+    "说明": "如意金箍棒碎片"
+  },
+  {
+    "ID": "187",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "33",
+    "Probability": 0.04,
+    "说明": "庚金弯刀碎片"
+  },
+  {
+    "ID": "188",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "34",
+    "Probability": 0.04,
+    "说明": "焰灵魂珠碎片"
+  },
+  {
+    "ID": "189",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "1046",
+    "Probability": 0.01,
+    "说明": "碧海青鳞（极品宝物！）"
+  },
+  {
+    "ID": "190",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "45",
+    "Probability": 0.12,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "191",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "27",
+    "Probability": 0.1,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "192",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "29",
+    "Probability": 0.04,
+    "说明": "碧海青鳞碎片"
+  },
+  {
+    "ID": "193",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "22",
+    "Probability": 0.08,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "194",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "195",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "25",
+    "Probability": 0.02,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "196",
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": "30",
+    "Probability": 0.01,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "# 地块5-2：琉璃回廊（180000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "197",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "1040",
+    "Probability": 0.08,
+    "说明": "钰铁双股剑"
+  },
+  {
+    "ID": "198",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "1041",
+    "Probability": 0.08,
+    "说明": "银兽焚香匣"
+  },
+  {
+    "ID": "199",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "1042",
+    "Probability": 0.08,
+    "说明": "黑钰重剑"
+  },
+  {
+    "ID": "200",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "29",
+    "Probability": 0.08,
+    "说明": "碧海青鳞碎片"
+  },
+  {
+    "ID": "201",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "32",
+    "Probability": 0.06,
+    "说明": "如意金箍棒碎片"
+  },
+  {
+    "ID": "202",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "33",
+    "Probability": 0.06,
+    "说明": "庚金弯刀碎片"
+  },
+  {
+    "ID": "203",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "34",
+    "Probability": 0.06,
+    "说明": "焰灵魂珠碎片"
+  },
+  {
+    "ID": "204",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "35",
+    "Probability": 0.04,
+    "说明": "紫焰灵石碎片"
+  },
+  {
+    "ID": "205",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "1043",
+    "Probability": 0.01,
+    "说明": "如意金箍棒（极品！）"
+  },
+  {
+    "ID": "206",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "1046",
+    "Probability": 0.01,
+    "说明": "碧海青鳞（极品）"
+  },
+  {
+    "ID": "207",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "45",
+    "Probability": 0.12,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "208",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "27",
+    "Probability": 0.1,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "209",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "22",
+    "Probability": 0.08,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "210",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "211",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "25",
+    "Probability": 0.04,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "212",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "30",
+    "Probability": 0.04,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "213",
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": "16",
+    "Probability": 0.02,
+    "说明": "上品淬灵髓液（品质提升）"
+  },
+  {
+    "ID": "# 地块5-3：水晶塔影（220000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "214",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "29",
+    "Probability": 0.1,
+    "说明": "碧海青鳞碎片"
+  },
+  {
+    "ID": "215",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "32",
+    "Probability": 0.08,
+    "说明": "如意金箍棒碎片"
+  },
+  {
+    "ID": "216",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "33",
+    "Probability": 0.08,
+    "说明": "庚金弯刀碎片"
+  },
+  {
+    "ID": "217",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "34",
+    "Probability": 0.08,
+    "说明": "焰灵魂珠碎片"
+  },
+  {
+    "ID": "218",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "35",
+    "Probability": 0.06,
+    "说明": "紫焰灵石碎片"
+  },
+  {
+    "ID": "219",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "36",
+    "Probability": 0.06,
+    "说明": "紫雷双生锏碎片"
+  },
+  {
+    "ID": "220",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "37",
+    "Probability": 0.06,
+    "说明": "红玉三叉戟碎片"
+  },
+  {
+    "ID": "221",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "1043",
+    "Probability": 0.02,
+    "说明": "如意金箍棒（极品）"
+  },
+  {
+    "ID": "222",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "1044",
+    "Probability": 0.02,
+    "说明": "庚金弯刀（极品）"
+  },
+  {
+    "ID": "223",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "1045",
+    "Probability": 0.01,
+    "说明": "焰灵魂珠（极品，辅助型）"
+  },
+  {
+    "ID": "224",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "1046",
+    "Probability": 0.01,
+    "说明": "碧海青鳞（极品）"
+  },
+  {
+    "ID": "225",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "45",
+    "Probability": 0.12,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "226",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "27",
+    "Probability": 0.08,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "227",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "22",
+    "Probability": 0.08,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "228",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "229",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "25",
+    "Probability": 0.04,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "230",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "30",
+    "Probability": 0.04,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "231",
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": "16",
+    "Probability": 0.02,
+    "说明": "上品淬灵髓液"
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 第6章：白玉天阙 - 皇陵秘库",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计理念：极品碎片为主，低概率直接出极品宝物",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 地块6-1：白玉阙门（400000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "232",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "32",
+    "Probability": 0.1,
+    "说明": "如意金箍棒碎片"
+  },
+  {
+    "ID": "233",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "33",
+    "Probability": 0.1,
+    "说明": "庚金弯刀碎片"
+  },
+  {
+    "ID": "234",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "34",
+    "Probability": 0.1,
+    "说明": "焰灵魂珠碎片"
+  },
+  {
+    "ID": "235",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "35",
+    "Probability": 0.08,
+    "说明": "紫焰灵石碎片"
+  },
+  {
+    "ID": "236",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "36",
+    "Probability": 0.08,
+    "说明": "紫雷双生锏碎片"
+  },
+  {
+    "ID": "237",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "37",
+    "Probability": 0.08,
+    "说明": "红玉三叉戟碎片"
+  },
+  {
+    "ID": "238",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "38",
+    "Probability": 0.06,
+    "说明": "金兽焚香匣碎片"
+  },
+  {
+    "ID": "239",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "1044",
+    "Probability": 0.02,
+    "说明": "庚金弯刀（极品）"
+  },
+  {
+    "ID": "240",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "1047",
+    "Probability": 0.02,
+    "说明": "紫焰灵石（极品）"
+  },
+  {
+    "ID": "241",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "1048",
+    "Probability": 0.01,
+    "说明": "紫雷双生锏（极品）"
+  },
+  {
+    "ID": "242",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "45",
+    "Probability": 0.12,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "243",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "27",
+    "Probability": 0.08,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "244",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "245",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "246",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "25",
+    "Probability": 0.02,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "247",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "30",
+    "Probability": 0.02,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "248",
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": "16",
+    "Probability": 0.01,
+    "说明": "上品淬灵髓液"
+  },
+  {
+    "ID": "# 地块6-2：鏏金用道（450000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "249",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "33",
+    "Probability": 0.1,
+    "说明": "庚金弯刀碎片"
+  },
+  {
+    "ID": "250",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "34",
+    "Probability": 0.1,
+    "说明": "焰灵魂珠碎片"
+  },
+  {
+    "ID": "251",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "35",
+    "Probability": 0.1,
+    "说明": "紫焰灵石碎片"
+  },
+  {
+    "ID": "252",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "36",
+    "Probability": 0.08,
+    "说明": "紫雷双生锏碎片"
+  },
+  {
+    "ID": "253",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "37",
+    "Probability": 0.08,
+    "说明": "红玉三叉戟碎片"
+  },
+  {
+    "ID": "254",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "38",
+    "Probability": 0.08,
+    "说明": "金兽焚香匣碎片"
+  },
+  {
+    "ID": "255",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "39",
+    "Probability": 0.06,
+    "说明": "金龙玉印碎片"
+  },
+  {
+    "ID": "256",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "1044",
+    "Probability": 0.02,
+    "说明": "庚金弯刀（极品）"
+  },
+  {
+    "ID": "257",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "1048",
+    "Probability": 0.02,
+    "说明": "紫雷双生锏（极品）"
+  },
+  {
+    "ID": "258",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "1049",
+    "Probability": 0.02,
+    "说明": "红玉三叉戟（极品，攻击型）"
+  },
+  {
+    "ID": "259",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "45",
+    "Probability": 0.12,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "260",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "27",
+    "Probability": 0.08,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "261",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "262",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "263",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "25",
+    "Probability": 0.02,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "264",
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": "30",
+    "Probability": 0.02,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "# 地块6-3：玉璧祠坛（500000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "266",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "35",
+    "Probability": 0.1,
+    "说明": "紫焰灵石碎片"
+  },
+  {
+    "ID": "267",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "36",
+    "Probability": 0.1,
+    "说明": "紫雷双生锏碎片"
+  },
+  {
+    "ID": "268",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "37",
+    "Probability": 0.1,
+    "说明": "红玉三叉戟碎片"
+  },
+  {
+    "ID": "269",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "38",
+    "Probability": 0.08,
+    "说明": "金兽焚香匣碎片"
+  },
+  {
+    "ID": "270",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "39",
+    "Probability": 0.08,
+    "说明": "金龙玉印碎片"
+  },
+  {
+    "ID": "271",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "40",
+    "Probability": 0.08,
+    "说明": "黄金宝匣碎片"
+  },
+  {
+    "ID": "272",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "41",
+    "Probability": 0.06,
+    "说明": "龙纹古剑碎片"
+  },
+  {
+    "ID": "273",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "1047",
+    "Probability": 0.02,
+    "说明": "紫焰灵石（极品）"
+  },
+  {
+    "ID": "274",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "1050",
+    "Probability": 0.02,
+    "说明": "金兽焚香匣（极品，4格）"
+  },
+  {
+    "ID": "275",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "1051",
+    "Probability": 0.02,
+    "说明": "金龙玉印（极品）"
+  },
+  {
+    "ID": "276",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "1053",
+    "Probability": 0.01,
+    "说明": "龙纹古剑（极品，攻击型）"
+  },
+  {
+    "ID": "277",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "45",
+    "Probability": 0.12,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "278",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "27",
+    "Probability": 0.06,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "279",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "280",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "281",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "25",
+    "Probability": 0.02,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "282",
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": "30",
+    "Probability": 0.03,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 第7章：玄铁龙陵 - 帝玄宝库",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计理念：极品宝物+极品碎片，开始出现仙品碎片",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 地块7-1：玄铁岗哨（800000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "284",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "37",
+    "Probability": 0.1,
+    "说明": "红玉三叉戟碎片"
+  },
+  {
+    "ID": "285",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "38",
+    "Probability": 0.1,
+    "说明": "金兽焚香匣碎片"
+  },
+  {
+    "ID": "286",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "39",
+    "Probability": 0.1,
+    "说明": "金龙玉印碎片"
+  },
+  {
+    "ID": "287",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "40",
+    "Probability": 0.1,
+    "说明": "黄金宝匣碎片"
+  },
+  {
+    "ID": "288",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "41",
+    "Probability": 0.08,
+    "说明": "龙纹古剑碎片"
+  },
+  {
+    "ID": "289",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "1048",
+    "Probability": 0.04,
+    "说明": "紫雷双生锏（极品）"
+  },
+  {
+    "ID": "290",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "1049",
+    "Probability": 0.04,
+    "说明": "红玉三叉戟（极品）"
+  },
+  {
+    "ID": "291",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "1051",
+    "Probability": 0.03,
+    "说明": "金龙玉印（极品）"
+  },
+  {
+    "ID": "292",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "1052",
+    "Probability": 0.03,
+    "说明": "黄金宝匣（极品）"
+  },
+  {
+    "ID": "293",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "1053",
+    "Probability": 0.02,
+    "说明": "龙纹古剑（极品）"
+  },
+  {
+    "ID": "294",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "12",
+    "Probability": 0.01,
+    "说明": "炫灵魂珠碎片（仙品碎片！）"
+  },
+  {
+    "ID": "295",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "45",
+    "Probability": 0.14,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "296",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "27",
+    "Probability": 0.06,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "297",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "298",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "299",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "25",
+    "Probability": 0.02,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "300",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "30",
+    "Probability": 0.02,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "301",
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": "16",
+    "Probability": 0.01,
+    "说明": "上品淬灵髓液"
+  },
+  {
+    "ID": "# 地块7-2：龙纹台阶（900000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "302",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "38",
+    "Probability": 0.1,
+    "说明": "金兽焚香匣碎片"
+  },
+  {
+    "ID": "303",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "39",
+    "Probability": 0.1,
+    "说明": "金龙玉印碎片"
+  },
+  {
+    "ID": "304",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "40",
+    "Probability": 0.1,
+    "说明": "黄金宝匣碎片"
+  },
+  {
+    "ID": "305",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "41",
+    "Probability": 0.1,
+    "说明": "龙纹古剑碎片"
+  },
+  {
+    "ID": "306",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "1049",
+    "Probability": 0.04,
+    "说明": "红玉三叉戟（极品）"
+  },
+  {
+    "ID": "307",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "1050",
+    "Probability": 0.04,
+    "说明": "金兽焚香匣（极品）"
+  },
+  {
+    "ID": "308",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "1051",
+    "Probability": 0.04,
+    "说明": "金龙玉印（极品）"
+  },
+  {
+    "ID": "309",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "1052",
+    "Probability": 0.04,
+    "说明": "黄金宝匣（极品）"
+  },
+  {
+    "ID": "310",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "1053",
+    "Probability": 0.03,
+    "说明": "龙纹古剑（极品）"
+  },
+  {
+    "ID": "311",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "12",
+    "Probability": 0.02,
+    "说明": "炫灵魂珠碎片"
+  },
+  {
+    "ID": "312",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "45",
+    "Probability": 0.15,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "313",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "27",
+    "Probability": 0.06,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "314",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "315",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "316",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "25",
+    "Probability": 0.02,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "317",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "30",
+    "Probability": 0.03,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "318",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "16",
+    "Probability": 0.02,
+    "说明": "上品淬灵髓液"
+  },
+  {
+    "ID": "319",
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": "60",
+    "Probability": 0.01,
+    "说明": "太初宝核（通用升星！）"
+  },
+  {
+    "ID": "# 地块7-3：星陨祭坛（1000000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "320",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "39",
+    "Probability": 0.1,
+    "说明": "金龙玉印碎片"
+  },
+  {
+    "ID": "321",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "40",
+    "Probability": 0.1,
+    "说明": "黄金宝匣碎片"
+  },
+  {
+    "ID": "322",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "41",
+    "Probability": 0.1,
+    "说明": "龙纹古剑碎片"
+  },
+  {
+    "ID": "323",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "1050",
+    "Probability": 0.05,
+    "说明": "金兽焚香匣（极品）"
+  },
+  {
+    "ID": "324",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "1051",
+    "Probability": 0.05,
+    "说明": "金龙玉印（极品）"
+  },
+  {
+    "ID": "325",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "1052",
+    "Probability": 0.05,
+    "说明": "黄金宝匣（极品）"
+  },
+  {
+    "ID": "326",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "1053",
+    "Probability": 0.05,
+    "说明": "龙纹古剑（极品）"
+  },
+  {
+    "ID": "327",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "1054",
+    "Probability": 0.04,
+    "说明": "炫灵魂珠（仙品！）"
+  },
+  {
+    "ID": "328",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "12",
+    "Probability": 0.04,
+    "说明": "炫灵魂珠碎片"
+  },
+  {
+    "ID": "329",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "45",
+    "Probability": 0.15,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "330",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "27",
+    "Probability": 0.06,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "331",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "332",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "333",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "25",
+    "Probability": 0.02,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "334",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "30",
+    "Probability": 0.04,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "335",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "16",
+    "Probability": 0.02,
+    "说明": "上品淬灵髓液"
+  },
+  {
+    "ID": "336",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "60",
+    "Probability": 0.02,
+    "说明": "太初宝核"
+  },
+  {
+    "ID": "337",
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": "42",
+    "Probability": 0.01,
+    "说明": "混合宝箱（神秘大礼！）"
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 第8章：云霄仙境 - 天机秘殿",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计理念：极品宝物，仙品碎片，开始出现仙品/完美宝物",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 地块8-1：云霄外院（2000000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "338",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "1048",
+    "Probability": 0.06,
+    "说明": "紫雷双生锏（极品）"
+  },
+  {
+    "ID": "339",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "1049",
+    "Probability": 0.06,
+    "说明": "红玉三叉戟（极品）"
+  },
+  {
+    "ID": "340",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "1050",
+    "Probability": 0.06,
+    "说明": "金兽焚香匣（极品）"
+  },
+  {
+    "ID": "341",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "1051",
+    "Probability": 0.06,
+    "说明": "金龙玉印（极品）"
+  },
+  {
+    "ID": "342",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "1052",
+    "Probability": 0.06,
+    "说明": "黄金宝匣（极品）"
+  },
+  {
+    "ID": "343",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "1053",
+    "Probability": 0.06,
+    "说明": "龙纹古剑（极品）"
+  },
+  {
+    "ID": "344",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "12",
+    "Probability": 0.08,
+    "说明": "炫灵魂珠碎片"
+  },
+  {
+    "ID": "345",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "1054",
+    "Probability": 0.03,
+    "说明": "炫灵魂珠（仙品）"
+  },
+  {
+    "ID": "346",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "1055",
+    "Probability": 0.02,
+    "说明": "金皇御剑（仙品，攻击型）"
+  },
+  {
+    "ID": "347",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "45",
+    "Probability": 0.15,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "348",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "27",
+    "Probability": 0.08,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "349",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "350",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "351",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "25",
+    "Probability": 0.04,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "352",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "30",
+    "Probability": 0.04,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "353",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "16",
+    "Probability": 0.04,
+    "说明": "上品淬灵髓液"
+  },
+  {
+    "ID": "354",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "60",
+    "Probability": 0.04,
+    "说明": "太初宝核"
+  },
+  {
+    "ID": "355",
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": "42",
+    "Probability": 0.02,
+    "说明": "混合宝箱"
+  },
+  {
+    "ID": "# 地块8-2：霞光长廊（2500000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "356",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "1050",
+    "Probability": 0.06,
+    "说明": "金兽焚香匣（极品）"
+  },
+  {
+    "ID": "357",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "1051",
+    "Probability": 0.06,
+    "说明": "金龙玉印（极品）"
+  },
+  {
+    "ID": "358",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "1052",
+    "Probability": 0.06,
+    "说明": "黄金宝匣（极品）"
+  },
+  {
+    "ID": "359",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "1053",
+    "Probability": 0.06,
+    "说明": "龙纹古剑（极品）"
+  },
+  {
+    "ID": "360",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "12",
+    "Probability": 0.1,
+    "说明": "炫灵魂珠碎片"
+  },
+  {
+    "ID": "361",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "1054",
+    "Probability": 0.04,
+    "说明": "炫灵魂珠（仙品）"
+  },
+  {
+    "ID": "362",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "1055",
+    "Probability": 0.03,
+    "说明": "金皇御剑（仙品）"
+  },
+  {
+    "ID": "363",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "2058",
+    "Probability": 0.04,
+    "说明": "绘世灵锋·神笔碎片（完美碎片！）"
+  },
+  {
+    "ID": "364",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "1058",
+    "Probability": 0.01,
+    "说明": "绘世灵锋·神笔（完美！辅助型）"
+  },
+  {
+    "ID": "365",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "45",
+    "Probability": 0.16,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "366",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "27",
+    "Probability": 0.08,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "367",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "368",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "369",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "25",
+    "Probability": 0.04,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "370",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "30",
+    "Probability": 0.04,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "371",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "16",
+    "Probability": 0.04,
+    "说明": "上品淬灵髓液"
+  },
+  {
+    "ID": "372",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "60",
+    "Probability": 0.04,
+    "说明": "太初宝核"
+  },
+  {
+    "ID": "373",
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": "42",
+    "Probability": 0.04,
+    "说明": "混合宝箱"
+  },
+  {
+    "ID": "# 地块8-3：天机秘殿（4000000金币）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "374",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "1052",
+    "Probability": 0.065,
+    "说明": "黄金宝匣（极品）"
+  },
+  {
+    "ID": "375",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "1053",
+    "Probability": 0.065,
+    "说明": "龙纹古剑（极品）"
+  },
+  {
+    "ID": "376",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "12",
+    "Probability": 0.12,
+    "说明": "炫灵魂珠碎片"
+  },
+  {
+    "ID": "377",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "1054",
+    "Probability": 0.05,
+    "说明": "炫灵魂珠（仙品）"
+  },
+  {
+    "ID": "378",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "1055",
+    "Probability": 0.04,
+    "说明": "金皇御剑（仙品）"
+  },
+  {
+    "ID": "379",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "2057",
+    "Probability": 0.04,
+    "说明": "方天画戟碎片（先天碎片！）"
+  },
+  {
+    "ID": "380",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "2058",
+    "Probability": 0.04,
+    "说明": "绘世灵锋·神笔碎片"
+  },
+  {
+    "ID": "381",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "2059",
+    "Probability": 0.04,
+    "说明": "青龙偃月刀碎片（先天碎片！）"
+  },
+  {
+    "ID": "382",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "1057",
+    "Probability": 0.02,
+    "说明": "方天画戟（先天！攻击型）"
+  },
+  {
+    "ID": "383",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "1058",
+    "Probability": 0.02,
+    "说明": "绘世灵锋·神笔（完美）"
+  },
+  {
+    "ID": "384",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "1059",
+    "Probability": 0.01,
+    "说明": "青龙偃月刀（先天！攻击型）"
+  },
+  {
+    "ID": "385",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "45",
+    "Probability": 0.15,
+    "说明": "上品淬心髓液"
+  },
+  {
+    "ID": "386",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "27",
+    "Probability": 0.06,
+    "说明": "中体力丹"
+  },
+  {
+    "ID": "387",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "22",
+    "Probability": 0.06,
+    "说明": "大功德簿"
+  },
+  {
+    "ID": "388",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "18",
+    "Probability": 0.04,
+    "说明": "淬灵宝箱"
+  },
+  {
+    "ID": "389",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "25",
+    "Probability": 0.04,
+    "说明": "翠心珠"
+  },
+  {
+    "ID": "390",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "30",
+    "Probability": 0.04,
+    "说明": "极品碎片宝箱"
+  },
+  {
+    "ID": "391",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "16",
+    "Probability": 0.04,
+    "说明": "上品淬灵髓液"
+  },
+  {
+    "ID": "392",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "60",
+    "Probability": 0.04,
+    "说明": "太初宝核"
+  },
+  {
+    "ID": "393",
+    "LandID": "Land_8_4_TJMD",
+    "ItemID": "42",
+    "Probability": 0.02,
+    "说明": "混合宝箱"
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 第9章：龙脉封印（待设计）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计理念：先天宝物+完美宝物+大量高级碎片",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 地块9-1",
+    "LandID": "9-2",
+    "ItemID": "9-3 暂时留空，等新宝物添加后再配置",
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 第10章：极天之巅（待设计）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 设计理念：至宝级别的终极宝物",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 地块10-1",
+    "LandID": "10-2",
+    "ItemID": "10-3 暂时留空，等新宝物添加后再配置",
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 说明：",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 1. 所有概率总和应为1.0（100%）",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 2. 前期地块宝物占比80%，道具占比20%",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 3. 中期地块宝物占比70%，道具+碎片占比30%",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 4. 后期地块宝物+碎片占比60%，道具占比40%",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 5. 每个地块都有\"保底机制\"：挖10次必出稀有度+1的宝物",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 6. 体力丹的概率确保玩家能持续挖掘",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 7. 碎片系统让玩家有\"攒够30个就能合成\"的目标感",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# 8. 极低概率直接出极品/仙品宝物，给玩家\"暴击\"的惊喜",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  },
+  {
+    "ID": "# =====================================================",
+    "LandID": null,
+    "ItemID": null,
+    "Probability": null,
+    "说明": null
+  }
+]

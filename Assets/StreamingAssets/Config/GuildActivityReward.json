@@ -1,0 +1,82 @@
+[
+  {
+    "ID": 1,
+    "ActivityRequired": 150,
+    "RewardType": "Gold",
+    "RewardItemID": 0,
+    "RewardAmount": 1000,
+    "Description": "150活跃：1000金币"
+  },
+  {
+    "ID": 2,
+    "ActivityRequired": 150,
+    "RewardType": "Item",
+    "RewardItemID": 13,
+    "RewardAmount": 10,
+    "Description": "150活跃：10个下品淬灵髓液"
+  },
+  {
+    "ID": 3,
+    "ActivityRequired": 250,
+    "RewardType": "LandDeed",
+    "RewardItemID": 1,
+    "RewardAmount": 15,
+    "Description": "250活跃：15地契"
+  },
+  {
+    "ID": 4,
+    "ActivityRequired": 250,
+    "RewardType": "Item",
+    "RewardItemID": 15,
+    "RewardAmount": 5,
+    "Description": "250活跃：5个中品淬灵髓液"
+  },
+  {
+    "ID": 5,
+    "ActivityRequired": 500,
+    "RewardType": "Item",
+    "RewardItemID": 20,
+    "RewardAmount": 2,
+    "Description": "500活跃：2个锄头图纸"
+  },
+  {
+    "ID": 6,
+    "ActivityRequired": 500,
+    "RewardType": "Item",
+    "RewardItemID": 16,
+    "RewardAmount": 5,
+    "Description": "500活跃：5个上品淬灵髓液"
+  },
+  {
+    "ID": 7,
+    "ActivityRequired": 750,
+    "RewardType": "Item",
+    "RewardItemID": 29,
+    "RewardAmount": 10,
+    "Description": "750活跃：10个碧海青鳞碎片"
+  },
+  {
+    "ID": 8,
+    "ActivityRequired": 750,
+    "RewardType": "Gold",
+    "RewardItemID": 0,
+    "RewardAmount": 20000,
+    "Description": "750活跃：20000金币"
+  },
+  {
+    "ID": 9,
+    "ActivityRequired": 1000,
+    "RewardType": "Item",
+    "RewardItemID": 20,
+    "RewardAmount": 5,
+    "Description": "1000活跃：5个锄头图纸"
+  },
+  {
+    "ID": 10,
+    "ActivityRequired": 1000,
+    "RewardType": "Item",
+    "RewardItemID": 30,
+    "RewardAmount": 3,
+    "Description": "1000活跃：3个极品碎片宝箱"
+  }
+]

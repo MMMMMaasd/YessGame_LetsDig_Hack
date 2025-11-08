@@ -1,0 +1,68 @@
+[
+  {
+    "ID": 1,
+    "ConfigKey": "CurrentExponentialModelID",
+    "ConfigValue": "1",
+    "Description": "当前使用的指数概率模型ID"
+  },
+  {
+    "ID": 2,
+    "ConfigKey": "EnableExponentialModel",
+    "ConfigValue": true,
+    "Description": "是否启用指数概率模型"
+  },
+  {
+    "ID": 3,
+    "ConfigKey": "DebugMode",
+    "ConfigValue": false,
+    "Description": "是否启用调试模式"
+  },
+  {
+    "ID": 4,
+    "ConfigKey": "GoldToLandDeedRate",
+    "ConfigValue": "100",
+    "Description": "金币兑换地契比例(多少金币换1地契)"
+  },
+  {
+    "ID": 5,
+    "ConfigKey": "LandDeedExchangeMinAmount",
+    "ConfigValue": "1",
+    "Description": "地契兑换最小数量"
+  },
+  {
+    "ID": 6,
+    "ConfigKey": "LandDeedExchangeMaxAmount",
+    "ConfigValue": "10000",
+    "Description": "地契兑换最大数量"
+  },
+  {
+    "ID": 7,
+    "ConfigKey": "PlayerInitialGold",
+    "ConfigValue": "0",
+    "Description": "玩家初始金币数量"
+  },
+  {
+    "ID": 8,
+    "ConfigKey": "TreasureShareSlope",
+    "ConfigValue": "0.08",
+    "Description": "宝物份额递增斜率"
+  },
+  {
+    "ID": 9,
+    "ConfigKey": "kQualityValue",
+    "ConfigValue": "0.65",
+    "Description": "品质价值定价系数"
+  },
+  {
+    "ID": 10,
+    "ConfigKey": "kStamina",
+    "ConfigValue": "0.75",
+    "Description": "体力价值定价系数"
+  },
+  {
+    "ID": 11,
+    "ConfigKey": "EventDropMultiplier",
+    "ConfigValue": "1.0",
+    "Description": "活动掉落倍率"
+  }
+]

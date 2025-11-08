@@ -1,0 +1,4 @@
+ID,ConfigName,Beta,Description
+1,Default,1.0,默认配置 - 平衡的概率调整
+2,Conservative,0.5,保守配置 - 微妙的概率变化
+3,Aggressive,2.0,激进配置 - 明显的概率变化

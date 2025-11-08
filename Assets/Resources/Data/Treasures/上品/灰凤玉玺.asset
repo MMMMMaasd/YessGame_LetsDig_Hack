@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54c8a70dfdb9d4d1c954981da11f30da, type: 3}
+  m_Name: "\u7070\u51E4\u7389\u73BA"
+  m_EditorClassIdentifier: 
+  Treasure_ID: T_MysticalIceTablet
+  treasureName: "\u7070\u51E4\u7389\u73BA"
+  Shape:
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}
+  - {x: 0, y: 1}
+  - {x: 1, y: 1}
+  PartSprites:
+  - {fileID: 21300000, guid: e8ec4ab52f78c5c43b085fcc68035e24, type: 3}
+  - {fileID: 21300000, guid: f94ce03d0c9f2944785b982f6f2ed46a, type: 3}
+  - {fileID: 21300000, guid: 51d2b23eb7bd43743b27780c0390de89, type: 3}
+  - {fileID: 21300000, guid: c5f9c57e77c346646a1dd4555fb6821a, type: 3}
+  FullSprite: {fileID: 21300000, guid: 7063f6f87254811479a79e18be04f33a, type: 3}
+  IsInLand: 0
+  IsInInventory: 0
+  PassiveIncome: 30
+  Rarity: 3
+  Level: 1
+  Description: 
+  BaseValue: 360

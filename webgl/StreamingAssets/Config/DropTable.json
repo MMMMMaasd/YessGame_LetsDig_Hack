@@ -1,0 +1,171 @@
+[
+  {
+    "ID": 5001,
+    "Name": "CommonLandDrop",
+    "Description": "普通土地掉落表",
+    "DropItems": [
+      {
+        "ItemID": 1,
+        "MinAmount": 5,
+        "MaxAmount": 20,
+        "DropRate": 80
+      },
+      {
+        "ItemID": 4,
+        "MinAmount": 1,
+        "MaxAmount": 3,
+        "DropRate": 60
+      },
+      {
+        "ItemID": 7,
+        "MinAmount": 10,
+        "MaxAmount": 25,
+        "DropRate": 100
+      }
+    ],
+    "MinPlayerLevel": 1,
+    "MaxPlayerLevel": 10,
+    "LandType": "Common",
+    "Rarity": "Common"
+  },
+  {
+    "ID": 5002,
+    "Name": "RareLandDrop",
+    "Description": "稀有土地掉落表",
+    "DropItems": [
+      {
+        "ItemID": 1,
+        "MinAmount": 15,
+        "MaxAmount": 50,
+        "DropRate": 90
+      },
+      {
+        "ItemID": 2,
+        "MinAmount": 1,
+        "MaxAmount": 2,
+        "DropRate": 20
+      },
+      {
+        "ItemID": 5,
+        "MinAmount": 2,
+        "MaxAmount": 5,
+        "DropRate": 70
+      },
+      {
+        "ItemID": 7,
+        "MinAmount": 25,
+        "MaxAmount": 60,
+        "DropRate": 100
+      }
+    ],
+    "MinPlayerLevel": 5,
+    "MaxPlayerLevel": 20,
+    "LandType": "Rare",
+    "Rarity": "Rare"
+  },
+  {
+    "ID": 5003,
+    "Name": "EpicLandDrop",
+    "Description": "史诗土地掉落表",
+    "DropItems": [
+      {
+        "ItemID": 1,
+        "MinAmount": 30,
+        "MaxAmount": 100,
+        "DropRate": 95
+      },
+      {
+        "ItemID": 2,
+        "MinAmount": 2,
+        "MaxAmount": 5,
+        "DropRate": 40
+      },
+      {
+        "ItemID": 6,
+        "MinAmount": 1,
+        "MaxAmount": 3,
+        "DropRate": 50
+      },
+      {
+        "ItemID": 7,
+        "MinAmount": 50,
+        "MaxAmount": 120,
+        "DropRate": 100
+      }
+    ],
+    "MinPlayerLevel": 10,
+    "MaxPlayerLevel": 30,
+    "LandType": "Epic",
+    "Rarity": "Epic"
+  },
+  {
+    "ID": 5004,
+    "Name": "LegendaryLandDrop",
+    "Description": "传说土地掉落表",
+    "DropItems": [
+      {
+        "ItemID": 1,
+        "MinAmount": 80,
+        "MaxAmount": 200,
+        "DropRate": 100
+      },
+      {
+        "ItemID": 2,
+        "MinAmount": 5,
+        "MaxAmount": 10,
+        "DropRate": 60
+      },
+      {
+        "ItemID": 6,
+        "MinAmount": 3,
+        "MaxAmount": 8,
+        "DropRate": 80
+      },
+      {
+        "ItemID": 7,
+        "MinAmount": 100,
+        "MaxAmount": 250,
+        "DropRate": 100
+      }
+    ],
+    "MinPlayerLevel": 20,
+    "MaxPlayerLevel": 50,
+    "LandType": "Legendary",
+    "Rarity": "Legendary"
+  },
+  {
+    "ID": 5005,
+    "Name": "TreasureChestDrop",
+    "Description": "宝箱掉落表",
+    "DropItems": [
+      {
+        "ItemID": 1,
+        "MinAmount": 100,
+        "MaxAmount": 500,
+        "DropRate": 100
+      },
+      {
+        "ItemID": 2,
+        "MinAmount": 10,
+        "MaxAmount": 25,
+        "DropRate": 80
+      },
+      {
+        "ItemID": 10003,
+        "MinAmount": 1,
+        "MaxAmount": 1,
+        "DropRate": 15
+      },
+      {
+        "ItemID": 20003,
+        "MinAmount": 1,
+        "MaxAmount": 1,
+        "DropRate": 10
+      }
+    ],
+    "MinPlayerLevel": 15,
+    "MaxPlayerLevel": 999,
+    "LandType": "Treasure",
+    "Rarity": "Epic"
+  }
+]

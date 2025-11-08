@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2867b941e3d13ff4fb911656b0e62569, type: 3}
+  m_Name: "Land_5_3_SJTY_\u6C34\u6676\u5854\u5F71"
+  m_EditorClassIdentifier: 
+  landName: "\u6C34\u6676\u5854\u5F71"
+  landID: Land_5_3_SJTY
+  landIcon: {fileID: 0}
+  landBackground: {fileID: 0}
+  rows: 12
+  cols: 12
+  landUnitGridCells: []
+  price: 320000
+  _ingotPrice: 3200000
+  minObjectCount: 26
+  maxObjectCount: 26
+  treasureDrops:
+  - treasureID: T_PurpleThunderMace
+    treasure: {fileID: 0}
+    probability: 0.044
+  - treasureID: T_BlazingTripleHalberd
+    treasure: {fileID: 0}
+    probability: 0.042
+  - treasureID: T_GoldenDragonSeal
+    treasure: {fileID: 0}
+    probability: 0.04
+  - treasureID: T_GoldenSacredBox
+    treasure: {fileID: 0}
+    probability: 0.038
+  - treasureID: T_DragonSword
+    treasure: {fileID: 0}
+    probability: 0.036
+  - treasureID: T_MagicBrush
+    treasure: {fileID: 0}
+    probability: 0.034
+  - treasureID: T_GoldStarAltar
+    treasure: {fileID: 0}
+    probability: 0.032
+  - treasureID: T_GoldenSword
+    treasure: {fileID: 0}
+    probability: 0.03
+  - treasureID: T_QingLongYanYueDao
+    treasure: {fileID: 0}
+    probability: 0.028
+  - treasureID: T_PhoenixMirror
+    treasure: {fileID: 0}
+    probability: 0.026
+  - treasureID: T_BronzeDivineCauldron
+    treasure: {fileID: 0}
+    probability: 0.024
+  - treasureID: T_SoulDevouringBlade
+    treasure: {fileID: 0}
+    probability: 0.022
+  - treasureID: T_SupremeTrident
+    treasure: {fileID: 0}
+    probability: 0.02
+  - treasureID: T_JadeSpiritOrb
+    treasure: {fileID: 0}
+    probability: 0.018
+  itemDrops:
+  - itemID: 1
+    probability: 0.012864
+    itemName: 
+    itemRarity: 
+  - itemID: 14
+    probability: 0.025727
+    itemName: 
+    itemRarity: 
+  - itemID: 13
+    probability: 0.025727
+    itemName: 
+    itemRarity: 
+  - itemID: 15
+    probability: 0.025727
+    itemName: 
+    itemRarity: 
+  - itemID: 26
+    probability: 0.025727
+    itemName: 
+    itemRarity: 
+  - itemID: 27
+    probability: 0.032159
+    itemName: 
+    itemRarity: 
+  - itemID: 21
+    probability: 0.032159
+    itemName: 
+    itemRarity: 
+  - itemID: 43
+    probability: 0.025727
+    itemName: 
+    itemRarity: 
+  - itemID: 16
+    probability: 0.057886
+    itemName: 
+    itemRarity: 
+  - itemID: 32
+    probability: 0.057886
+    itemName: 
+    itemRarity: 
+  - itemID: 33
+    probability: 0.057886
+    itemName: 
+    itemRarity: 
+  - itemID: 34
+    probability: 0.051455
+    itemName: 
+    itemRarity: 
+  - itemID: 35
+    probability: 0.051455
+    itemName: 
+    itemRarity: 
+  - itemID: 36
+    probability: 0.045023
+    itemName: 
+    itemRarity: 
+  - itemID: 37
+    probability: 0.038591
+    itemName: 
+    itemRarity: 
+  description: "\u5854\u5F71\u4E4B\u4E0B\uFF0C\u6C34\u6676\u751F\u8F89"
+  useCustomLevelConfig: 0
+  baseExpPerDig: 5
+  maxLevel: 10
+  levelDataList: []

@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Icons
+  m_EditorClassIdentifier: 
+  m_GroupName: Icons
+  m_Data:
+    m_SerializedData: []
+  m_GUID: dab2d694fd7ef452490b72e5c01d661f
+  m_SerializeEntries:
+  - m_GUID: 41e487ace87f2473f950aa1f750c6ca1
+    m_Address: gold_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: fd66fd793f0e444159644f0e4b9d6e72
+    m_Address: soul_orb_fragment_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 5d9ff02c3667a42de91a7cc77e9ab8a0
+    m_Address: spirit_essence_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: d59a6d8bdf8c748e2a8133cfc4cc5bb4
+    m_Address: test_card_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 99d0bcae72a4a439ab6a7bcc9dc43e76
+    m_Address: land_deed_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 767e9e20bb6daec499f6893ef3967c6c
+    m_Address: merit_book_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 8f63c92c0d9ff44fbaad67602ae9c14a
+    m_Address: spirit_essence_high_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 408dfbe47ab0c49c6bd20e72bc02161a
+    m_Address: spirit_essence_mid_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 7d1e3886ad211468e861993adeebb490
+    m_Address: spirit_essence_top_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 6573cc7b3649045dca98e381bcd4e79e
+    m_Address: spirit_treasure_box_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: d7622bd4ef415cd44bea1dbdc2d099aa
+    m_Address: pickaxe_fragment_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 06aa00f2ef1984ab78ab91ef0869addd
+    m_Address: large_stamina_pill_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 7f06f0c99dd654a369e87ad51719feda
+    m_Address: small_stamina_pill_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 132a4886d0c124c908c6969295e3f3fb
+    m_Address: medium_stamina_pill_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 02404f4e1cdf644dd8a4862c6814775c
+    m_Address: worship_ticket_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 52054361abbbd416dbb1c95850fec339
+    m_Address: concentration_dew_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 8e3deb95a81eb406e9a1cb7379c0d321
+    m_Address: emerald_heart_pearl_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: ff30bd32197ee47578d6473bea5b468b
+    m_Address: mythic_fragment_box_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 049cfcd834c214869abfd83f85dcd600
+    m_Address: guild_activity
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 3fdd2e965632e4583b5893161b02ad65
+    m_Address: guild_exp
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 27219ad62a2e54cb18ee8d0883da9976
+    m_Address: guild_contribution
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: ae82875f4ccac427fad6fd6155671e82
+    m_Address: guild_mine_contribution
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 61d211fad0831084ea63507ba6fe9c15
+    m_Address: spirit_dew_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e80ccce68892148ac972514f11213086
+    m_Address: heaven_mirror_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 2fa9b15f8d2aa49ada346dd159e9bbe5
+    m_Address: silver_mirror_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: f1617df71cdd643abb0c143e7f309bbf
+    m_Address: jade_mirror_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a183e34da32fa4d5fba5386028d35465
+    m_Address: copper_mirror_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 68dd1f8479c554c2aae8e6a97dd7f29f
+    m_Address: gold_mirror_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e218870b5f11a408eb5e995afd530604
+    m_Address: universal_essence_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 94c68dad50d6040a4bc1ced45b1055c1
+    m_Address: challenge_contract_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 377766f10ad16ef43859d36444411c1e
+    m_Address: "\u65B9\u5929\u753B\u621F_fragment_icon"
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 64eeb509df053ce40b7147ca3ac858fb
+    m_Address: ingot_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e834e2fbf23138b4a9ea9d1e2fbfb042
+    m_Address: pickaxe_blueprint_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: bad81016951a30442a15fd6bfed7d276
+    m_Address: small_gold_pack_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: ebd6530bf6db8ae4faabec50b507dbe3
+    m_Address: medium_gold_pack_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 3a86070e2d8c5104894946b0494bd40e
+    m_Address: large_gold_pack_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cee42f24a2372490599724ab9344d0c8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 841d049fc3e6e433eaabee656cf4300d, type: 2}
+    - {fileID: 11400000, guid: d2e8d00f4d51241c08059d74620deae3, type: 2}

@@ -1,0 +1,7 @@
+TypeID,InternalName,DisplayName,Description,IconKey,Color
+1,Attack,裂金系,攻击型宝物，爆发力强,battletype_attack,FF5B5B
+2,Defense,固金系,防御型宝物，坚韧持久,battletype_defense,5B9BFF
+3,Support,聚金系,辅助型宝物，治疗支援,battletype_support,5BFF7D
+4,Balanced,化金系,全能型宝物，均衡发展,battletype_balanced,FFB85B
+5,Agile,幻金系,灵动型宝物，速度灵活,battletype_agile,C85BFF
+

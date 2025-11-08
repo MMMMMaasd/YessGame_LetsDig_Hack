@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2867b941e3d13ff4fb911656b0e62569, type: 3}
+  m_Name: "Land_1_3_FQKD_\u8986\u5899\u7A7A\u5730"
+  m_EditorClassIdentifier: 
+  landName: "\u8986\u5899\u7A7A\u5730"
+  landID: Land_1_3_FQKD
+  landIcon: {fileID: 0}
+  landBackground: {fileID: 0}
+  rows: 8
+  cols: 8
+  landUnitGridCells: []
+  price: 150
+  _ingotPrice: 1500
+  minObjectCount: 18
+  maxObjectCount: 18
+  treasureDrops:
+  - treasureID: T_AncientCoinChain
+    treasure: {fileID: 0}
+    probability: 0.12
+  - treasureID: T_SilverClawBlades
+    treasure: {fileID: 0}
+    probability: 0.11
+  - treasureID: T_SilverMoonSword
+    treasure: {fileID: 0}
+    probability: 0.1
+  - treasureID: T_ShadowBlade
+    treasure: {fileID: 0}
+    probability: 0.09
+  - treasureID: T_FullMoonOrb
+    treasure: {fileID: 0}
+    probability: 0.08
+  - treasureID: T_IceCrystalGem
+    treasure: {fileID: 0}
+    probability: 0.08
+  - treasureID: T_DarkNightTwinBlades
+    treasure: {fileID: 0}
+    probability: 0.07
+  - treasureID: T_SacredWoodStaff
+    treasure: {fileID: 0}
+    probability: 0.06
+  - treasureID: T_GoldSteelChest
+    treasure: {fileID: 0}
+    probability: 0.04
+  - treasureID: T_CrimsonCommandFlag
+    treasure: {fileID: 0}
+    probability: 0.02
+  itemDrops:
+  - itemID: 1
+    probability: 0.049286
+    itemName: 
+    itemRarity: 
+  - itemID: 14
+    probability: 0.041071
+    itemName: 
+    itemRarity: 
+  - itemID: 13
+    probability: 0.032857
+    itemName: 
+    itemRarity: 
+  - itemID: 15
+    probability: 0.024643
+    itemName: 
+    itemRarity: 
+  - itemID: 26
+    probability: 0.024643
+    itemName: 
+    itemRarity: 
+  - itemID: 27
+    probability: 0.016429
+    itemName: 
+    itemRarity: 
+  - itemID: 21
+    probability: 0.016429
+    itemName: 
+    itemRarity: 
+  - itemID: 43
+    probability: 0.024643
+    itemName: 
+    itemRarity: 
+  description: "\u5899\u540E\u7684\u79D8\u5BC6\u6B63\u7B49\u5F85\u53D1\u6398"
+  useCustomLevelConfig: 0
+  baseExpPerDig: 1
+  maxLevel: 10
+  levelDataList: []

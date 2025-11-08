@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2867b941e3d13ff4fb911656b0e62569, type: 3}
+  m_Name: "Land_1_1_HYTK_\u540E\u9662\u571F\u5757"
+  m_EditorClassIdentifier: 
+  landName: "\u540E\u9662\u571F\u5757"
+  landID: Land_1_1_HYTK
+  landIcon: {fileID: 0}
+  landBackground: {fileID: 0}
+  rows: 8
+  cols: 8
+  landUnitGridCells: []
+  price: 0
+  _ingotPrice: 0
+  minObjectCount: 18
+  maxObjectCount: 18
+  treasureDrops:
+  - treasureID: T_tongqian
+    treasure: {fileID: 0}
+    probability: 0.2
+  - treasureID: T_SilverBracelet
+    treasure: {fileID: 0}
+    probability: 0.18
+  - treasureID: T_CyanJadeRing
+    treasure: {fileID: 0}
+    probability: 0.15
+  - treasureID: T_JadeFanPendant
+    treasure: {fileID: 0}
+    probability: 0.12
+  - treasureID: T_BoneScepter
+    treasure: {fileID: 0}
+    probability: 0.1
+  - treasureID: T_AncientCoinChain
+    treasure: {fileID: 0}
+    probability: 0.04
+  - treasureID: T_SilverClawBlades
+    treasure: {fileID: 0}
+    probability: 0.01
+  itemDrops:
+  - itemID: 1
+    probability: 0.071429
+    itemName: 
+    itemRarity: 
+  - itemID: 14
+    probability: 0.035714
+    itemName: 
+    itemRarity: 
+  - itemID: 13
+    probability: 0.028571
+    itemName: 
+    itemRarity: 
+  - itemID: 43
+    probability: 0.035714
+    itemName: 
+    itemRarity: 
+  - itemID: 21
+    probability: 0.014286
+    itemName: 
+    itemRarity: 
+  - itemID: 26
+    probability: 0.014286
+    itemName: 
+    itemRarity: 
+  description: "\u65B0\u624B\u7684\u8D77\u70B9\uFF0C\u6BCF\u4E00\u94F2\u90FD\u662F\u60CA\u559C"
+  useCustomLevelConfig: 0
+  baseExpPerDig: 1
+  maxLevel: 10
+  levelDataList: []

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: GuildHonor
+  m_EditorClassIdentifier: 
+  m_GroupName: GuildHonor
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 67444e94c7bae4a958aa813b61deeb92
+  m_SerializeEntries:
+  - m_GUID: 1945a2112e55e48ce8a796f5dfc8135f
+    m_Address: guild_honor_new_locked
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: acd3a4caa27f541f49a1daea498a2e33
+    m_Address: guild_honor_new_unlocked
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cee42f24a2372490599724ab9344d0c8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 9803bb0ed6cf3485ba926182dfd80fa6, type: 2}
+    - {fileID: 11400000, guid: c8fb16bda67404ce1850afe5be0dbc71, type: 2}

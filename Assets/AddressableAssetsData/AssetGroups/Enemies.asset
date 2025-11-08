@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Enemies
+  m_EditorClassIdentifier: 
+  m_GroupName: Enemies
+  m_Data:
+    m_SerializedData: []
+  m_GUID: ea84b464ac19b4051bc2b3499ec36155
+  m_SerializeEntries:
+  - m_GUID: 354dcd29735864e0b8bb18d99991b212
+    m_Address: jewelry_counterfeiter
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: f5acea1b3eb064d8ab1402f46df3a789
+    m_Address: grain_profiteer
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 57c4a466d295f496baa8fe7988a32f64
+    m_Address: loan_shark_boss
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: fad465595e3584ab8b5996b4fff2a679
+    m_Address: qiantang_trade_lord
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e78b78a0e35f2479cae8e309e92a15ed
+    m_Address: salt_iron_monopolist
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e3602dde03e364fe690af09fb7e30bc3
+    m_Address: silk_smuggler_boss
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 633412a5466a24a6f9f16f2a4bc6a665
+    m_Address: tea_adulterator
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 4bbbf9f30572249ca99205db20c5b737
+    m_Address: fake_medicine_dealer
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: a4007967dffde44eda2cee6b21a853dd
+    m_Address: cloth_swindler
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 4914c467a0768493fa2c209253cedf4d
+    m_Address: antique_forger_master
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cee42f24a2372490599724ab9344d0c8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 135cae5364ab54f63ba999456c1fdac9, type: 2}
+    - {fileID: 11400000, guid: ab94531e2b5a94a27801bc5fe788fa15, type: 2}

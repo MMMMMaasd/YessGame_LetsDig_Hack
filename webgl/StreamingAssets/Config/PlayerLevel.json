@@ -1,0 +1,402 @@
+[
+  {
+    "Level": 1,
+    "RequiredExp": 0,
+    "RewardGold": 0,
+    "RewardDiamond": 0,
+    "UnlockFeatures": "BasicDig",
+    "MaxEnergy": 50,
+    "MaxBuildingSlots": 2,
+    "DigPowerBonus": 0
+  },
+  {
+    "Level": 2,
+    "RequiredExp": 100,
+    "RewardGold": 50,
+    "RewardDiamond": 1,
+    "UnlockFeatures": "WoodFarm",
+    "MaxEnergy": 55,
+    "MaxBuildingSlots": 3,
+    "DigPowerBonus": 5
+  },
+  {
+    "Level": 3,
+    "RequiredExp": 250,
+    "RewardGold": 100,
+    "RewardDiamond": 2,
+    "UnlockFeatures": "StoneQuarry",
+    "MaxEnergy": 60,
+    "MaxBuildingSlots": 4,
+    "DigPowerBonus": 10
+  },
+  {
+    "Level": 4,
+    "RequiredExp": 500,
+    "RewardGold": 200,
+    "RewardDiamond": 3,
+    "UnlockFeatures": "Accessories",
+    "MaxEnergy": 65,
+    "MaxBuildingSlots": 5,
+    "DigPowerBonus": 15
+  },
+  {
+    "Level": 5,
+    "RequiredExp": 1000,
+    "RewardGold": 300,
+    "RewardDiamond": 5,
+    "UnlockFeatures": "IronMine",
+    "MaxEnergy": 70,
+    "MaxBuildingSlots": 6,
+    "DigPowerBonus": 20
+  },
+  {
+    "Level": 6,
+    "RequiredExp": 1800,
+    "RewardGold": 400,
+    "RewardDiamond": 7,
+    "UnlockFeatures": "AdvancedBuildings",
+    "MaxEnergy": 75,
+    "MaxBuildingSlots": 7,
+    "DigPowerBonus": 25
+  },
+  {
+    "Level": 7,
+    "RequiredExp": 2800,
+    "RewardGold": 500,
+    "RewardDiamond": 10,
+    "UnlockFeatures": "RareEquipment",
+    "MaxEnergy": 80,
+    "MaxBuildingSlots": 8,
+    "DigPowerBonus": 30
+  },
+  {
+    "Level": 8,
+    "RequiredExp": 4200,
+    "RewardGold": 700,
+    "RewardDiamond": 12,
+    "UnlockFeatures": "ChainArmor",
+    "MaxEnergy": 85,
+    "MaxBuildingSlots": 9,
+    "DigPowerBonus": 35
+  },
+  {
+    "Level": 9,
+    "RequiredExp": 6000,
+    "RewardGold": 900,
+    "RewardDiamond": 15,
+    "UnlockFeatures": "QuestSystem",
+    "MaxEnergy": 90,
+    "MaxBuildingSlots": 10,
+    "DigPowerBonus": 40
+  },
+  {
+    "Level": 10,
+    "RequiredExp": 8500,
+    "RewardGold": 1200,
+    "RewardDiamond": 20,
+    "UnlockFeatures": "SteelPickaxe",
+    "MaxEnergy": 95,
+    "MaxBuildingSlots": 12,
+    "DigPowerBonus": 50
+  },
+  {
+    "Level": 11,
+    "RequiredExp": 11500,
+    "RewardGold": 1500,
+    "RewardDiamond": 25,
+    "UnlockFeatures": "AdvancedQuests",
+    "MaxEnergy": 100,
+    "MaxBuildingSlots": 14,
+    "DigPowerBonus": 55
+  },
+  {
+    "Level": 12,
+    "RequiredExp": 15500,
+    "RewardGold": 2000,
+    "RewardDiamond": 30,
+    "UnlockFeatures": "SpeedBoots",
+    "MaxEnergy": 105,
+    "MaxBuildingSlots": 16,
+    "DigPowerBonus": 60
+  },
+  {
+    "Level": 13,
+    "RequiredExp": 20500,
+    "RewardGold": 2500,
+    "RewardDiamond": 35,
+    "UnlockFeatures": "WeeklyQuests",
+    "MaxEnergy": 110,
+    "MaxBuildingSlots": 18,
+    "DigPowerBonus": 65
+  },
+  {
+    "Level": 14,
+    "RequiredExp": 26500,
+    "RewardGold": 3000,
+    "RewardDiamond": 40,
+    "UnlockFeatures": "GoldNecklace",
+    "MaxEnergy": 115,
+    "MaxBuildingSlots": 20,
+    "DigPowerBonus": 70
+  },
+  {
+    "Level": 15,
+    "RequiredExp": 34000,
+    "RewardGold": 4000,
+    "RewardDiamond": 50,
+    "UnlockFeatures": "PlateArmor",
+    "MaxEnergy": 120,
+    "MaxBuildingSlots": 22,
+    "DigPowerBonus": 80
+  },
+  {
+    "Level": 16,
+    "RequiredExp": 43000,
+    "RewardGold": 5000,
+    "RewardDiamond": 60,
+    "UnlockFeatures": "EnergyAmulet",
+    "MaxEnergy": 125,
+    "MaxBuildingSlots": 24,
+    "DigPowerBonus": 85
+  },
+  {
+    "Level": 17,
+    "RequiredExp": 54000,
+    "RewardGold": 6000,
+    "RewardDiamond": 70,
+    "UnlockFeatures": "AdvancedCrafting",
+    "MaxEnergy": 130,
+    "MaxBuildingSlots": 26,
+    "DigPowerBonus": 90
+  },
+  {
+    "Level": 18,
+    "RequiredExp": 67500,
+    "RewardGold": 7500,
+    "RewardDiamond": 80,
+    "UnlockFeatures": "LuckyRing",
+    "MaxEnergy": 135,
+    "MaxBuildingSlots": 28,
+    "DigPowerBonus": 95
+  },
+  {
+    "Level": 19,
+    "RequiredExp": 83500,
+    "RewardGold": 9000,
+    "RewardDiamond": 90,
+    "UnlockFeatures": "EliteQuests",
+    "MaxEnergy": 140,
+    "MaxBuildingSlots": 30,
+    "DigPowerBonus": 100
+  },
+  {
+    "Level": 20,
+    "RequiredExp": 102500,
+    "RewardGold": 12000,
+    "RewardDiamond": 100,
+    "UnlockFeatures": "DiamondPickaxe",
+    "MaxEnergy": 150,
+    "MaxBuildingSlots": 35,
+    "DigPowerBonus": 120
+  },
+  {
+    "Level": 21,
+    "RequiredExp": 125000,
+    "RewardGold": 15000,
+    "RewardDiamond": 120,
+    "UnlockFeatures": "LegendaryItems",
+    "MaxEnergy": 155,
+    "MaxBuildingSlots": 37,
+    "DigPowerBonus": 125
+  },
+  {
+    "Level": 22,
+    "RequiredExp": 152000,
+    "RewardGold": 18000,
+    "RewardDiamond": 140,
+    "UnlockFeatures": "ExpRing",
+    "MaxEnergy": 160,
+    "MaxBuildingSlots": 39,
+    "DigPowerBonus": 130
+  },
+  {
+    "Level": 23,
+    "RequiredExp": 184000,
+    "RewardGold": 22000,
+    "RewardDiamond": 160,
+    "UnlockFeatures": "MasterQuests",
+    "MaxEnergy": 165,
+    "MaxBuildingSlots": 41,
+    "DigPowerBonus": 135
+  },
+  {
+    "Level": 24,
+    "RequiredExp": 222000,
+    "RewardGold": 26000,
+    "RewardDiamond": 180,
+    "UnlockFeatures": "AdvancedCombat",
+    "MaxEnergy": 170,
+    "MaxBuildingSlots": 43,
+    "DigPowerBonus": 140
+  },
+  {
+    "Level": 25,
+    "RequiredExp": 267000,
+    "RewardGold": 32000,
+    "RewardDiamond": 200,
+    "UnlockFeatures": "MagicRobe",
+    "MaxEnergy": 180,
+    "MaxBuildingSlots": 45,
+    "DigPowerBonus": 150
+  },
+  {
+    "Level": 26,
+    "RequiredExp": 320000,
+    "RewardGold": 38000,
+    "RewardDiamond": 220,
+    "UnlockFeatures": "EliteBuildings",
+    "MaxEnergy": 185,
+    "MaxBuildingSlots": 47,
+    "DigPowerBonus": 155
+  },
+  {
+    "Level": 27,
+    "RequiredExp": 382000,
+    "RewardGold": 45000,
+    "RewardDiamond": 240,
+    "UnlockFeatures": "AncientQuests",
+    "MaxEnergy": 190,
+    "MaxBuildingSlots": 49,
+    "DigPowerBonus": 160
+  },
+  {
+    "Level": 28,
+    "RequiredExp": 455000,
+    "RewardGold": 55000,
+    "RewardDiamond": 260,
+    "UnlockFeatures": "MythicItems",
+    "MaxEnergy": 195,
+    "MaxBuildingSlots": 51,
+    "DigPowerBonus": 165
+  },
+  {
+    "Level": 29,
+    "RequiredExp": 540000,
+    "RewardGold": 65000,
+    "RewardDiamond": 280,
+    "UnlockFeatures": "DragonScale",
+    "MaxEnergy": 200,
+    "MaxBuildingSlots": 53,
+    "DigPowerBonus": 170
+  },
+  {
+    "Level": 30,
+    "RequiredExp": 640000,
+    "RewardGold": 80000,
+    "RewardDiamond": 300,
+    "UnlockFeatures": "MythrilPickaxe",
+    "MaxEnergy": 220,
+    "MaxBuildingSlots": 55,
+    "DigPowerBonus": 200
+  },
+  {
+    "Level": 31,
+    "RequiredExp": 755000,
+    "RewardGold": 95000,
+    "RewardDiamond": 320,
+    "UnlockFeatures": "GrandMasterQuests",
+    "MaxEnergy": 225,
+    "MaxBuildingSlots": 57,
+    "DigPowerBonus": 205
+  },
+  {
+    "Level": 32,
+    "RequiredExp": 890000,
+    "RewardGold": 110000,
+    "RewardDiamond": 340,
+    "UnlockFeatures": "UltimateBuildings",
+    "MaxEnergy": 230,
+    "MaxBuildingSlots": 59,
+    "DigPowerBonus": 210
+  },
+  {
+    "Level": 33,
+    "RequiredExp": 1050000,
+    "RewardGold": 130000,
+    "RewardDiamond": 360,
+    "UnlockFeatures": "CosmicItems",
+    "MaxEnergy": 235,
+    "MaxBuildingSlots": 61,
+    "DigPowerBonus": 215
+  },
+  {
+    "Level": 34,
+    "RequiredExp": 1235000,
+    "RewardGold": 150000,
+    "RewardDiamond": 380,
+    "UnlockFeatures": "DivineQuests",
+    "MaxEnergy": 240,
+    "MaxBuildingSlots": 63,
+    "DigPowerBonus": 220
+  },
+  {
+    "Level": 35,
+    "RequiredExp": 1450000,
+    "RewardGold": 175000,
+    "RewardDiamond": 400,
+    "UnlockFeatures": "DragonPickaxe",
+    "MaxEnergy": 250,
+    "MaxBuildingSlots": 65,
+    "DigPowerBonus": 250
+  },
+  {
+    "Level": 36,
+    "RequiredExp": 1700000,
+    "RewardGold": 200000,
+    "RewardDiamond": 420,
+    "UnlockFeatures": "TranscendentItems",
+    "MaxEnergy": 255,
+    "MaxBuildingSlots": 67,
+    "DigPowerBonus": 255
+  },
+  {
+    "Level": 37,
+    "RequiredExp": 1990000,
+    "RewardGold": 230000,
+    "RewardDiamond": 440,
+    "UnlockFeatures": "CelestialQuests",
+    "MaxEnergy": 260,
+    "MaxBuildingSlots": 69,
+    "DigPowerBonus": 260
+  },
+  {
+    "Level": 38,
+    "RequiredExp": 2325000,
+    "RewardGold": 260000,
+    "RewardDiamond": 460,
+    "UnlockFeatures": "OmnipotentBuildings",
+    "MaxEnergy": 265,
+    "MaxBuildingSlots": 71,
+    "DigPowerBonus": 265
+  },
+  {
+    "Level": 39,
+    "RequiredExp": 2710000,
+    "RewardGold": 300000,
+    "RewardDiamond": 480,
+    "UnlockFeatures": "InfiniteQuests",
+    "MaxEnergy": 270,
+    "MaxBuildingSlots": 73,
+    "DigPowerBonus": 270
+  },
+  {
+    "Level": 40,
+    "RequiredExp": 3150000,
+    "RewardGold": 350000,
+    "RewardDiamond": 500,
+    "UnlockFeatures": "GodTierItems",
+    "MaxEnergy": 300,
+    "MaxBuildingSlots": 75,
+    "DigPowerBonus": 300
+  }
+]

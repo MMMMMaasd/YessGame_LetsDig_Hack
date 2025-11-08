@@ -1,0 +1,88 @@
+{
+  "version": "1.0",
+  "export_time": "2025-10-01 06:10:44",
+  "tables": [
+    "TreasurePools",
+    "RarityCoefficient",
+    "GlobalConfig",
+    "MasterParams",
+    "Resource",
+    "Level",
+    "Building",
+    "Item",
+    "DropTable",
+    "Rank",
+    "ItemPools",
+    "Equipment",
+    "Treasure",
+    "Quest",
+    "ExponentialProbabilityConfig",
+    "PlayerLevel"
+  ],
+  "table_info": {
+    "TreasurePools": {
+      "record_count": 31,
+      "file_name": "TreasurePools.json"
+    },
+    "RarityCoefficient": {
+      "record_count": 14,
+      "file_name": "RarityCoefficient.json"
+    },
+    "GlobalConfig": {
+      "record_count": 11,
+      "file_name": "GlobalConfig.json"
+    },
+    "MasterParams": {
+      "record_count": 51,
+      "file_name": "MasterParams.json"
+    },
+    "Resource": {
+      "record_count": 10,
+      "file_name": "Resource.json"
+    },
+    "Level": {
+      "record_count": 50,
+      "file_name": "Level.json"
+    },
+    "Building": {
+      "record_count": 34,
+      "file_name": "Building.json"
+    },
+    "Item": {
+      "record_count": 32,
+      "file_name": "Item.json"
+    },
+    "DropTable": {
+      "record_count": 5,
+      "file_name": "DropTable.json"
+    },
+    "Rank": {
+      "record_count": 8,
+      "file_name": "Rank.json"
+    },
+    "ItemPools": {
+      "record_count": 38,
+      "file_name": "ItemPools.json"
+    },
+    "Equipment": {
+      "record_count": 22,
+      "file_name": "Equipment.json"
+    },
+    "Treasure": {
+      "record_count": 56,
+      "file_name": "Treasure.json"
+    },
+    "Quest": {
+      "record_count": 10,
+      "file_name": "Quest.json"
+    },
+    "ExponentialProbabilityConfig": {
+      "record_count": 3,
+      "file_name": "ExponentialProbabilityConfig.json"
+    },
+    "PlayerLevel": {
+      "record_count": 40,
+      "file_name": "PlayerLevel.json"
+    }
+  }
+}

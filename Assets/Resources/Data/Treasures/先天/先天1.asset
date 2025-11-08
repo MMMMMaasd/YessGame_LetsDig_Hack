@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54c8a70dfdb9d4d1c954981da11f30da, type: 3}
+  m_Name: "\u5148\u59291"
+  m_EditorClassIdentifier: 
+  Treasure_ID: "T_\u5148\u59291"
+  treasureName: "\u5148\u59291"
+  Shape: []
+  PartSprites: []
+  FullSprite: {fileID: 0}
+  IsInLand: 0
+  IsInInventory: 0
+  PassiveIncome: 0
+  Rarity: 0
+  Level: 1
+  Description: 
+  BaseValue: 0

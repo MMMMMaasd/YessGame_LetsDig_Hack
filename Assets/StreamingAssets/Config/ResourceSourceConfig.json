@@ -1,0 +1,145 @@
+[
+  {
+    "ResourceID": "60",
+    "ResourceType": "Item",
+    "SourceName": "自动挖掘-开启地块",
+    "SourceDescription": "通过自动挖掘功能获得",
+    "TargetUI": "AutoDigPanel",
+    "Priority": 1,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "60",
+    "ResourceType": "Item",
+    "SourceName": "地块开启-批量开启",
+    "SourceDescription": "开启地块有概率获得",
+    "TargetUI": "BuyLandUI",
+    "Priority": 2,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "60",
+    "ResourceType": "Item",
+    "SourceName": "背包-升星消耗",
+    "SourceDescription": "升星失败返还部分材料",
+    "TargetUI": "TreasureUpgradeUI",
+    "Priority": 3,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "0",
+    "ResourceType": "Gold",
+    "SourceName": "地块挖掘-主界面",
+    "SourceDescription": "挖掘地块获得金币",
+    "TargetUI": "MainUI",
+    "Priority": 1,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "0",
+    "ResourceType": "Gold",
+    "SourceName": "离线挂机-自动获取",
+    "SourceDescription": "离线时自动产金",
+    "TargetUI": "MainUI",
+    "Priority": 2,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "0",
+    "ResourceType": "Gold",
+    "SourceName": "官爵俸禄-每日领取",
+    "SourceDescription": "每日领取俸禄奖励",
+    "TargetUI": "RankUI",
+    "Priority": 3,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "land_1",
+    "ResourceType": "Land",
+    "SourceName": "自动挖掘-开启功能",
+    "SourceDescription": "灵脉生成自动产出",
+    "TargetUI": "AutoDigPanel",
+    "Priority": 1,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "land_1",
+    "ResourceType": "Land",
+    "SourceName": "背包-使用地契",
+    "SourceDescription": "使用地契购买地块",
+    "TargetUI": "BuyLandUI",
+    "Priority": 2,
+    "IsEnabled": true,
+    "RequiresMaterial": true,
+    "MaterialItemID": 1
+  },
+  {
+    "ResourceID": "treasure_1",
+    "ResourceType": "Treasure",
+    "SourceName": "地块挖掘-主界面",
+    "SourceDescription": "挖掘地块获得宝物",
+    "TargetUI": "MainUI",
+    "Priority": 1,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "treasure_1",
+    "ResourceType": "Treasure",
+    "SourceName": "地块开启-批量开启",
+    "SourceDescription": "一键开启地块",
+    "TargetUI": "BatchDigUI",
+    "Priority": 2,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "17",
+    "ResourceType": "Item",
+    "SourceName": "商店购买-暂未开放",
+    "SourceDescription": "可在商店中购买获得",
+    "TargetUI": null,
+    "Priority": 1,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "17",
+    "ResourceType": "Item",
+    "SourceName": "活动获取-敬请期待",
+    "SourceDescription": "参与特殊活动获得",
+    "TargetUI": "Disabled",
+    "Priority": 2,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  },
+  {
+    "ResourceID": "17",
+    "ResourceType": "Item",
+    "SourceName": "高级地块-极低概率",
+    "SourceDescription": "开启高级地块有极低概率获得",
+    "TargetUI": "BuyLandUI",
+    "Priority": 3,
+    "IsEnabled": true,
+    "RequiresMaterial": false,
+    "MaterialItemID": 0
+  }
+]

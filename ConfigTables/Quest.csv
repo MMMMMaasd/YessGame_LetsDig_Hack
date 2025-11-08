@@ -1,0 +1,11 @@
+ID,Name,DisplayName,Description,Type,TargetType,TargetID,TargetAmount,RewardGold,RewardDiamond,RewardItems,UnlockLevel,PrerequisiteQuest,IsRepeatable,CooldownHours
+6001,FirstDig,初次挖掘,进行第一次挖掘,Tutorial,Dig,0,1,100,0,"[{""ItemID"":3,""Amount"":10}]",1,0,false,0
+6002,Collect100Gold,收集100金币,收集100枚金币,Daily,CollectResource,1,100,50,1,"[{""ItemID"":4,""Amount"":5}]",2,6001,true,24
+6003,BuildFirstMine,建造第一个金矿,建造你的第一个金矿,Tutorial,BuildBuilding,1001,1,200,0,"[{""ItemID"":7,""Amount"":50}]",1,6001,false,0
+6004,UpgradeBuilding,升级建筑,将任意建筑升级到2级,Daily,UpgradeBuilding,0,1,300,2,"[{""ItemID"":5,""Amount"":10}]",3,6003,true,24
+6005,EquipPickaxe,装备镐子,装备一把铁镐,Tutorial,EquipItem,10002,1,500,0,"[{""ItemID"":6,""Amount"":5}]",5,6002,false,0
+6006,Dig10Times,挖掘10次,进行10次挖掘,Daily,Dig,0,10,200,1,"[{""ItemID"":40002,""Amount"":3}]",3,6001,true,24
+6007,ReachLevel5,达到5级,将玩家等级提升到5级,Achievement,ReachLevel,5,1,1000,5,"[{""ItemID"":30001,""Amount"":1}]",1,6005,false,0
+6008,CollectAllResources,收集所有资源,收集所有类型的基础资源各10个,Weekly,CollectMultipleResources,0,0,800,10,"[{""ItemID"":30002,""Amount"":1}]",8,6007,true,168
+6009,MasterBuilder,建筑大师,拥有5个不同类型的建筑,Achievement,OwnBuildings,0,5,2000,15,"[{""ItemID"":20004,""Amount"":1}]",10,6008,false,0
+6010,TreasureHunter,宝藏猎人,挖出50件装备,Achievement,DigEquipment,0,50,5000,25,"[{""ItemID"":10004,""Amount"":1}]",15,6009,false,0

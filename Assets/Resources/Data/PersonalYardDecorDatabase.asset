@@ -1,0 +1,235 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25c99ed804ae0468398d03c39a496245, type: 3}
+  m_Name: PersonalYardDecorDatabase
+  m_EditorClassIdentifier: 
+  AllDecors:
+  - ID: 1001
+    Name: "\u7AF9\u8305\u8349\u5C4B"
+    Description: "\u7AF9\u8305\u8349\u5C4B"
+    Type: 0
+    BonusType: 0
+    VisitorBonus: 2
+    VisitorMul: 1
+    Price: 2000
+    Rarity: 0
+    Icon: {fileID: 21300000, guid: ce5b873f4af00dd41869ad4540c7ba25, type: 3}
+    Value: 2000
+  - ID: 1002
+    Name: "\u9752\u7FE0\u74F7\u5C4B"
+    Description: "\u9752\u7FE0\u74F7\u5C4B"
+    Type: 0
+    BonusType: 0
+    VisitorBonus: 4
+    VisitorMul: 1
+    Price: 5000
+    Rarity: 1
+    Icon: {fileID: 21300000, guid: e1f65c2c578a2f34da627d589b689176, type: 3}
+    Value: 5000
+  - ID: 1003
+    Name: "\u7FE1\u7FE0\u7389\u5C4B"
+    Description: "\u7FE1\u7FE0\u7389\u5C4B"
+    Type: 0
+    BonusType: 0
+    VisitorBonus: 7
+    VisitorMul: 1
+    Price: 10000
+    Rarity: 2
+    Icon: {fileID: 21300000, guid: dadddafee0ad20d45bfb10bb2f23954d, type: 3}
+    Value: 10000
+  - ID: 1004
+    Name: "\u91D1\u9876\u9F99\u5C4B"
+    Description: "\u91D1\u9876\u9F99\u5C4B"
+    Type: 0
+    BonusType: 0
+    VisitorBonus: 10
+    VisitorMul: 1
+    Price: 20000
+    Rarity: 3
+    Icon: {fileID: 21300000, guid: 5d1aae7c2c9861648abd05ae38774e45, type: 3}
+    Value: 20000
+  - ID: 2001
+    Name: "\u7AF9\u8305\u5899\u58C1"
+    Description: "\u7AF9\u8305\u5899\u58C1"
+    Type: 1
+    BonusType: 0
+    VisitorBonus: 2
+    VisitorMul: 1
+    Price: 2000
+    Rarity: 0
+    Icon: {fileID: 21300000, guid: 010bc75ccc361c64dad237d53a45fed9, type: 3}
+    Value: 2000
+  - ID: 2002
+    Name: "\u9752\u7FE0\u74F7\u58C1"
+    Description: "\u9752\u7FE0\u74F7\u58C1"
+    Type: 1
+    BonusType: 0
+    VisitorBonus: 4
+    VisitorMul: 1
+    Price: 5000
+    Rarity: 1
+    Icon: {fileID: 21300000, guid: 68f65484a0799104380cedf937d55af6, type: 3}
+    Value: 5000
+  - ID: 2003
+    Name: "\u7FE1\u7FE0\u7389\u58C1"
+    Description: "\u7FE1\u7FE0\u7389\u58C1"
+    Type: 1
+    BonusType: 0
+    VisitorBonus: 7
+    VisitorMul: 1
+    Price: 10000
+    Rarity: 2
+    Icon: {fileID: 21300000, guid: d6a8b3f11aff66949ae96482621a6b0e, type: 3}
+    Value: 10000
+  - ID: 2004
+    Name: "\u91D1\u9876\u9F99\u58C1"
+    Description: "\u91D1\u9876\u9F99\u58C1"
+    Type: 1
+    BonusType: 0
+    VisitorBonus: 10
+    VisitorMul: 1
+    Price: 20000
+    Rarity: 3
+    Icon: {fileID: 21300000, guid: 13ab6b3e0ab83f64b87e76dfe860bd39, type: 3}
+    Value: 20000
+  - ID: 3001
+    Name: "\u7816\u6728\u6C34\u4E95"
+    Description: "\u7816\u6728\u6C34\u4E95"
+    Type: 2
+    BonusType: 0
+    VisitorBonus: 2
+    VisitorMul: 1
+    Price: 2000
+    Rarity: 0
+    Icon: {fileID: 21300000, guid: 2972dca94287138488442e46ccb7fdce, type: 3}
+    Value: 2000
+  - ID: 3002
+    Name: "\u9752\u7FE0\u74F7\u4E95"
+    Description: "\u9752\u7FE0\u74F7\u4E95"
+    Type: 2
+    BonusType: 0
+    VisitorBonus: 4
+    VisitorMul: 1
+    Price: 5000
+    Rarity: 1
+    Icon: {fileID: 21300000, guid: 1478841f109f17f449953848cc881d7e, type: 3}
+    Value: 5000
+  - ID: 3003
+    Name: "\u7FE1\u7FE0\u7389\u4E95"
+    Description: "\u7FE1\u7FE0\u7389\u4E95"
+    Type: 2
+    BonusType: 0
+    VisitorBonus: 7
+    VisitorMul: 1
+    Price: 10000
+    Rarity: 2
+    Icon: {fileID: 21300000, guid: 2008eaeb655e60f4bb1688ed855d6361, type: 3}
+    Value: 10000
+  - ID: 3004
+    Name: "\u91D1\u7389\u9F99\u4E95"
+    Description: "\u91D1\u7389\u9F99\u4E95"
+    Type: 2
+    BonusType: 0
+    VisitorBonus: 10
+    VisitorMul: 1
+    Price: 20000
+    Rarity: 3
+    Icon: {fileID: 21300000, guid: eb2267a36dcdfbf4b9a77de9bfb5f169, type: 3}
+    Value: 20000
+  - ID: 4001
+    Name: "\u8305\u7AF9\u796D\u53F0"
+    Description: "\u8305\u7AF9\u796D\u53F0"
+    Type: 3
+    BonusType: 0
+    VisitorBonus: 2
+    VisitorMul: 1
+    Price: 2000
+    Rarity: 0
+    Icon: {fileID: 21300000, guid: 3f7c64801437d9a418c4109027bacff1, type: 3}
+    Value: 2000
+  - ID: 4002
+    Name: "\u7FE0\u74F7\u796D\u53F0"
+    Description: "\u7FE0\u74F7\u796D\u53F0"
+    Type: 3
+    BonusType: 0
+    VisitorBonus: 4
+    VisitorMul: 1
+    Price: 5000
+    Rarity: 1
+    Icon: {fileID: 21300000, guid: 05c620aaa9782d441a23d8a3f9787886, type: 3}
+    Value: 5000
+  - ID: 4003
+    Name: "\u6BB7\u7EA2\u796D\u53F0"
+    Description: "\u6BB7\u7EA2\u796D\u53F0"
+    Type: 3
+    BonusType: 0
+    VisitorBonus: 7
+    VisitorMul: 1
+    Price: 10000
+    Rarity: 2
+    Icon: {fileID: 21300000, guid: eea9dcc0d1c7ba742965faa97a9de7e7, type: 3}
+    Value: 10000
+  - ID: 4004
+    Name: "\u516B\u89D2\u91D1\u7389\u53F0"
+    Description: "\u516B\u89D2\u91D1\u7389\u53F0"
+    Type: 3
+    BonusType: 0
+    VisitorBonus: 10
+    VisitorMul: 1
+    Price: 20000
+    Rarity: 3
+    Icon: {fileID: 21300000, guid: d3e2f6824ac3a7946a575810347a6d97, type: 3}
+    Value: 20000
+  - ID: 5001
+    Name: "\u7A84\u6728\u95E8"
+    Description: "\u7A84\u6728\u95E8"
+    Type: 4
+    BonusType: 0
+    VisitorBonus: 2
+    VisitorMul: 1
+    Price: 2000
+    Rarity: 0
+    Icon: {fileID: 21300000, guid: 823f869063c46aa4bbe79c143102ecd9, type: 3}
+    Value: 2000
+  - ID: 5002
+    Name: "\u9752\u7FE0\u74F7\u95E8"
+    Description: "\u9752\u7FE0\u74F7\u95E8"
+    Type: 4
+    BonusType: 0
+    VisitorBonus: 4
+    VisitorMul: 1
+    Price: 5000
+    Rarity: 1
+    Icon: {fileID: 21300000, guid: e1f65c2c578a2f34da627d589b689176, type: 3}
+    Value: 5000
+  - ID: 5003
+    Name: "\u7FE1\u7FE0\u7389\u95E8"
+    Description: "\u7FE1\u7FE0\u7389\u95E8"
+    Type: 4
+    BonusType: 0
+    VisitorBonus: 7
+    VisitorMul: 1
+    Price: 10000
+    Rarity: 2
+    Icon: {fileID: 21300000, guid: dadddafee0ad20d45bfb10bb2f23954d, type: 3}
+    Value: 10000
+  - ID: 5004
+    Name: "\u91D1\u9876\u9F99\u95E8"
+    Description: "\u91D1\u9876\u9F99\u95E8"
+    Type: 4
+    BonusType: 0
+    VisitorBonus: 10
+    VisitorMul: 1
+    Price: 20000
+    Rarity: 3
+    Icon: {fileID: 21300000, guid: 813f4c413f23d024396c89b27ed6960c, type: 3}
+    Value: 20000

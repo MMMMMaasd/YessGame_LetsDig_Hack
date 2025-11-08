@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad6f2781698bf0e4aa25f79477a003c3, type: 3}
+  m_Name: RarityConfig
+  m_EditorClassIdentifier: 
+  rarityConfigs:
+  - rarity: 0
+    backgroundTag: {fileID: 21300000, guid: 5713f95a96ae13142b9a62c5c4545310, type: 3}
+    treasureNameTag: {fileID: 21300000, guid: 3fa12e52b1e6ae747a059f5ab3161d9c, type: 3}
+    color: {r: 0.92941177, g: 0.8392157, b: 0.7529412, a: 1}
+  - rarity: 1
+    backgroundTag: {fileID: 21300000, guid: 76eac662c3ae1044799136355a6d55e1, type: 3}
+    treasureNameTag: {fileID: 21300000, guid: 3fa12e52b1e6ae747a059f5ab3161d9c, type: 3}
+    color: {r: 0.62352943, g: 0.7764706, b: 0.52156866, a: 1}
+  - rarity: 2
+    backgroundTag: {fileID: 21300000, guid: a0767f47c783f3649a0e3a034ae39265, type: 3}
+    treasureNameTag: {fileID: 21300000, guid: 3fa12e52b1e6ae747a059f5ab3161d9c, type: 3}
+    color: {r: 0.30980393, g: 0.6392157, b: 0.8745098, a: 1}
+  - rarity: 3
+    backgroundTag: {fileID: 21300000, guid: 4f3c84e532a700645b936d9a5d905043, type: 3}
+    treasureNameTag: {fileID: 21300000, guid: 3fa12e52b1e6ae747a059f5ab3161d9c, type: 3}
+    color: {r: 0.83137256, g: 0.5019608, b: 0.84313726, a: 1}
+  - rarity: 4
+    backgroundTag: {fileID: 21300000, guid: 6e6d59fc9c7a2a04b94283671e20703c, type: 3}
+    treasureNameTag: {fileID: 21300000, guid: 3fa12e52b1e6ae747a059f5ab3161d9c, type: 3}
+    color: {r: 0.9411765, g: 0.6156863, b: 0.29803923, a: 1}
+  - rarity: 5
+    backgroundTag: {fileID: 21300000, guid: 91f0e8be470eb3d4b954e94783294d10, type: 3}
+    treasureNameTag: {fileID: 21300000, guid: 1faef5b269e7764439dc1c998f637c53, type: 3}
+    color: {r: 0.9098039, g: 0.29803923, b: 0.32156864, a: 1}
+  - rarity: 6
+    backgroundTag: {fileID: 21300000, guid: 90efe6ecdd2ffa0478ebd5a684ac4d35, type: 3}
+    treasureNameTag: {fileID: 21300000, guid: 3fa12e52b1e6ae747a059f5ab3161d9c, type: 3}
+    color: {r: 1, g: 0.90588236, b: 0.32941177, a: 1}
+  - rarity: 7
+    backgroundTag: {fileID: 21300000, guid: dc6b7e0f4d3c7f742bd7f2855533d25b, type: 3}
+    treasureNameTag: {fileID: 21300000, guid: 1716b06112ea1c74ca4c2bbaab1bc61f, type: 3}
+    color: {r: 0.34901962, g: 0.92941177, b: 0.8745098, a: 1}
+  - rarity: 8
+    backgroundTag: {fileID: 21300000, guid: 1ca77f44eb0c38742ae5fafb04fa214c, type: 3}
+    treasureNameTag: {fileID: 21300000, guid: 3fa12e52b1e6ae747a059f5ab3161d9c, type: 3}
+    color: {r: 0.98039216, g: 0.9882353, b: 0.77254903, a: 1}

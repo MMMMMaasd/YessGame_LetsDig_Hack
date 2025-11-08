@@ -1,0 +1,11 @@
+ID,Name,DisplayName,Description,MaxValue,InitialValue,IconPath,Type
+1,Gold,金币,游戏内基础货币,999999999,30000000,Icons/gold,Currency
+2,Diamond,钻石,高级货币,999999,0,Icons/diamond,Currency
+3,Energy,体力,挖掘所需的体力值,100,50,Icons/energy,Energy
+4,Wood,木材,建筑材料,99999,100,Icons/wood,Material
+5,Stone,石头,建筑材料,99999,50,Icons/stone,Material
+6,Iron,铁矿,高级建筑材料,9999,10,Icons/iron,Material
+7,Exp,经验值,玩家经验,999999999,0,Icons/exp,Experience
+8,LuckValue,幸运值,影响掉落概率,1000,100,Icons/luck,Special
+9,VipPoints,VIP积分,VIP系统积分,999999,0,Icons/vip,Special
+10,Food,食物,恢复体力的消耗品,999,0,Icons/food,Consumable

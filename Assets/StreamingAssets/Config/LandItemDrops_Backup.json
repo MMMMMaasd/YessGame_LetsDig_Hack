@@ -1,0 +1,2330 @@
+[
+  {
+    "ID": 1,
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": 1,
+    "Probability": 0.071429
+  },
+  {
+    "ID": 2,
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": 14,
+    "Probability": 0.035714
+  },
+  {
+    "ID": 3,
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": 13,
+    "Probability": 0.028571
+  },
+  {
+    "ID": 4,
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": 43,
+    "Probability": 0.035714
+  },
+  {
+    "ID": 5,
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": 21,
+    "Probability": 0.014286
+  },
+  {
+    "ID": 6,
+    "LandID": "Land_1_1_HYTK",
+    "ItemID": 26,
+    "Probability": 0.014286
+  },
+  {
+    "ID": 7,
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": 1,
+    "Probability": 0.059259
+  },
+  {
+    "ID": 8,
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": 14,
+    "Probability": 0.037037
+  },
+  {
+    "ID": 9,
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": 13,
+    "Probability": 0.02963
+  },
+  {
+    "ID": 10,
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": 43,
+    "Probability": 0.02963
+  },
+  {
+    "ID": 11,
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": 21,
+    "Probability": 0.022222
+  },
+  {
+    "ID": 12,
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": 26,
+    "Probability": 0.014815
+  },
+  {
+    "ID": 13,
+    "LandID": "Land_1_2_SSBY",
+    "ItemID": 27,
+    "Probability": 0.007407
+  },
+  {
+    "ID": 14,
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": 1,
+    "Probability": 0.049286
+  },
+  {
+    "ID": 15,
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": 14,
+    "Probability": 0.041071
+  },
+  {
+    "ID": 16,
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": 13,
+    "Probability": 0.032857
+  },
+  {
+    "ID": 17,
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": 15,
+    "Probability": 0.024643
+  },
+  {
+    "ID": 18,
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": 26,
+    "Probability": 0.024643
+  },
+  {
+    "ID": 19,
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": 27,
+    "Probability": 0.016429
+  },
+  {
+    "ID": 20,
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": 21,
+    "Probability": 0.016429
+  },
+  {
+    "ID": 21,
+    "LandID": "Land_1_3_FQKD",
+    "ItemID": 43,
+    "Probability": 0.024643
+  },
+  {
+    "ID": 22,
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": 1,
+    "Probability": 0.045192
+  },
+  {
+    "ID": 23,
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": 14,
+    "Probability": 0.045192
+  },
+  {
+    "ID": 24,
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": 13,
+    "Probability": 0.036154
+  },
+  {
+    "ID": 25,
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": 15,
+    "Probability": 0.027115
+  },
+  {
+    "ID": 26,
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": 26,
+    "Probability": 0.027115
+  },
+  {
+    "ID": 27,
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": 27,
+    "Probability": 0.018077
+  },
+  {
+    "ID": 28,
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": 21,
+    "Probability": 0.018077
+  },
+  {
+    "ID": 29,
+    "LandID": "Land_2_1_FZFX",
+    "ItemID": 43,
+    "Probability": 0.018077
+  },
+  {
+    "ID": 30,
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": 1,
+    "Probability": 0.034138
+  },
+  {
+    "ID": 31,
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": 14,
+    "Probability": 0.034138
+  },
+  {
+    "ID": 32,
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": 13,
+    "Probability": 0.030345
+  },
+  {
+    "ID": 33,
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": 15,
+    "Probability": 0.026552
+  },
+  {
+    "ID": 34,
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": 26,
+    "Probability": 0.022759
+  },
+  {
+    "ID": 35,
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": 27,
+    "Probability": 0.018966
+  },
+  {
+    "ID": 36,
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": 21,
+    "Probability": 0.018966
+  },
+  {
+    "ID": 37,
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": 43,
+    "Probability": 0.018966
+  },
+  {
+    "ID": 38,
+    "LandID": "Land_2_2_FYGL",
+    "ItemID": 16,
+    "Probability": 0.015172
+  },
+  {
+    "ID": 39,
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": 1,
+    "Probability": 0.033443
+  },
+  {
+    "ID": 40,
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": 14,
+    "Probability": 0.033443
+  },
+  {
+    "ID": 41,
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": 13,
+    "Probability": 0.029262
+  },
+  {
+    "ID": 42,
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": 15,
+    "Probability": 0.029262
+  },
+  {
+    "ID": 43,
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": 26,
+    "Probability": 0.025082
+  },
+  {
+    "ID": 44,
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": 27,
+    "Probability": 0.025082
+  },
+  {
+    "ID": 45,
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": 21,
+    "Probability": 0.020902
+  },
+  {
+    "ID": 46,
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": 43,
+    "Probability": 0.020902
+  },
+  {
+    "ID": 47,
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": 16,
+    "Probability": 0.020902
+  },
+  {
+    "ID": 48,
+    "LandID": "Land_2_3_YGFX",
+    "ItemID": 32,
+    "Probability": 0.016721
+  },
+  {
+    "ID": 49,
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": 1,
+    "Probability": 0.030484
+  },
+  {
+    "ID": 50,
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": 14,
+    "Probability": 0.034839
+  },
+  {
+    "ID": 51,
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": 13,
+    "Probability": 0.030484
+  },
+  {
+    "ID": 52,
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": 15,
+    "Probability": 0.030484
+  },
+  {
+    "ID": 53,
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": 26,
+    "Probability": 0.026129
+  },
+  {
+    "ID": 54,
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": 27,
+    "Probability": 0.026129
+  },
+  {
+    "ID": 55,
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": 21,
+    "Probability": 0.021774
+  },
+  {
+    "ID": 56,
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": 43,
+    "Probability": 0.021774
+  },
+  {
+    "ID": 57,
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": 16,
+    "Probability": 0.026129
+  },
+  {
+    "ID": 58,
+    "LandID": "Land_3_1_QSXK",
+    "ItemID": 32,
+    "Probability": 0.021774
+  },
+  {
+    "ID": 59,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 1,
+    "Probability": 0.031818
+  },
+  {
+    "ID": 60,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 14,
+    "Probability": 0.037121
+  },
+  {
+    "ID": 61,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 13,
+    "Probability": 0.037121
+  },
+  {
+    "ID": 62,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 15,
+    "Probability": 0.037121
+  },
+  {
+    "ID": 63,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 26,
+    "Probability": 0.031818
+  },
+  {
+    "ID": 64,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 27,
+    "Probability": 0.031818
+  },
+  {
+    "ID": 65,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 21,
+    "Probability": 0.031818
+  },
+  {
+    "ID": 66,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 43,
+    "Probability": 0.026515
+  },
+  {
+    "ID": 67,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 16,
+    "Probability": 0.031818
+  },
+  {
+    "ID": 68,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 32,
+    "Probability": 0.031818
+  },
+  {
+    "ID": 69,
+    "LandID": "Land_3_2_QCZF",
+    "ItemID": 33,
+    "Probability": 0.021212
+  },
+  {
+    "ID": 70,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 1,
+    "Probability": 0.028309
+  },
+  {
+    "ID": 71,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 14,
+    "Probability": 0.033971
+  },
+  {
+    "ID": 72,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 13,
+    "Probability": 0.033971
+  },
+  {
+    "ID": 73,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 15,
+    "Probability": 0.033971
+  },
+  {
+    "ID": 74,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 26,
+    "Probability": 0.033971
+  },
+  {
+    "ID": 75,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 27,
+    "Probability": 0.033971
+  },
+  {
+    "ID": 76,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 21,
+    "Probability": 0.033971
+  },
+  {
+    "ID": 77,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 43,
+    "Probability": 0.028309
+  },
+  {
+    "ID": 78,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 16,
+    "Probability": 0.039632
+  },
+  {
+    "ID": 79,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 32,
+    "Probability": 0.033971
+  },
+  {
+    "ID": 80,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 33,
+    "Probability": 0.028309
+  },
+  {
+    "ID": 81,
+    "LandID": "Land_3_3_TZTJ",
+    "ItemID": 34,
+    "Probability": 0.022647
+  },
+  {
+    "ID": 82,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 1,
+    "Probability": 0.024
+  },
+  {
+    "ID": 83,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 14,
+    "Probability": 0.036
+  },
+  {
+    "ID": 84,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 13,
+    "Probability": 0.036
+  },
+  {
+    "ID": 85,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 15,
+    "Probability": 0.036
+  },
+  {
+    "ID": 86,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 26,
+    "Probability": 0.036
+  },
+  {
+    "ID": 87,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 27,
+    "Probability": 0.036
+  },
+  {
+    "ID": 88,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 21,
+    "Probability": 0.036
+  },
+  {
+    "ID": 89,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 43,
+    "Probability": 0.03
+  },
+  {
+    "ID": 90,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 16,
+    "Probability": 0.042
+  },
+  {
+    "ID": 91,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 32,
+    "Probability": 0.042
+  },
+  {
+    "ID": 92,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 33,
+    "Probability": 0.036
+  },
+  {
+    "ID": 93,
+    "LandID": "Land_4_1_ZQML",
+    "ItemID": 34,
+    "Probability": 0.03
+  },
+  {
+    "ID": 94,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 1,
+    "Probability": 0.021945
+  },
+  {
+    "ID": 95,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 14,
+    "Probability": 0.034137
+  },
+  {
+    "ID": 96,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 13,
+    "Probability": 0.034137
+  },
+  {
+    "ID": 97,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 15,
+    "Probability": 0.034137
+  },
+  {
+    "ID": 98,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 26,
+    "Probability": 0.034137
+  },
+  {
+    "ID": 99,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 27,
+    "Probability": 0.036575
+  },
+  {
+    "ID": 100,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 21,
+    "Probability": 0.036575
+  },
+  {
+    "ID": 101,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 43,
+    "Probability": 0.030479
+  },
+  {
+    "ID": 102,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 16,
+    "Probability": 0.042671
+  },
+  {
+    "ID": 103,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 32,
+    "Probability": 0.042671
+  },
+  {
+    "ID": 104,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 33,
+    "Probability": 0.036575
+  },
+  {
+    "ID": 105,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 34,
+    "Probability": 0.036575
+  },
+  {
+    "ID": 106,
+    "LandID": "Land_4_2_XJTY",
+    "ItemID": 35,
+    "Probability": 0.024384
+  },
+  {
+    "ID": 107,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 1,
+    "Probability": 0.019115
+  },
+  {
+    "ID": 108,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 14,
+    "Probability": 0.031859
+  },
+  {
+    "ID": 109,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 13,
+    "Probability": 0.031859
+  },
+  {
+    "ID": 110,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 15,
+    "Probability": 0.031859
+  },
+  {
+    "ID": 111,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 26,
+    "Probability": 0.031859
+  },
+  {
+    "ID": 112,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 27,
+    "Probability": 0.038231
+  },
+  {
+    "ID": 113,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 21,
+    "Probability": 0.038231
+  },
+  {
+    "ID": 114,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 43,
+    "Probability": 0.031859
+  },
+  {
+    "ID": 115,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 16,
+    "Probability": 0.050974
+  },
+  {
+    "ID": 116,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 32,
+    "Probability": 0.050974
+  },
+  {
+    "ID": 117,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 33,
+    "Probability": 0.044603
+  },
+  {
+    "ID": 118,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 34,
+    "Probability": 0.038231
+  },
+  {
+    "ID": 119,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 35,
+    "Probability": 0.031859
+  },
+  {
+    "ID": 120,
+    "LandID": "Land_4_3_YWTT",
+    "ItemID": 36,
+    "Probability": 0.025487
+  },
+  {
+    "ID": 121,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 1,
+    "Probability": 0.017378
+  },
+  {
+    "ID": 122,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 14,
+    "Probability": 0.028963
+  },
+  {
+    "ID": 123,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 13,
+    "Probability": 0.028963
+  },
+  {
+    "ID": 124,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 15,
+    "Probability": 0.028963
+  },
+  {
+    "ID": 125,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 26,
+    "Probability": 0.028963
+  },
+  {
+    "ID": 126,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 27,
+    "Probability": 0.034756
+  },
+  {
+    "ID": 127,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 21,
+    "Probability": 0.034756
+  },
+  {
+    "ID": 128,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 43,
+    "Probability": 0.028963
+  },
+  {
+    "ID": 129,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 16,
+    "Probability": 0.046341
+  },
+  {
+    "ID": 130,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 32,
+    "Probability": 0.046341
+  },
+  {
+    "ID": 131,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 33,
+    "Probability": 0.046341
+  },
+  {
+    "ID": 132,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 34,
+    "Probability": 0.040549
+  },
+  {
+    "ID": 133,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 35,
+    "Probability": 0.034756
+  },
+  {
+    "ID": 134,
+    "LandID": "Land_5_1_LLCJ",
+    "ItemID": 36,
+    "Probability": 0.028963
+  },
+  {
+    "ID": 135,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 1,
+    "Probability": 0.015294
+  },
+  {
+    "ID": 136,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 14,
+    "Probability": 0.029314
+  },
+  {
+    "ID": 137,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 13,
+    "Probability": 0.029314
+  },
+  {
+    "ID": 138,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 15,
+    "Probability": 0.029314
+  },
+  {
+    "ID": 139,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 26,
+    "Probability": 0.029314
+  },
+  {
+    "ID": 140,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 27,
+    "Probability": 0.035686
+  },
+  {
+    "ID": 141,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 21,
+    "Probability": 0.035686
+  },
+  {
+    "ID": 142,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 43,
+    "Probability": 0.029314
+  },
+  {
+    "ID": 143,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 16,
+    "Probability": 0.053529
+  },
+  {
+    "ID": 144,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 32,
+    "Probability": 0.053529
+  },
+  {
+    "ID": 145,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 33,
+    "Probability": 0.053529
+  },
+  {
+    "ID": 146,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 34,
+    "Probability": 0.048431
+  },
+  {
+    "ID": 147,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 35,
+    "Probability": 0.042059
+  },
+  {
+    "ID": 148,
+    "LandID": "Land_5_2_LLHL",
+    "ItemID": 36,
+    "Probability": 0.035686
+  },
+  {
+    "ID": 149,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 1,
+    "Probability": 0.012864
+  },
+  {
+    "ID": 150,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 14,
+    "Probability": 0.025727
+  },
+  {
+    "ID": 151,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 13,
+    "Probability": 0.025727
+  },
+  {
+    "ID": 152,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 15,
+    "Probability": 0.025727
+  },
+  {
+    "ID": 153,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 26,
+    "Probability": 0.025727
+  },
+  {
+    "ID": 154,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 27,
+    "Probability": 0.032159
+  },
+  {
+    "ID": 155,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 21,
+    "Probability": 0.032159
+  },
+  {
+    "ID": 156,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 43,
+    "Probability": 0.025727
+  },
+  {
+    "ID": 157,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 16,
+    "Probability": 0.057886
+  },
+  {
+    "ID": 158,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 32,
+    "Probability": 0.057886
+  },
+  {
+    "ID": 159,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 33,
+    "Probability": 0.057886
+  },
+  {
+    "ID": 160,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 34,
+    "Probability": 0.051455
+  },
+  {
+    "ID": 161,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 35,
+    "Probability": 0.051455
+  },
+  {
+    "ID": 162,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 36,
+    "Probability": 0.045023
+  },
+  {
+    "ID": 163,
+    "LandID": "Land_5_3_SJTY",
+    "ItemID": 37,
+    "Probability": 0.038591
+  },
+  {
+    "ID": 164,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 1,
+    "Probability": 0.013232
+  },
+  {
+    "ID": 165,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 14,
+    "Probability": 0.026464
+  },
+  {
+    "ID": 166,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 13,
+    "Probability": 0.026464
+  },
+  {
+    "ID": 167,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 15,
+    "Probability": 0.026464
+  },
+  {
+    "ID": 168,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 26,
+    "Probability": 0.026464
+  },
+  {
+    "ID": 169,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 27,
+    "Probability": 0.03308
+  },
+  {
+    "ID": 170,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 21,
+    "Probability": 0.03308
+  },
+  {
+    "ID": 171,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 43,
+    "Probability": 0.026464
+  },
+  {
+    "ID": 172,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 16,
+    "Probability": 0.063514
+  },
+  {
+    "ID": 173,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 32,
+    "Probability": 0.063514
+  },
+  {
+    "ID": 174,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 33,
+    "Probability": 0.063514
+  },
+  {
+    "ID": 175,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 34,
+    "Probability": 0.056898
+  },
+  {
+    "ID": 176,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 35,
+    "Probability": 0.056898
+  },
+  {
+    "ID": 177,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 36,
+    "Probability": 0.050282
+  },
+  {
+    "ID": 178,
+    "LandID": "Land_6_1_BYQM",
+    "ItemID": 37,
+    "Probability": 0.043666
+  },
+  {
+    "ID": 179,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 1,
+    "Probability": 0.01038
+  },
+  {
+    "ID": 180,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 14,
+    "Probability": 0.023355
+  },
+  {
+    "ID": 181,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 13,
+    "Probability": 0.023355
+  },
+  {
+    "ID": 182,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 15,
+    "Probability": 0.023355
+  },
+  {
+    "ID": 183,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 26,
+    "Probability": 0.023355
+  },
+  {
+    "ID": 184,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 27,
+    "Probability": 0.029843
+  },
+  {
+    "ID": 185,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 21,
+    "Probability": 0.029843
+  },
+  {
+    "ID": 186,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 43,
+    "Probability": 0.023355
+  },
+  {
+    "ID": 187,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 16,
+    "Probability": 0.064876
+  },
+  {
+    "ID": 188,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 32,
+    "Probability": 0.064876
+  },
+  {
+    "ID": 189,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 33,
+    "Probability": 0.064876
+  },
+  {
+    "ID": 190,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 34,
+    "Probability": 0.058388
+  },
+  {
+    "ID": 191,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 35,
+    "Probability": 0.058388
+  },
+  {
+    "ID": 192,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 36,
+    "Probability": 0.051901
+  },
+  {
+    "ID": 193,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 37,
+    "Probability": 0.045413
+  },
+  {
+    "ID": 194,
+    "LandID": "Land_6_2_LJYD",
+    "ItemID": 38,
+    "Probability": 0.032438
+  },
+  {
+    "ID": 195,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 1,
+    "Probability": 0.007535
+  },
+  {
+    "ID": 196,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 14,
+    "Probability": 0.020093
+  },
+  {
+    "ID": 197,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 13,
+    "Probability": 0.020093
+  },
+  {
+    "ID": 198,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 15,
+    "Probability": 0.020093
+  },
+  {
+    "ID": 199,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 26,
+    "Probability": 0.020093
+  },
+  {
+    "ID": 200,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 27,
+    "Probability": 0.026372
+  },
+  {
+    "ID": 201,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 21,
+    "Probability": 0.026372
+  },
+  {
+    "ID": 202,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 43,
+    "Probability": 0.020093
+  },
+  {
+    "ID": 203,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 16,
+    "Probability": 0.065302
+  },
+  {
+    "ID": 204,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 32,
+    "Probability": 0.065302
+  },
+  {
+    "ID": 205,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 33,
+    "Probability": 0.065302
+  },
+  {
+    "ID": 206,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 34,
+    "Probability": 0.059023
+  },
+  {
+    "ID": 207,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 35,
+    "Probability": 0.059023
+  },
+  {
+    "ID": 208,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 36,
+    "Probability": 0.052744
+  },
+  {
+    "ID": 209,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 37,
+    "Probability": 0.046465
+  },
+  {
+    "ID": 210,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 38,
+    "Probability": 0.040186
+  },
+  {
+    "ID": 211,
+    "LandID": "Land_6_3_YBCT",
+    "ItemID": 39,
+    "Probability": 0.033907
+  },
+  {
+    "ID": 212,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 1,
+    "Probability": 0.005268
+  },
+  {
+    "ID": 213,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 14,
+    "Probability": 0.015804
+  },
+  {
+    "ID": 214,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 13,
+    "Probability": 0.015804
+  },
+  {
+    "ID": 215,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 15,
+    "Probability": 0.015804
+  },
+  {
+    "ID": 216,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 26,
+    "Probability": 0.015804
+  },
+  {
+    "ID": 217,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 27,
+    "Probability": 0.021071
+  },
+  {
+    "ID": 218,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 21,
+    "Probability": 0.021071
+  },
+  {
+    "ID": 219,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 43,
+    "Probability": 0.015804
+  },
+  {
+    "ID": 220,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 16,
+    "Probability": 0.057946
+  },
+  {
+    "ID": 221,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 32,
+    "Probability": 0.057946
+  },
+  {
+    "ID": 222,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 33,
+    "Probability": 0.057946
+  },
+  {
+    "ID": 223,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 34,
+    "Probability": 0.052679
+  },
+  {
+    "ID": 224,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 35,
+    "Probability": 0.052679
+  },
+  {
+    "ID": 225,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 36,
+    "Probability": 0.047411
+  },
+  {
+    "ID": 226,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 37,
+    "Probability": 0.042143
+  },
+  {
+    "ID": 227,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 38,
+    "Probability": 0.036875
+  },
+  {
+    "ID": 228,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 39,
+    "Probability": 0.031607
+  },
+  {
+    "ID": 229,
+    "LandID": "Land_7_1_XTGS",
+    "ItemID": 40,
+    "Probability": 0.026339
+  },
+  {
+    "ID": 230,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 1,
+    "Probability": 0.004301
+  },
+  {
+    "ID": 231,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 14,
+    "Probability": 0.015052
+  },
+  {
+    "ID": 232,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 13,
+    "Probability": 0.015052
+  },
+  {
+    "ID": 233,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 15,
+    "Probability": 0.015052
+  },
+  {
+    "ID": 234,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 26,
+    "Probability": 0.015052
+  },
+  {
+    "ID": 235,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 27,
+    "Probability": 0.020428
+  },
+  {
+    "ID": 236,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 21,
+    "Probability": 0.020428
+  },
+  {
+    "ID": 237,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 43,
+    "Probability": 0.015052
+  },
+  {
+    "ID": 238,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 16,
+    "Probability": 0.061285
+  },
+  {
+    "ID": 239,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 32,
+    "Probability": 0.061285
+  },
+  {
+    "ID": 240,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 33,
+    "Probability": 0.061285
+  },
+  {
+    "ID": 241,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 34,
+    "Probability": 0.055909
+  },
+  {
+    "ID": 242,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 35,
+    "Probability": 0.055909
+  },
+  {
+    "ID": 243,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 36,
+    "Probability": 0.050533
+  },
+  {
+    "ID": 244,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 37,
+    "Probability": 0.045157
+  },
+  {
+    "ID": 245,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 38,
+    "Probability": 0.039781
+  },
+  {
+    "ID": 246,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 39,
+    "Probability": 0.034406
+  },
+  {
+    "ID": 247,
+    "LandID": "Land_7_2_LWTJ",
+    "ItemID": 40,
+    "Probability": 0.02903
+  },
+  {
+    "ID": 248,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 1,
+    "Probability": 0.00301
+  },
+  {
+    "ID": 249,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 14,
+    "Probability": 0.013044
+  },
+  {
+    "ID": 250,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 13,
+    "Probability": 0.013044
+  },
+  {
+    "ID": 251,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 15,
+    "Probability": 0.013044
+  },
+  {
+    "ID": 252,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 26,
+    "Probability": 0.013044
+  },
+  {
+    "ID": 253,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 27,
+    "Probability": 0.018061
+  },
+  {
+    "ID": 254,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 21,
+    "Probability": 0.018061
+  },
+  {
+    "ID": 255,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 43,
+    "Probability": 0.013044
+  },
+  {
+    "ID": 256,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 16,
+    "Probability": 0.060202
+  },
+  {
+    "ID": 257,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 32,
+    "Probability": 0.060202
+  },
+  {
+    "ID": 258,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 33,
+    "Probability": 0.060202
+  },
+  {
+    "ID": 259,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 34,
+    "Probability": 0.055185
+  },
+  {
+    "ID": 260,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 35,
+    "Probability": 0.055185
+  },
+  {
+    "ID": 261,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 36,
+    "Probability": 0.050168
+  },
+  {
+    "ID": 262,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 37,
+    "Probability": 0.045152
+  },
+  {
+    "ID": 263,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 38,
+    "Probability": 0.040135
+  },
+  {
+    "ID": 264,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 39,
+    "Probability": 0.035118
+  },
+  {
+    "ID": 265,
+    "LandID": "Land_7_3_XYJT",
+    "ItemID": 40,
+    "Probability": 0.030101
+  },
+  {
+    "ID": 266,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 1,
+    "Probability": 0.001801
+  },
+  {
+    "ID": 267,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 14,
+    "Probability": 0.010807
+  },
+  {
+    "ID": 268,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 13,
+    "Probability": 0.010807
+  },
+  {
+    "ID": 269,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 15,
+    "Probability": 0.010807
+  },
+  {
+    "ID": 270,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 26,
+    "Probability": 0.010807
+  },
+  {
+    "ID": 271,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 27,
+    "Probability": 0.015311
+  },
+  {
+    "ID": 272,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 21,
+    "Probability": 0.015311
+  },
+  {
+    "ID": 273,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 43,
+    "Probability": 0.010807
+  },
+  {
+    "ID": 274,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 16,
+    "Probability": 0.056739
+  },
+  {
+    "ID": 275,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 32,
+    "Probability": 0.056739
+  },
+  {
+    "ID": 276,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 33,
+    "Probability": 0.056739
+  },
+  {
+    "ID": 277,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 34,
+    "Probability": 0.052236
+  },
+  {
+    "ID": 278,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 35,
+    "Probability": 0.052236
+  },
+  {
+    "ID": 279,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 36,
+    "Probability": 0.047733
+  },
+  {
+    "ID": 280,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 37,
+    "Probability": 0.04323
+  },
+  {
+    "ID": 281,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 38,
+    "Probability": 0.038727
+  },
+  {
+    "ID": 282,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 39,
+    "Probability": 0.034224
+  },
+  {
+    "ID": 283,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 40,
+    "Probability": 0.02972
+  },
+  {
+    "ID": 284,
+    "LandID": "Land_8_1_YXWY",
+    "ItemID": 41,
+    "Probability": 0.025217
+  },
+  {
+    "ID": 285,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 1,
+    "Probability": 0.000859
+  },
+  {
+    "ID": 286,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 14,
+    "Probability": 0.009445
+  },
+  {
+    "ID": 287,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 13,
+    "Probability": 0.009445
+  },
+  {
+    "ID": 288,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 15,
+    "Probability": 0.009445
+  },
+  {
+    "ID": 289,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 26,
+    "Probability": 0.009445
+  },
+  {
+    "ID": 290,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 27,
+    "Probability": 0.013739
+  },
+  {
+    "ID": 291,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 21,
+    "Probability": 0.013739
+  },
+  {
+    "ID": 292,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 43,
+    "Probability": 0.009445
+  },
+  {
+    "ID": 293,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 16,
+    "Probability": 0.055813
+  },
+  {
+    "ID": 294,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 32,
+    "Probability": 0.055813
+  },
+  {
+    "ID": 295,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 33,
+    "Probability": 0.055813
+  },
+  {
+    "ID": 296,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 34,
+    "Probability": 0.05152
+  },
+  {
+    "ID": 297,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 35,
+    "Probability": 0.05152
+  },
+  {
+    "ID": 298,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 36,
+    "Probability": 0.047226
+  },
+  {
+    "ID": 299,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 37,
+    "Probability": 0.042933
+  },
+  {
+    "ID": 300,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 38,
+    "Probability": 0.03864
+  },
+  {
+    "ID": 301,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 39,
+    "Probability": 0.034347
+  },
+  {
+    "ID": 302,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 40,
+    "Probability": 0.030053
+  },
+  {
+    "ID": 303,
+    "LandID": "Land_8_2_NGCL",
+    "ItemID": 41,
+    "Probability": 0.02576
+  },
+  {
+    "ID": 304,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 1,
+    "Probability": 0.000402
+  },
+  {
+    "ID": 305,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 14,
+    "Probability": 0.008047
+  },
+  {
+    "ID": 306,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 13,
+    "Probability": 0.008047
+  },
+  {
+    "ID": 307,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 15,
+    "Probability": 0.008047
+  },
+  {
+    "ID": 308,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 26,
+    "Probability": 0.008047
+  },
+  {
+    "ID": 309,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 27,
+    "Probability": 0.01207
+  },
+  {
+    "ID": 310,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 21,
+    "Probability": 0.01207
+  },
+  {
+    "ID": 311,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 43,
+    "Probability": 0.008047
+  },
+  {
+    "ID": 312,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 16,
+    "Probability": 0.054718
+  },
+  {
+    "ID": 313,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 32,
+    "Probability": 0.054718
+  },
+  {
+    "ID": 314,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 33,
+    "Probability": 0.054718
+  },
+  {
+    "ID": 315,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 34,
+    "Probability": 0.050695
+  },
+  {
+    "ID": 316,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 35,
+    "Probability": 0.050695
+  },
+  {
+    "ID": 317,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 36,
+    "Probability": 0.046672
+  },
+  {
+    "ID": 318,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 37,
+    "Probability": 0.042648
+  },
+  {
+    "ID": 319,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 38,
+    "Probability": 0.038625
+  },
+  {
+    "ID": 320,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 39,
+    "Probability": 0.034601
+  },
+  {
+    "ID": 321,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 40,
+    "Probability": 0.030578
+  },
+  {
+    "ID": 322,
+    "LandID": "Land_8_3_XBDQ",
+    "ItemID": 41,
+    "Probability": 0.026554
+  },
+  {
+    "ID": 323,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 16,
+    "Probability": 0.05992
+  },
+  {
+    "ID": 324,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 32,
+    "Probability": 0.05992
+  },
+  {
+    "ID": 325,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 33,
+    "Probability": 0.05992
+  },
+  {
+    "ID": 326,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 34,
+    "Probability": 0.05564
+  },
+  {
+    "ID": 327,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 35,
+    "Probability": 0.05564
+  },
+  {
+    "ID": 328,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 36,
+    "Probability": 0.05136
+  },
+  {
+    "ID": 329,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 37,
+    "Probability": 0.04708
+  },
+  {
+    "ID": 330,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 38,
+    "Probability": 0.0428
+  },
+  {
+    "ID": 331,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 39,
+    "Probability": 0.03852
+  },
+  {
+    "ID": 332,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 40,
+    "Probability": 0.03424
+  },
+  {
+    "ID": 333,
+    "LandID": "Land_9_1_TJMD",
+    "ItemID": 41,
+    "Probability": 0.02996
+  },
+  {
+    "ID": 334,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 16,
+    "Probability": 0.057867
+  },
+  {
+    "ID": 335,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 32,
+    "Probability": 0.057867
+  },
+  {
+    "ID": 336,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 33,
+    "Probability": 0.057867
+  },
+  {
+    "ID": 337,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 34,
+    "Probability": 0.053849
+  },
+  {
+    "ID": 338,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 35,
+    "Probability": 0.053849
+  },
+  {
+    "ID": 339,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 36,
+    "Probability": 0.04983
+  },
+  {
+    "ID": 340,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 37,
+    "Probability": 0.045811
+  },
+  {
+    "ID": 341,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 38,
+    "Probability": 0.041793
+  },
+  {
+    "ID": 342,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 39,
+    "Probability": 0.037774
+  },
+  {
+    "ID": 343,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 40,
+    "Probability": 0.033756
+  },
+  {
+    "ID": 344,
+    "LandID": "Land_9_2_JXSC",
+    "ItemID": 41,
+    "Probability": 0.029737
+  },
+  {
+    "ID": 345,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 16,
+    "Probability": 0.055699
+  },
+  {
+    "ID": 346,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 32,
+    "Probability": 0.055699
+  },
+  {
+    "ID": 347,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 33,
+    "Probability": 0.055699
+  },
+  {
+    "ID": 348,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 34,
+    "Probability": 0.051985
+  },
+  {
+    "ID": 349,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 35,
+    "Probability": 0.051985
+  },
+  {
+    "ID": 350,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 36,
+    "Probability": 0.048272
+  },
+  {
+    "ID": 351,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 37,
+    "Probability": 0.044559
+  },
+  {
+    "ID": 352,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 38,
+    "Probability": 0.040846
+  },
+  {
+    "ID": 353,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 39,
+    "Probability": 0.037132
+  },
+  {
+    "ID": 354,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 40,
+    "Probability": 0.033419
+  },
+  {
+    "ID": 355,
+    "LandID": "Land_9_3_LLDG",
+    "ItemID": 41,
+    "Probability": 0.029706
+  },
+  {
+    "ID": 356,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 16,
+    "Probability": 0.053604
+  },
+  {
+    "ID": 357,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 32,
+    "Probability": 0.053604
+  },
+  {
+    "ID": 358,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 33,
+    "Probability": 0.053604
+  },
+  {
+    "ID": 359,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 34,
+    "Probability": 0.050168
+  },
+  {
+    "ID": 360,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 35,
+    "Probability": 0.050168
+  },
+  {
+    "ID": 361,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 36,
+    "Probability": 0.046732
+  },
+  {
+    "ID": 362,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 37,
+    "Probability": 0.043296
+  },
+  {
+    "ID": 363,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 38,
+    "Probability": 0.03986
+  },
+  {
+    "ID": 364,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 39,
+    "Probability": 0.036424
+  },
+  {
+    "ID": 365,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 40,
+    "Probability": 0.032987
+  },
+  {
+    "ID": 366,
+    "LandID": "Land_10_1_DXBK",
+    "ItemID": 41,
+    "Probability": 0.029551
+  },
+  {
+    "ID": 367,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 16,
+    "Probability": 0.051701
+  },
+  {
+    "ID": 368,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 32,
+    "Probability": 0.051701
+  },
+  {
+    "ID": 369,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 33,
+    "Probability": 0.051701
+  },
+  {
+    "ID": 370,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 34,
+    "Probability": 0.048469
+  },
+  {
+    "ID": 371,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 35,
+    "Probability": 0.048469
+  },
+  {
+    "ID": 372,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 36,
+    "Probability": 0.045238
+  },
+  {
+    "ID": 373,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 37,
+    "Probability": 0.042007
+  },
+  {
+    "ID": 374,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 38,
+    "Probability": 0.038776
+  },
+  {
+    "ID": 375,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 39,
+    "Probability": 0.035544
+  },
+  {
+    "ID": 376,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 40,
+    "Probability": 0.032313
+  },
+  {
+    "ID": 377,
+    "LandID": "Land_10_2_SJDG",
+    "ItemID": 41,
+    "Probability": 0.029082
+  },
+  {
+    "ID": 378,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 16,
+    "Probability": 0.049109
+  },
+  {
+    "ID": 379,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 32,
+    "Probability": 0.049109
+  },
+  {
+    "ID": 380,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 33,
+    "Probability": 0.049109
+  },
+  {
+    "ID": 381,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 34,
+    "Probability": 0.046151
+  },
+  {
+    "ID": 382,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 35,
+    "Probability": 0.046151
+  },
+  {
+    "ID": 383,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 36,
+    "Probability": 0.043192
+  },
+  {
+    "ID": 384,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 37,
+    "Probability": 0.040234
+  },
+  {
+    "ID": 385,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 38,
+    "Probability": 0.037276
+  },
+  {
+    "ID": 386,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 39,
+    "Probability": 0.034317
+  },
+  {
+    "ID": 387,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 40,
+    "Probability": 0.031359
+  },
+  {
+    "ID": 388,
+    "LandID": "Land_10_3_HLMK",
+    "ItemID": 41,
+    "Probability": 0.028992
+  }
+]

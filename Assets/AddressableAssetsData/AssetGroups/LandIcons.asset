@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: LandIcons
+  m_EditorClassIdentifier: 
+  m_GroupName: LandIcons
+  m_Data:
+    m_SerializedData: []
+  m_GUID: c7621e82ec99444b996c81873356871a
+  m_SerializeEntries:
+  - m_GUID: 8b9e3905a3a93432c9b9c79491606232
+    m_Address: Land_1_1_HYTK_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: da2c0c3d1b10e48a1a8f7b774a43830c
+    m_Address: Land_1_2_SSBY_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 8af044d6685424df68608f328a457ff5
+    m_Address: Land_1_3_FQKD_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 29898d1baf8b5447eb60d4a85d5b5dd0
+    m_Address: Land_2_1_FZFX_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: b17679780e3bf4286bd85cca54dd400d
+    m_Address: Land_2_2_FYGL_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: d0ca3d0d445584ac6a7b58a30900dfea
+    m_Address: Land_2_3_YGFX_icon
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: cee42f24a2372490599724ab9344d0c8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a68074481a45d4c3eb02c835917273d0, type: 2}
+    - {fileID: 11400000, guid: e5be20478b0514ad6af9a3aee2458076, type: 2}

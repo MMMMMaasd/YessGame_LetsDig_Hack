@@ -1,0 +1,20 @@
+[
+  {
+    "ActionType": "DigCell",
+    "GuildExp": 0,
+    "PlayerContribution": 1,
+    "Description": "挖掘一个格子一层（每层）"
+  },
+  {
+    "ActionType": "FindItem",
+    "GuildExp": 100,
+    "PlayerContribution": 100,
+    "Description": "挖到任意物品"
+  },
+  {
+    "ActionType": "FindTreasure",
+    "GuildExp": 100,
+    "PlayerContribution": 500,
+    "Description": "挖到任意宝物"
+  }
+]
